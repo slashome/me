@@ -9,7 +9,7 @@ function read<T>(file: string): Record<string, T> {
   const path = `${ROOT}/${file}`;
   if (!existsSync(path)) {
     throw new Error(
-      `Contenu absent : ${path}. Lance \`npm run content\` pour cloner slashome/_me.`,
+      `Contenu absent : ${path}. Lance \`pnpm run content\` pour cloner slashome/_me.`,
     );
   }
   const { _comment, ...rest } = JSON.parse(readFileSync(path, 'utf-8'));
