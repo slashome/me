@@ -1,0 +1,56 @@
+---
+import '@slashome/lumen/lumen.css';
+import '@fontsource/inter/400.css';
+import '@fontsource/inter/500.css';
+import '@fontsource/inter/600.css';
+import '../styles/lumen.css';
+import '../styles/site.css';
+import { GITHUB_URL, NAVIGATION, SITE_NAME } from '../../shared/config';
+import { AppearanceInit, AppearanceToggle } from '../../shared/ui/appearance-toggle';
+import { Container } from '../../shared/ui/container';
+import { SiteHeader } from '../../shared/ui/site-header';
+
+interface Props {
+  title: string;
+  description: string;
+}
+
+const { title, description } = Astro.props;
+
+const path = Astro.url.pathname;
+const canonical = new URL(path, Astro.site);
+const fullTitle = path === '/' ? SITE_NAME : `${title} — ${SITE_NAME}`;
+---
+
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" type="application/rss+xml" title={`Blog — ${SITE_NAME}`} href="/rss.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta name="generator" content={Astro.generator} />
+    <AppearanceInit />
+  </head>
+
+  <body>
+    <a class="skip-link lu-button" href="#contenu">Aller au contenu</a>
+    <Container>
+      <SiteHeader name={SITE_NAME} links={NAVIGATION} navLabel="Navigation principale">
+        <AppearanceToggle slot="actions" label="Mode sombre" />
+      </SiteHeader>
+    </Container>
+    <Container as="main" id="contenu">
+      <slot />
+    </Container>
+    <Container as="footer" class="site-footer">
+      <a href={GITHUB_URL}>GitHub</a>
+    </Container>
+  </body>
+</html>

@@ -1,6 +1,4 @@
 ---
-import './breadcrumb.css';
-import { Mark } from '../../../entities/brand';
 import type { Crumb } from '../model/crumb';
 
 interface Props {
@@ -10,27 +8,28 @@ interface Props {
 const { trail } = Astro.props;
 ---
 
-{
-  trail.length > 0 && (
-    <nav class="breadcrumb" aria-label="Fil d'Ariane">
-      <ol>
-        <li class="breadcrumb__home">
-          <a href="/">
-            <Mark />
-          </a>
+<nav class="lu-breadcrumb breadcrumb" aria-label="Fil d'Ariane">
+  <ol class="lu-breadcrumb__list">
+    {
+      trail.map(({ href, label }, index) => (
+        <li class="lu-breadcrumb__item">
+          {index < trail.length - 1 && href ? (
+            <a class="lu-breadcrumb__link" href={href}>
+              {label}
+            </a>
+          ) : (
+            <span class="lu-breadcrumb__link" aria-current="page">
+              {label}
+            </span>
+          )}
         </li>
-        {trail.map(({ href, label, lang }, i) => (
-          <li aria-current={i === trail.length - 1 ? 'page' : undefined}>
-            {href && i < trail.length - 1 ? (
-              <a href={href} lang={lang}>
-                {label}
-              </a>
-            ) : (
-              <span lang={lang}>{label}</span>
-            )}
-          </li>
-        ))}
-      </ol>
-    </nav>
-  )
-}
+      ))
+    }
+  </ol>
+</nav>
+
+<style>
+  .breadcrumb {
+    margin-block-end: var(--lu-space-4);
+  }
+</style>
