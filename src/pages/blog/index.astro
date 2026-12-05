@@ -1,0 +1,55 @@
+---
+import Base from '../../app/layouts/Base.astro';
+import { PostDate, postHref, posts } from '../../entities/post';
+import { OWNER_NAME } from '../../shared/config';
+
+const all = await posts();
+---
+
+<Base title="Blog" description={`Notes et articles de ${OWNER_NAME}.`}>
+  <h1>Blog</h1>
+  <p class="lede">Des notes qui ont assez mûri pour être écrites.</p>
+
+  {
+    all.length === 0 ? (
+      <p>Rien de publié pour l'instant.</p>
+    ) : (
+      <ul class="posts">
+        {all.map((post) => (
+          <li class="posts__item">
+            <h2 class="posts__title">
+              <a href={postHref(post)}>{post.data.title}</a>
+            </h2>
+            <p class="posts__date">
+              <PostDate date={post.data.date} />
+            </p>
+            <p>{post.data.description}</p>
+          </li>
+        ))}
+      </ul>
+    )
+  }
+</Base>
+
+<style>
+  .posts {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .posts__item {
+    padding-block: var(--lu-space-4);
+    border-block-end: 1px solid var(--lu-color-border);
+  }
+
+  .posts__title {
+    margin: 0;
+  }
+
+  .posts__date {
+    margin-block-end: var(--lu-space-1);
+    color: var(--lu-color-muted-foreground);
+    font-size: var(--lu-font-size-sm);
+  }
+</style>
