@@ -1,0 +1,31 @@
+---
+import Base from '../../../app/layouts/Base.astro';
+import { BookItem, books } from '../../../entities/book';
+import { people } from '../../../entities/person';
+import { CultureNav } from '../../../widgets/culture-nav';
+
+const all = books();
+const names = people();
+---
+
+<Base title="Livres" description="Les livres que je lis, que je vais lire, que je cherche.">
+  <h1>Livres</h1>
+  <CultureNav />
+  <ul class="books">
+    {
+      all.map((book) => (
+        <li>
+          <BookItem book={book} authorNames={book.authors.map((slug) => names.get(slug)?.name ?? slug)} />
+        </li>
+      ))
+    }
+  </ul>
+</Base>
+
+<style>
+  .books {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+</style>
