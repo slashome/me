@@ -1,4 +1,5 @@
 ---
+import '@slashome/lumen/lumen.css';
 import '../styles/global.css';
 import '../styles/scene.css';
 import '../styles/theme.css';
@@ -79,6 +80,7 @@ const fullTitle = path === '/' ? title : `${title} — slashome.me`;
     </p>
 
     <script>
+      import '@slashome/lumen';
       import { bindKeyboard, layoutHint } from '../../shared/lib/keyboard';
 
       bindKeyboard();
