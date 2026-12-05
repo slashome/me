@@ -1,0 +1,5 @@
+export type Space = '1' | '1-5' | '2' | '2-5' | '3' | '4' | '5' | '6' | '8' | '10';
+
+export function spaceVar(space: Space): string {
+  return `var(--lu-space-${space})`;
+}
