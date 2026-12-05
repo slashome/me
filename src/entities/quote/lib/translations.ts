@@ -1,5 +1,5 @@
-import type { Item, Translation } from '../../shared/lib/content';
-import { SITE_LANG } from '../../shared/lib/language';
+import type { Item, Translation } from '../../../shared/lib/content';
+import { SITE_LANG } from '../../../shared/lib/language';
 
 export interface QuoteReading {
   original: { text: string; lang?: string };
