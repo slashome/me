@@ -1,0 +1,55 @@
+---
+interface Props {
+  levels: string[];
+  current: number;
+  describe: (level: string, position: number, total: number) => string;
+}
+
+const { levels, current, describe } = Astro.props;
+const level = levels[current];
+
+if (level === undefined) {
+  throw new RangeError(`LevelScale: current ${current} is outside 0..${levels.length - 1}`);
+}
+
+const description = describe(level, current + 1, levels.length);
+---
+
+<p class="level-scale">
+  <span class="lu-visually-hidden">{description}</span>
+  <span class="level-scale__steps" aria-hidden="true">
+    {levels.map((_, index) => <span class:list={['level-scale__step', { 'level-scale__step--reached': index <= current }]} />)}
+  </span>
+  <span class="level-scale__label" aria-hidden="true">{level}</span>
+</p>
+
+<style>
+  .level-scale {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--lu-space-3);
+    margin: 0;
+    font-size: var(--lu-font-size-sm);
+  }
+
+  .level-scale__steps {
+    display: inline-flex;
+    gap: var(--lu-space-1);
+  }
+
+  .level-scale__step {
+    inline-size: var(--lu-space-6);
+    block-size: var(--lu-space-1-5);
+    border-radius: var(--lu-radius-full);
+    background: var(--lu-color-muted);
+  }
+
+  .level-scale__step--reached {
+    background: var(--lu-color-primary);
+  }
+
+  .level-scale__label {
+    color: var(--lu-color-foreground);
+    font-weight: var(--lu-font-weight-medium);
+  }
+</style>
