@@ -1,0 +1,46 @@
+---
+import { shelfLabel } from '../lib/shelf';
+import type { Book } from '../model/book';
+
+interface Props {
+  book: Book;
+  authorNames: string[];
+}
+
+const { book, authorNames } = Astro.props;
+---
+
+<article class="book">
+  <h2 class="book__title">{book.title}</h2>
+  <p class="book__meta">
+    {authorNames.length > 0 && <span>{authorNames.join(', ')}</span>}
+    {book.published && <span>{book.published}</span>}
+    {book.shelf && <span class:list={['lu-badge', { 'lu-badge--primary': book.shelf === 'reading' }]}>{shelfLabel(book.shelf)}</span>}
+  </p>
+</article>
+
+<style>
+  .book {
+    display: flex;
+    flex-direction: column;
+    gap: var(--lu-space-1);
+    padding-block: var(--lu-space-4);
+    border-block-end: 1px solid var(--lu-color-border);
+  }
+
+  .book__title {
+    margin: 0;
+    font-size: var(--lu-font-size-base);
+    font-weight: var(--lu-font-weight-semibold);
+  }
+
+  .book__meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--lu-space-3);
+    margin: 0;
+    color: var(--lu-color-muted-foreground);
+    font-size: var(--lu-font-size-sm);
+  }
+</style>
