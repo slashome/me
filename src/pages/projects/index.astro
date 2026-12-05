@@ -1,0 +1,19 @@
+---
+import Base from '../../app/layouts/Base.astro';
+import { projects } from '../../entities/project';
+import { GITHUB_URL, OWNER_NAME } from '../../shared/config';
+import { ProjectGrid } from '../../widgets/project-grid';
+---
+
+<Base title="Projets" description={`Les projets de ${OWNER_NAME} — des dépôts, pas des produits.`}>
+  <h1>Projets</h1>
+  <p class="lede">Des dépôts, pas des produits. Certains vivent, d'autres dorment — c'est dit.</p>
+  <ProjectGrid projects={projects()} />
+  <p class="all-repos"><a href={GITHUB_URL}>Tous les dépôts sur GitHub</a></p>
+</Base>
+
+<style>
+  .all-repos {
+    margin-block-start: var(--lu-space-6);
+  }
+</style>
