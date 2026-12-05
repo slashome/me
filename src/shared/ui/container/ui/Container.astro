@@ -6,16 +6,16 @@ type Props<Tag extends HTMLTag> = Polymorphic<{ as: Tag; measure?: string }>;
 const { as: Tag = 'div', measure = '72ch', class: className, ...attributes } = Astro.props;
 ---
 
-<Tag class:list={['container', className]} {...attributes}>
+<Tag class:list={['container', className]} style={`--container-measure: ${measure}`} {...attributes}>
   <slot />
 </Tag>
 
-<style define:vars={{ measure }}>
+<style>
   .container {
     --gutter: clamp(var(--lu-space-4), 5vw, var(--lu-space-10));
     box-sizing: border-box;
     inline-size: 100%;
-    max-inline-size: calc(var(--measure) + 2 * var(--gutter));
+    max-inline-size: calc(var(--container-measure) + 2 * var(--gutter));
     margin-inline: auto;
     padding-inline: var(--gutter);
   }

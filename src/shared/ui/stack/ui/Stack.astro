@@ -5,17 +5,17 @@ import { spaceVar, type Space } from '../../../lib/space';
 type Props<Tag extends HTMLTag> = Polymorphic<{ as: Tag; gap?: Space }>;
 
 const { as: Tag = 'div', gap = '4', class: className, ...attributes } = Astro.props;
-const gapValue = spaceVar(gap);
+const style = `--stack-gap: ${spaceVar(gap)}`;
 ---
 
-<Tag class:list={['stack', className]} {...attributes}>
+<Tag class:list={['stack', className]} style={style} {...attributes}>
   <slot />
 </Tag>
 
-<style define:vars={{ gapValue }}>
+<style>
   .stack {
     display: flex;
     flex-direction: column;
-    gap: var(--gapValue);
+    gap: var(--stack-gap);
   }
 </style>
