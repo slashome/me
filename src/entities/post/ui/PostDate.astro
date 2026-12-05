@@ -1,0 +1,10 @@
+---
+interface Props {
+  date: Date;
+}
+
+const { date } = Astro.props;
+const format = new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long' });
+---
+
+<time datetime={date.toISOString()}>{format.format(date)}</time>

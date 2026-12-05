@@ -1,0 +1,44 @@
+---
+import { render } from 'astro:content';
+import Base from '../../app/layouts/Base.astro';
+import { PostDate, posts, type Post } from '../../entities/post';
+import { Breadcrumb } from '../../widgets/breadcrumb';
+
+export async function getStaticPaths() {
+  return (await posts()).map((post) => ({ params: { slug: post.id }, props: { post } }));
+}
+
+interface Props {
+  post: Post;
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+---
+
+<Base title={post.data.title} description={post.data.description}>
+  <Breadcrumb trail={[{ href: '/blog/', label: 'Blog' }, { label: post.data.title }]} />
+  <article>
+    <header>
+      <h1>{post.data.title}</h1>
+      <p class="meta">
+        <PostDate date={post.data.date} />
+        {post.data.tags.map((tag) => <span class="lu-tag">{tag}</span>)}
+      </p>
+    </header>
+    <div class="lu-markdown">
+      <Content />
+    </div>
+  </article>
+</Base>
+
+<style>
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--lu-space-2);
+    color: var(--lu-color-muted-foreground);
+    font-size: var(--lu-font-size-sm);
+  }
+</style>

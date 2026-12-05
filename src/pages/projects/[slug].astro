@@ -1,0 +1,105 @@
+---
+import Base from '../../app/layouts/Base.astro';
+import { projects, statusLabel, type Project } from '../../entities/project';
+import { Stack } from '../../shared/ui/stack';
+import { Breadcrumb } from '../../widgets/breadcrumb';
+
+export function getStaticPaths() {
+  return projects().map((project) => ({ params: { slug: project.slug }, props: { project } }));
+}
+
+interface Props {
+  project: Project;
+}
+
+const { project } = Astro.props;
+const stack = [project.language, ...(project.tags ?? [])].filter((entry): entry is string => !!entry);
+---
+
+<Base title={project.name} description={project.description}>
+  <Breadcrumb trail={[{ href: '/projects/', label: 'Projets' }, { label: project.name }]} />
+  <Stack gap="6">
+    <header>
+      <h1>{project.name}</h1>
+      <p class="lede">{project.description}</p>
+    </header>
+
+    <dl class="facts">
+      <dt>Statut</dt>
+      <dd>
+        <span class:list={['lu-badge', { 'lu-badge--primary': project.status === 'actif', 'lu-badge--outline': project.status !== 'actif' }]}>
+          {statusLabel(project.status)}
+        </span>
+        {project.featured && <span class="lu-badge lu-badge--outline">à la une</span>}
+      </dd>
+      {
+        project.kind && (
+          <>
+            <dt>Type</dt>
+            <dd>{project.kind}</dd>
+          </>
+        )
+      }
+      {
+        stack.length > 0 && (
+          <>
+            <dt>Stack</dt>
+            <dd>
+              {stack.map((entry) => (
+                <span class="lu-tag">{entry}</span>
+              ))}
+            </dd>
+          </>
+        )
+      }
+    </dl>
+
+    {
+      (project.repo || project.links?.length) && (
+        <p class="actions">
+          {project.repo && (
+            <a class="lu-button" href={project.repo}>
+              Voir le dépôt
+            </a>
+          )}
+          {project.links?.map((link) => (
+            <a class="lu-button lu-button--outline" href={link.url}>
+              {link.label}
+            </a>
+          ))}
+        </p>
+      )
+    }
+  </Stack>
+</Base>
+
+<style>
+  header > :last-child {
+    margin-block-end: 0;
+  }
+
+  .facts {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: var(--lu-space-3) var(--lu-space-6);
+    margin: 0;
+
+    & dt {
+      color: var(--lu-color-muted-foreground);
+      font-size: var(--lu-font-size-sm);
+    }
+
+    & dd {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--lu-space-2);
+      margin: 0;
+    }
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--lu-space-2);
+  }
+</style>

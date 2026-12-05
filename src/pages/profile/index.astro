@@ -1,26 +1,19 @@
 ---
-import Screen from '../../app/layouts/Screen.astro';
+import Base from '../../app/layouts/Base.astro';
+import { GITHUB_URL, OWNER_NAME, TAGLINE } from '../../shared/config';
+import { ProfileSections } from '../../widgets/profile-sections';
 ---
 
-<Screen
-  trail={[{ label: 'Profil' }]}
-  title="Profil"
-  description="Florian Boulestreau — hors du clavier, compétences, et où me joindre."
->
-  <h1>Profil</h1>
+<Base title="Profil" description={`${OWNER_NAME} — profil et où me joindre.`}>
+  <h1>{OWNER_NAME}</h1>
+  <p class="lede">{TAGLINE}</p>
 
-  <p>
-    <em>
-      Cette page deviendra une fiche de personnage : des statistiques plutôt qu'un CV,
-      ce qui occupe le plus de place et qu'aucun CV ne mentionne, et les compétences
-      volontairement en bas.
-    </em>
-  </p>
+  <ProfileSections />
 
-  <section class="id-block">
-    <h2>me joindre</h2>
+  <section aria-labelledby="me-joindre">
+    <h2 id="me-joindre">Me joindre</h2>
     <ul>
-      <li><a href="https://github.com/slashome">github.com/slashome</a></li>
+      <li><a href={GITHUB_URL}>github.com/slashome</a></li>
     </ul>
   </section>
-</Screen>
+</Base>

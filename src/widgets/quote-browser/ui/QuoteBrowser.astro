@@ -1,0 +1,162 @@
+---
+import type { Concept } from '../../../entities/concept';
+import type { Person } from '../../../entities/person';
+import { QuoteBlock, type Quote } from '../../../entities/quote';
+
+interface Props {
+  quotes: Quote[];
+  people: Map<string, Person>;
+  concepts: Map<string, Concept>;
+}
+
+const { quotes, people, concepts } = Astro.props;
+
+const subjects = [...new Set(quotes.flatMap((q) => q.concepts))]
+  .flatMap((slug) => {
+    const concept = concepts.get(slug);
+    return concept ? [concept] : [];
+  })
+  .sort((a, b) => a.name.localeCompare(b.name, 'fr'));
+
+const authors = [...new Set(quotes.flatMap((q) => (q.author ? [q.author] : [])))].flatMap((slug) => {
+  const person = people.get(slug);
+  return person ? [{ person, quotes: quotes.filter((q) => q.people.includes(slug)) }] : [];
+});
+
+const countLabel = (n: number): string => `${n} ${n > 1 ? 'citations' : 'citation'}`;
+---
+
+<div class="quote-browser" data-quote-browser>
+  <div class="quote-browser__filter" role="group" aria-label="Filtrer par sujet" data-quote-filter hidden>
+    <button type="button" class="lu-tag quote-browser__toggle" aria-pressed="true" data-subject="">Tous</button>
+    {
+      subjects.map((subject) => (
+        <button type="button" class="lu-tag quote-browser__toggle" aria-pressed="false" data-subject={subject.slug}>
+          {subject.name}
+        </button>
+      ))
+    }
+  </div>
+  <p class="quote-browser__count" aria-live="polite" data-quote-count>{countLabel(quotes.length)}</p>
+
+  <ul class="quote-browser__list">
+    {
+      quotes.map((quote) => {
+        const author = quote.author ? people.get(quote.author) : undefined;
+        return (
+          <li class="quote-browser__item" data-quote data-subjects={quote.concepts.join(' ')}>
+            <QuoteBlock quote={quote}>
+              {author && (
+                <cite slot="author" class="quote-browser__author">
+                  <button type="button" class="lu-button lu-button--ghost lu-button--sm" data-person={author.slug} hidden>
+                    {author.name}
+                  </button>
+                  <span>{author.name}</span>
+                </cite>
+              )}
+              {quote.concepts.length > 0 && (
+                <span slot="meta" class="quote-browser__subjects">
+                  {quote.concepts.map((slug) => concepts.get(slug)?.name).filter(Boolean).join(' · ')}
+                </span>
+              )}
+            </QuoteBlock>
+          </li>
+        );
+      })
+    }
+  </ul>
+
+  {
+    authors.map(({ person, quotes: theirs }) => (
+      <template data-person-template={person.slug} data-name={person.name}>
+        {person.bio && <p>{person.bio}</p>}
+        <h3 class="quote-browser__sheet-heading">{countLabel(theirs.length)}</h3>
+        <ul class="quote-browser__sheet-list">
+          {theirs.map((q) => (
+            <li>
+              <blockquote lang={q.lang}>{q.text}</blockquote>
+              {q.translation && <p lang={q.translation.lang}>{q.translation.text}</p>}
+            </li>
+          ))}
+        </ul>
+      </template>
+    ))
+  }
+
+  <lu-sheet heading="Auteur" close-label="Fermer"></lu-sheet>
+</div>
+
+<script>
+  import { bindQuoteBrowser } from '../lib/browser';
+
+  bindQuoteBrowser();
+</script>
+
+<style>
+  .quote-browser__filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--lu-space-2);
+    margin-block-end: var(--lu-space-4);
+  }
+
+  .quote-browser__toggle {
+    font-family: inherit;
+
+    &[aria-pressed='true'] {
+      border-color: var(--lu-color-primary);
+      background: var(--lu-color-primary);
+      color: var(--lu-color-primary-foreground);
+    }
+  }
+
+  .quote-browser__count {
+    color: var(--lu-color-muted-foreground);
+    font-size: var(--lu-font-size-sm);
+  }
+
+  .quote-browser__list {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .quote-browser__item {
+    padding-block: var(--lu-space-5);
+    border-block-end: 1px solid var(--lu-color-border);
+  }
+
+  .quote-browser__author {
+    font-style: normal;
+    font-weight: var(--lu-font-weight-medium);
+    color: var(--lu-color-foreground);
+  }
+
+  .quote-browser__subjects {
+    font-size: var(--lu-font-size-xs);
+  }
+
+  .quote-browser__sheet-heading {
+    font-size: var(--lu-font-size-base);
+  }
+
+  .quote-browser__sheet-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--lu-space-4);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    & blockquote {
+      margin: 0;
+    }
+
+    & p {
+      margin: 0;
+      color: var(--lu-color-muted-foreground);
+    }
+  }
+</style>

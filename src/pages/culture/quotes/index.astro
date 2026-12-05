@@ -1,0 +1,14 @@
+---
+import Base from '../../../app/layouts/Base.astro';
+import { concepts } from '../../../entities/concept';
+import { people } from '../../../entities/person';
+import { quotes } from '../../../entities/quote';
+import { CultureNav } from '../../../widgets/culture-nav';
+import { QuoteBrowser } from '../../../widgets/quote-browser';
+---
+
+<Base title="Citations" description="Les citations que je garde, et quelques aphorismes.">
+  <h1>Citations</h1>
+  <CultureNav />
+  <QuoteBrowser quotes={quotes()} people={people()} concepts={concepts()} />
+</Base>

@@ -1,0 +1,89 @@
+---
+import { describeLevel, goals, learning, levelIndex, levelLabels, skills } from '../../../entities/profile';
+import { LevelScale } from '../../../shared/ui/level-scale';
+
+const skillList = skills();
+const learningList = learning();
+const goalList = goals();
+const levels = levelLabels();
+---
+
+{
+  skillList.length > 0 && (
+    <section aria-labelledby="competences">
+      <h2 id="competences">Compétences</h2>
+      <dl class="profile-list">
+        {skillList.map((skill) => (
+          <div class="profile-list__row">
+            <dt>{skill.name}</dt>
+            <dd>
+              <LevelScale levels={levels} current={levelIndex(skill.level)} describe={describeLevel} />
+              {skill.note && <p class="profile-list__note">{skill.note}</p>}
+            </dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+  )
+}
+
+{
+  learningList.length > 0 && (
+    <section aria-labelledby="j-apprends">
+      <h2 id="j-apprends">J'apprends</h2>
+      <ul class="profile-list">
+        {learningList.map((entry) => (
+          <li>
+            {entry.name}
+            {entry.note && <p class="profile-list__note">{entry.note}</p>}
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}
+
+{
+  goalList.length > 0 && (
+    <section aria-labelledby="objectifs">
+      <h2 id="objectifs">Objectifs</h2>
+      <ul class="profile-list">
+        {goalList.map((goal) => (
+          <li>
+            {goal.name}
+            {goal.note && <p class="profile-list__note">{goal.note}</p>}
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}
+
+<style>
+  .profile-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--lu-space-3);
+    margin: 0;
+    padding-inline-start: 0;
+    list-style: none;
+  }
+
+  .profile-list__row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--lu-space-2) var(--lu-space-4);
+
+    & dd {
+      margin: 0;
+    }
+  }
+
+  .profile-list__note {
+    margin: 0;
+    color: var(--lu-color-muted-foreground);
+    font-size: var(--lu-font-size-sm);
+  }
+</style>

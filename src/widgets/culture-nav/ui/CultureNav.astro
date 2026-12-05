@@ -1,0 +1,26 @@
+---
+const SECTIONS = [
+  { href: '/culture/quotes/', label: 'Citations' },
+  { href: '/culture/books/', label: 'Livres' },
+];
+
+const pathname = Astro.url.pathname.replace(/\/?$/, '/');
+---
+
+<nav class="culture-nav" aria-label="Culture">
+  {
+    SECTIONS.map(({ href, label }) => (
+      <a class:list={['lu-button', 'lu-button--sm', { 'lu-button--outline': href !== pathname }]} href={href} aria-current={href === pathname ? 'page' : undefined}>
+        {label}
+      </a>
+    ))
+  }
+</nav>
+
+<style>
+  .culture-nav {
+    display: flex;
+    gap: var(--lu-space-2);
+    margin-block-end: var(--lu-space-6);
+  }
+</style>

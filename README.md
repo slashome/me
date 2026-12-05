@@ -22,19 +22,21 @@ rien à isoler. La seule chose qui varie d'une machine à l'autre est la version
 Node, et `.nvmrc` la fixe pour un coût nul. Le jour où un service apparaît, la
 question se reposera.
 
-⚠️ Deux choses ne se voient qu'au **build**, pas dans `dev` : les redirections
-depuis les anciens chemins français, et l'inlining de la CSS de l'écran-titre.
-Pour juger ce qui sera réellement servi, c'est `pnpm build && pnpm preview`.
-
 ## Où vit le contenu
+
+Le contenu vient du dépôt [slashome/_me](https://github.com/slashome/_me), cloné
+dans `content/` par `pnpm run content` (et par la CI au déploiement).
 
 | Quoi | Où |
 |---|---|
 | Articles du blog | `src/content/blog/*.md` |
-| Citations | `src/data/quotes.json` |
-| Liste des projets | `src/data/projects.ts` |
-| Présentation (accueil) | `src/pages/index.astro` |
-| Styles | `src/styles/global.css` (CSS vanilla, pas de framework) |
+| Projets | `content/data/projects.json` |
+| Citations, personnes, sujets | `content/data/items/citations.json`, `agents.json`, `concepts.json` |
+| Aphorismes | `content/data/journal/aphorismes.json` |
+| Livres | `content/data/items/livres.json` |
+| Compétences, apprentissages, objectifs (facultatifs) | `content/data/skills.json`, `learning.json`, `goals.json` |
+| Pages | `src/pages/`, composées des tranches de `src/` (voir [ADR 0002](docs/adr/0002-full-feature-sliced-design.md)) |
+| Styles | [Lumen](https://github.com/slashome/lumen) et ses jetons `--lu-*` |
 
 Le déploiement part tout seul à chaque push sur `main`
 (`.github/workflows/deploy.yml`).

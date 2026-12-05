@@ -1,27 +1,43 @@
 ---
-import type { Project } from '../model/projects';
+import { Card } from '../../../shared/ui/card';
+import { statusLabel } from '../lib/status';
+import type { Project } from '../model/project';
 
 interface Props {
   project: Project;
+  headingLevel?: 'h2' | 'h3';
 }
 
-const { project } = Astro.props;
+const { project, headingLevel: Heading = 'h2' } = Astro.props;
 ---
 
-<li class="project">
-  <div class="project__head">
-    <h3 class="project__name"><a href={project.repo}>{project.name}</a></h3>
-    <span class={`badge badge--${project.status}`}>{project.status}</span>
-    {project.language && <span class="badge">{project.language}</span>}
-  </div>
-  <p class="project__desc">{project.description}</p>
-  {
-    project.tags.length > 0 && (
-      <ul class="tags">
-        {project.tags.map((tag) => (
-          <li>{tag}</li>
-        ))}
-      </ul>
-    )
+<Card href={`/projects/${project.slug}/`}>
+  <Heading slot="header" class="project-card__name">{project.name}</Heading>
+  <p class="project-card__summary">{project.description}</p>
+  <p slot="footer" class="project-card__meta">
+    <span class:list={['lu-badge', { 'lu-badge--primary': project.status === 'actif', 'lu-badge--outline': project.status !== 'actif' }]}>
+      {statusLabel(project.status)}
+    </span>
+    {project.featured && <span class="lu-badge lu-badge--outline">à la une</span>}
+    {project.language && <span class="lu-tag">{project.language}</span>}
+    {project.kind && <span class="lu-tag">{project.kind}</span>}
+  </p>
+</Card>
+
+<style>
+  .project-card__name {
+    margin: 0;
+    font-size: var(--lu-font-size-lg);
   }
-</li>
+
+  .project-card__summary {
+    margin: 0;
+  }
+
+  .project-card__meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--lu-space-2);
+    margin: 0;
+  }
+</style>

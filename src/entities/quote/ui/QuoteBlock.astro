@@ -1,18 +1,55 @@
 ---
+import { attributionLabel } from '../lib/attribution';
+import type { Quote } from '../model/quote';
+
 interface Props {
-  text: string;
-  author: string;
-  source?: string;
+  quote: Quote;
 }
 
-const { text, author, source } = Astro.props;
+const { quote } = Astro.props;
 ---
 
-<li>
-  <figure class="quote">
-    <p>{text}</p>
-    <figcaption>
-      <cite>{author}</cite>{source && <> · {source}</>}
-    </figcaption>
-  </figure>
-</li>
+<figure class="quote">
+  <blockquote class="quote__text" lang={quote.lang}>{quote.text}</blockquote>
+  {
+    quote.translation && (
+      <p class="quote__translation" lang={quote.translation.lang}>
+        {quote.translation.text}
+      </p>
+    )
+  }
+  <figcaption class="quote__caption">
+    <slot name="author" />
+    {quote.attribution && <span class="lu-badge lu-badge--outline">{attributionLabel(quote.attribution)}</span>}
+    <slot name="meta" />
+  </figcaption>
+</figure>
+
+<style>
+  .quote {
+    display: flex;
+    flex-direction: column;
+    gap: var(--lu-space-2);
+    margin: 0;
+  }
+
+  .quote__text {
+    margin: 0;
+    font-size: var(--lu-font-size-lg);
+    line-height: 1.5;
+  }
+
+  .quote__translation {
+    margin: 0;
+    color: var(--lu-color-muted-foreground);
+  }
+
+  .quote__caption {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--lu-space-2);
+    color: var(--lu-color-muted-foreground);
+    font-size: var(--lu-font-size-sm);
+  }
+</style>
