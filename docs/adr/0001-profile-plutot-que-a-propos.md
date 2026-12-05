@@ -1,6 +1,6 @@
 # 0001 — `/profile/` plutôt que `/about/` ou `/character/`
 
-- **Statut** : Accepted
+- **Statut** : Superseded by [0003](./0003-keep-profile-as-a-plain-page.md)
 - **Date** : 2026-08-29
 
 ## Contexte
