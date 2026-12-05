@@ -1,0 +1,22 @@
+---
+interface Props {
+  label: string;
+}
+
+const { label } = Astro.props;
+---
+
+<button
+  type="button"
+  class="lu-button lu-button--ghost lu-button--sm"
+  aria-pressed="false"
+  data-appearance-toggle
+>
+  {label}
+</button>
+
+<script>
+  import { bindAppearanceToggles } from '../lib/appearance';
+
+  bindAppearanceToggles();
+</script>
