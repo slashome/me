@@ -1,5 +1,5 @@
 import { readFileSync, existsSync } from 'node:fs';
-import type { Translation } from '../../../_draft/collection/types';
+import type { Translation } from '../../../../_draft/collection/types';
 
 export type { Translation };
 
