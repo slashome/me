@@ -1,8 +1,14 @@
 ---
+import '@slashome/lumen/lumen.css';
+import '@fontsource/inter/400.css';
+import '@fontsource/inter/500.css';
+import '@fontsource/inter/600.css';
+import '../styles/lumen.css';
 import '../styles/global.css';
 import '../styles/scene.css';
 import '../styles/theme.css';
 import '../styles/themes/existence.css';
+import { AppearanceInit } from '../../shared/ui/appearance-toggle';
 import { Breadcrumb, type Crumb } from '../../widgets/breadcrumb';
 import Decor from '../../widgets/decor/Decor.astro';
 import { DEFAULT_THEME, THEME_IDS, THEME_STORAGE_KEY } from '../../shared/config';
@@ -48,6 +54,7 @@ const fullTitle = path === '/' ? title : `${title} — slashome.me`;
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta name="generator" content={Astro.generator} />
+    <AppearanceInit />
 
     {/* Résolution du thème avant le premier rendu : c'est ce qui évite le flash
         d'un thème sur l'autre. Sans JavaScript, le thème servi reste celui du
@@ -79,6 +86,7 @@ const fullTitle = path === '/' ? title : `${title} — slashome.me`;
     </p>
 
     <script>
+      import '@slashome/lumen';
       import { bindKeyboard, layoutHint } from '../../shared/lib/keyboard';
 
       bindKeyboard();

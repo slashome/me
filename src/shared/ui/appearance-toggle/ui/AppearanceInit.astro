@@ -1,0 +1,10 @@
+---
+import { APPEARANCE_STORAGE_KEY } from '../model/appearance';
+---
+
+<script is:inline define:vars={{ storageKey: APPEARANCE_STORAGE_KEY }}>
+  try {
+    const stored = localStorage.getItem(storageKey);
+    if (stored === 'light' || stored === 'dark') document.documentElement.dataset.appearance = stored;
+  } catch {}
+</script>

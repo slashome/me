@@ -1,0 +1,12 @@
+:root {
+  --lu-theme-primary: #a8172a;
+  --lu-theme-secondary: #a8172a;
+}
+
+:root[data-appearance='light'] {
+  color-scheme: light;
+}
+
+:root[data-appearance='dark'] {
+  color-scheme: dark;
+}
