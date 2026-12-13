@@ -75,6 +75,13 @@ const { current, links, label } = Astro.props;
     }
   }
 
+  @media (max-width: 47.99rem) {
+    .language-switcher__link {
+      min-inline-size: 0;
+      padding-inline: var(--lu-space-1);
+    }
+  }
+
   @media (prefers-reduced-motion: reduce) {
     .language-switcher__link {
       transition: none;
