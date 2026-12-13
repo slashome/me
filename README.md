@@ -24,19 +24,27 @@ question se reposera.
 
 ## Où vit le contenu
 
-Le contenu vient du dépôt [slashome/_me](https://github.com/slashome/_me), cloné
-dans `content/` par `pnpm run content` (et par la CI au déploiement).
+Tout le contenu est dans ce dépôt. Les données sont des tables JSON, une par type,
+dans `src/content/data/` : chaque entrée y est écrite une fois, sous son
+identifiant, et les autres la citent par cet identifiant (voir
+[ADR 0004](docs/adr/0004-keep-content-as-json-tables-with-references.md)).
 
 | Quoi | Où |
 |---|---|
 | Articles du blog | `src/content/blog/*.md` |
-| Projets | `content/data/projects.json` |
-| Citations, personnes, sujets | `content/data/items/citations.json`, `agents.json`, `concepts.json` |
-| Aphorismes | `content/data/journal/aphorismes.json` |
-| Livres | `content/data/items/livres.json` |
-| Compétences, apprentissages, objectifs (facultatifs) | `content/data/skills.json`, `learning.json`, `goals.json` |
+| Projets | `src/content/data/projects.json` |
+| Citations | `src/content/data/quotes.json` → `people`, `concepts` |
+| Personnes, sujets | `src/content/data/people.json`, `concepts.json` |
+| Aphorismes | `src/content/data/aphorisms.json` → `concepts` |
+| Livres | `src/content/data/books.json` → `people`, `concepts` |
+| Compétences, apprentissages, objectifs (facultatifs) | `src/content/data/skills.json`, `learning.json`, `goals.json` |
+| Schémas des tables | `src/content.config.ts` |
 | Pages | `src/pages/`, composées des tranches de `src/` (voir [ADR 0002](docs/adr/0002-full-feature-sliced-design.md)) |
 | Styles | [Lumen](https://github.com/slashome/lumen) et ses jetons `--lu-*` |
+
+Le build échoue sur une donnée invalide ou un identifiant qui ne mène nulle part.
+Chaque fichier déclare son `$schema`, que `pnpm check` (ou `pnpm dev`) génère dans
+`.astro/collections/` : l'éditeur complète et valide les champs en direct.
 
 Le déploiement part tout seul à chaque push sur `main`
 (`.github/workflows/deploy.yml`).
