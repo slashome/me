@@ -16,7 +16,8 @@ const minutes = readingMinutes(post.body ?? '');
 ---
 
 <article class:list={['post-card', `post-card--${variant}`]}>
-  <time class="post-card__date" datetime={post.data.date.toISOString()} aria-label={longDate(post.data.date)}>
+  <time class="post-card__date" datetime={post.data.date.toISOString()}>
+    <span class="lu-visually-hidden">{longDate(post.data.date)}</span>
     <span class="post-card__day" aria-hidden="true">{day}</span>
     <span class="post-card__month" aria-hidden="true">{monthYear}</span>
   </time>
