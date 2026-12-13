@@ -1,5 +1,6 @@
+import { getCollection } from 'astro:content';
 import { PEN_NAME } from '../../../shared/config';
-import { readKeyed } from '../../../shared/lib/content';
+import { inFileOrder } from '../../../shared/lib/content';
 
 export interface Person {
   slug: string;
@@ -8,16 +9,9 @@ export interface Person {
   bio?: string;
 }
 
-interface AgentRecord {
-  kind: string;
-  name: string;
-  sortName?: string;
-  bio?: string;
-}
-
-export function people(): Map<string, Person> {
-  const agents = readKeyed<AgentRecord>('agents.json').map(
-    ({ slug, name, sortName, bio }): Person => ({ slug, name, sortName, bio }),
+export async function people(): Promise<Map<string, Person>> {
+  const agents = inFileOrder(await getCollection('people')).map(
+    ({ id, data: { name, sortName, bio } }): Person => ({ slug: id, name, sortName, bio }),
   );
   return new Map([...agents, { slug: PEN_NAME.slug, name: PEN_NAME.name }].map((person) => [person.slug, person]));
 }

@@ -6,7 +6,7 @@ import { PageHeader } from '../../../shared/ui/page-header';
 import { BookShelf } from '../../../widgets/book-shelf';
 import { CultureNav } from '../../../widgets/culture-nav';
 
-const all = books();
+const all = await books();
 ---
 
 <Base title="Livres">
@@ -14,5 +14,5 @@ const all = books();
     <p slot="meta">{all.length} {all.length > 1 ? 'livres' : 'livre'}</p>
     <CultureNav slot="actions" />
   </PageHeader>
-  <BookShelf books={all} people={people()} />
+  <BookShelf books={all} people={await people()} />
 </Base>

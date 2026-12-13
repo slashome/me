@@ -1,4 +1,5 @@
-import { readKeyed } from '../../../shared/lib/content';
+import { getCollection } from 'astro:content';
+import { inFileOrder } from '../../../shared/lib/content';
 
 export type ProjectStatus = 'actif' | 'dormant' | 'archive';
 
@@ -20,7 +21,20 @@ export interface Project {
   featured?: boolean;
 }
 
-export function projects(): Project[] {
-  const all = readKeyed<Omit<Project, 'slug'>>('projects.json');
+export async function projects(): Promise<Project[]> {
+  const all = inFileOrder(await getCollection('projects')).map(
+    ({ id, data: { name, description, status, kind, repo, links, tags, language, featured } }): Project => ({
+      slug: id,
+      name,
+      description,
+      status,
+      kind,
+      repo,
+      links,
+      tags,
+      language,
+      featured,
+    }),
+  );
   return [...all.filter((p) => p.featured), ...all.filter((p) => !p.featured)];
 }

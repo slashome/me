@@ -3,8 +3,8 @@ import Base from '../../app/layouts/Base.astro';
 import { projects, relatedProjects, type Project } from '../../entities/project';
 import { ProjectDetail } from '../../widgets/project-detail';
 
-export function getStaticPaths() {
-  const all = projects();
+export async function getStaticPaths() {
+  const all = await projects();
   return all.map((project) => ({ params: { slug: project.slug }, props: { project, related: relatedProjects(project, all) } }));
 }
 

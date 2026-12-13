@@ -1,5 +1,6 @@
+import { getCollection } from 'astro:content';
 import { PEN_NAME } from '../../../shared/config';
-import { readKeyed } from '../../../shared/lib/content';
+import { inFileOrder } from '../../../shared/lib/content';
 
 export type QuoteKind = 'citation' | 'aphorisme';
 
@@ -27,82 +28,58 @@ export interface Quote {
   attribution?: Attribution;
 }
 
-interface CitationRecord {
-  text?: string;
-  lang?: string;
-  translations?: Translation[];
-  credits: Credit[];
-  concepts?: string[];
-  attribution?: Attribution;
-  draft?: boolean;
-  private?: boolean;
-}
-
-interface AphorismRecord {
-  kind: string;
-  text?: string;
-  lang?: string;
-  translations?: Translation[];
-  concepts?: string[];
-  draft?: boolean;
-  private?: boolean;
-}
-
 const SITE_LANG = 'fr';
 
 const isPublic = (record: { draft?: boolean; private?: boolean }): boolean => !record.draft && !record.private;
 
-function siteTranslation(lang: string | undefined, translations: Translation[] = []): Translation | undefined {
-  return lang === SITE_LANG ? undefined : translations.find((t) => t.lang === SITE_LANG);
+type Translations = Partial<Record<string, { text: string }>>;
+
+interface IdRef {
+  id: string;
 }
 
-function mainAuthor(credits: Credit[]): string | undefined {
-  return (credits.find((c) => c.roles.includes('author')) ?? credits[0])?.agent;
+function siteTranslation(lang: string, translations: Translations = {}): Translation | undefined {
+  const translation = lang === SITE_LANG ? undefined : translations[SITE_LANG];
+  return translation ? { lang: SITE_LANG, text: translation.text } : undefined;
 }
 
-function citations(): Quote[] {
-  return readKeyed<CitationRecord>('items/citations.json')
-    .filter(isPublic)
-    .flatMap(({ slug, text, lang, translations, credits, concepts, attribution }): Quote[] =>
-      text
-        ? [
-            {
-              slug,
-              kind: 'citation',
-              text,
-              lang,
-              translation: siteTranslation(lang, translations),
-              author: mainAuthor(credits),
-              people: [...new Set(credits.map((c) => c.agent))],
-              concepts: concepts ?? [],
-              attribution,
-            },
-          ]
-        : [],
-    );
+function mainAuthor(credits: { agent: IdRef; roles: string[] }[]): string | undefined {
+  return (credits.find((c) => c.roles.includes('author')) ?? credits[0])?.agent.id;
 }
 
-function aphorisms(): Quote[] {
-  return readKeyed<AphorismRecord>('journal/aphorismes.json')
-    .filter((record) => record.kind === 'aphorisme' && isPublic(record))
-    .flatMap(({ slug, text, lang, translations, concepts }): Quote[] =>
-      text
-        ? [
-            {
-              slug,
-              kind: 'aphorisme',
-              text,
-              lang,
-              translation: siteTranslation(lang, translations),
-              author: PEN_NAME.slug,
-              people: [PEN_NAME.slug],
-              concepts: concepts ?? [],
-            },
-          ]
-        : [],
-    );
+const ids = (refs: IdRef[] = []): string[] => refs.map((ref) => ref.id);
+
+async function citations(): Promise<Quote[]> {
+  return inFileOrder(await getCollection('quotes', ({ data }) => isPublic(data))).map(
+    ({ id, data: { text, lang, translations, credits, concepts, attribution } }): Quote => ({
+      slug: id,
+      kind: 'citation',
+      text,
+      lang,
+      translation: siteTranslation(lang, translations),
+      author: mainAuthor(credits),
+      people: [...new Set(credits.map((c) => c.agent.id))],
+      concepts: ids(concepts),
+      attribution,
+    }),
+  );
 }
 
-export function quotes(): Quote[] {
-  return [...citations(), ...aphorisms()];
+async function aphorisms(): Promise<Quote[]> {
+  return inFileOrder(await getCollection('aphorisms', ({ data }) => isPublic(data))).map(
+    ({ id, data: { text, lang, translations, concepts } }): Quote => ({
+      slug: id,
+      kind: 'aphorisme',
+      text,
+      lang,
+      translation: siteTranslation(lang, translations),
+      author: PEN_NAME.slug,
+      people: [PEN_NAME.slug],
+      concepts: ids(concepts),
+    }),
+  );
+}
+
+export async function quotes(): Promise<Quote[]> {
+  return [...(await citations()), ...(await aphorisms())];
 }
