@@ -1,19 +1,9 @@
 ---
 import Base from '../../app/layouts/Base.astro';
 import { GITHUB_URL, OWNER_NAME, TAGLINE } from '../../shared/config';
-import { ProfileSections } from '../../widgets/profile-sections';
+import { ProfilePortrait } from '../../widgets/profile-portrait';
 ---
 
-<Base title="Profil" description={`${OWNER_NAME} — profil et où me joindre.`}>
-  <h1>{OWNER_NAME}</h1>
-  <p class="lede">{TAGLINE}</p>
-
-  <ProfileSections />
-
-  <section aria-labelledby="me-joindre">
-    <h2 id="me-joindre">Me joindre</h2>
-    <ul>
-      <li><a href={GITHUB_URL}>github.com/slashome</a></li>
-    </ul>
-  </section>
+<Base title="Profil">
+  <ProfilePortrait name={OWNER_NAME} tagline={TAGLINE} contacts={[{ href: GITHUB_URL, label: 'github.com/slashome', icon: 'github' }]} />
 </Base>

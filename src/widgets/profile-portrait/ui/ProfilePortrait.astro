@@ -1,0 +1,169 @@
+---
+import { goals, learning, skills } from '../../../entities/profile';
+import { Icon } from '../../../shared/ui/icon';
+import { initials } from '../lib/initials';
+import type { Contact } from '../model/contact';
+import ProfileSections from './ProfileSections.astro';
+
+interface Props {
+  name: string;
+  tagline: string;
+  contacts: Contact[];
+}
+
+const { name, tagline, contacts } = Astro.props;
+const lists = { skills: skills(), learning: learning(), goals: goals() };
+const hasSections = Object.values(lists).some((list) => list.length > 0);
+---
+
+<div class:list={['profile-portrait', { 'profile-portrait--with-sections': hasSections }]}>
+  <header class="profile-portrait__identity">
+    <span class="profile-portrait__monogram" aria-hidden="true">{initials(name)}</span>
+    <div class="profile-portrait__names">
+      <h1 class="profile-portrait__name">{name}</h1>
+      <p class="profile-portrait__tagline">{tagline}</p>
+    </div>
+    <section class="profile-portrait__contact" aria-labelledby="me-joindre">
+      <h2 class="profile-portrait__contact-title" id="me-joindre">Me joindre</h2>
+      <ul class="profile-portrait__contacts">
+        {
+          contacts.map((contact) => (
+            <li>
+              <a class="profile-portrait__contact-link" href={contact.href}>
+                <Icon name={contact.icon} />
+                {contact.label}
+                <Icon name="arrow-up-right" class="profile-portrait__external" />
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+  </header>
+
+  {hasSections && <ProfileSections {...lists} />}
+</div>
+
+<style>
+  .profile-portrait {
+    display: grid;
+    gap: var(--lu-space-10);
+  }
+
+  .profile-portrait--with-sections {
+    grid-template-columns: minmax(0, 20rem) minmax(0, 1fr);
+    align-items: start;
+    gap: calc(var(--lu-space-10) * 1.6);
+
+    & .profile-portrait__identity {
+      position: sticky;
+      inset-block-start: 6rem;
+    }
+  }
+
+  .profile-portrait__identity {
+    display: flex;
+    flex-direction: column;
+    gap: var(--lu-space-6);
+    max-inline-size: 40rem;
+  }
+
+  .profile-portrait__monogram {
+    display: grid;
+    place-items: center;
+    inline-size: 5.5rem;
+    block-size: 5.5rem;
+    border: 1px solid color-mix(in oklab, var(--lu-color-primary) 30%, var(--lu-color-border));
+    border-radius: var(--lu-radius-full);
+    background: color-mix(in oklab, var(--lu-color-primary) 10%, var(--lu-color-background));
+    color: var(--lu-color-primary);
+    font-size: calc(var(--lu-font-size-xl) * 1.4);
+    font-weight: var(--lu-font-weight-semibold);
+    letter-spacing: -0.02em;
+    box-shadow: 0 0 0 6px color-mix(in oklab, var(--lu-color-primary) 5%, transparent);
+  }
+
+  .profile-portrait__names {
+    display: flex;
+    flex-direction: column;
+    gap: var(--lu-space-3);
+  }
+
+  .profile-portrait__name {
+    margin: 0;
+    font-size: clamp(calc(var(--lu-font-size-xl) * 1.5), 4.5vw, calc(var(--lu-font-size-xl) * 2));
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+  }
+
+  .profile-portrait__tagline {
+    margin: 0;
+    color: var(--lu-color-muted-foreground);
+    font-size: var(--lu-font-size-lg);
+  }
+
+  .profile-portrait__contact {
+    padding-block-start: var(--lu-space-6);
+    border-block-start: 1px solid var(--lu-color-border);
+  }
+
+  .profile-portrait__contact-title {
+    margin: 0 0 var(--lu-space-3);
+    color: var(--lu-color-muted-foreground);
+    font-size: var(--lu-font-size-xs);
+    font-weight: var(--lu-font-weight-semibold);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .profile-portrait__contacts {
+    display: flex;
+    flex-direction: column;
+    gap: var(--lu-space-2);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .profile-portrait__contact-link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--lu-space-2);
+    color: var(--lu-color-foreground);
+    font-weight: var(--lu-font-weight-medium);
+    text-decoration: none;
+    border-radius: var(--lu-radius-sm);
+
+    & :global(.profile-portrait__external) {
+      --icon-size: 0.875rem;
+      color: var(--lu-color-muted-foreground);
+      transition: translate var(--lu-motion-hover-duration) var(--lu-motion-hover-easing);
+    }
+
+    &:hover {
+      color: var(--lu-color-primary);
+
+      & :global(.profile-portrait__external) {
+        color: currentColor;
+        translate: 2px -2px;
+      }
+    }
+  }
+
+  @media (max-width: 55.99rem) {
+    .profile-portrait--with-sections {
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--lu-space-10);
+
+      & .profile-portrait__identity {
+        position: static;
+      }
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .profile-portrait__contact-link :global(.profile-portrait__external) {
+      transition: none;
+    }
+  }
+</style>
