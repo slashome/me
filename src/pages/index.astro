@@ -1,72 +1,115 @@
 ---
 import Base from '../app/layouts/Base.astro';
+import { BookCover, books } from '../entities/book';
 import { people } from '../entities/person';
+import { PostCard, posts } from '../entities/post';
 import { projects } from '../entities/project';
 import { pickQuote, QuoteCard, quotes } from '../entities/quote';
 import { OWNER_NAME, TAGLINE } from '../shared/config';
-import { Stack } from '../shared/ui/stack';
+import { EmptyState } from '../shared/ui/empty-state';
+import { Icon } from '../shared/ui/icon';
+import { PageHeader } from '../shared/ui/page-header';
+import { Section } from '../shared/ui/section';
 import { ProjectGrid } from '../widgets/project-grid';
 
-const featured = projects().filter((p) => p.featured);
+const names = people();
+const featured = projects().filter((project) => project.featured);
+const [latest] = await posts();
+const reading = books().filter((book) => book.shelf === 'reading');
 const quote = pickQuote(quotes());
-const author = quote?.author ? people().get(quote.author) : undefined;
-
-const SECTIONS = [
-  { href: '/projects/', label: 'Projets', text: 'Ce que je construis.' },
-  { href: '/blog/', label: 'Blog', text: "Ce que j'écris." },
-  { href: '/culture/quotes/', label: 'Culture', text: 'Ce que je garde : citations et livres.' },
-  { href: '/profile/', label: 'Profil', text: 'Qui je suis, où me joindre.' },
-];
+const author = quote?.author ? names.get(quote.author) : undefined;
+const authorNames = (slugs: string[]): string[] => slugs.map((slug) => names.get(slug)?.name ?? slug);
 ---
 
-<Base title={OWNER_NAME} description={`${OWNER_NAME} — ${TAGLINE}`}>
-  <Stack gap="8">
-    <header>
-      <h1>{OWNER_NAME}</h1>
-      <p class="lede">{TAGLINE}</p>
-    </header>
+<Base title={OWNER_NAME}>
+  <div class="home">
+    <PageHeader size="display" title={OWNER_NAME} description={TAGLINE}>
+      <Fragment slot="meta">
+        <a class="lu-button" href="/projects/">
+          Voir les projets
+          <Icon name="arrow-right" />
+        </a>
+        <a class="lu-button lu-button--outline" href="/profile/">Profil</a>
+      </Fragment>
+    </PageHeader>
 
-    <section aria-labelledby="a-la-une">
-      <h2 id="a-la-une">Projets à la une</h2>
+    <Section title="Projets à la une" id="projets" href="/projects/" linkLabel="Voir tous les projets">
       <ProjectGrid projects={featured} headingLevel="h3" />
-    </section>
+    </Section>
+
+    <div class="home__pair">
+      <Section title="Dernier billet" id="dernier-billet" href="/blog/" linkLabel="Tous les billets">
+        {latest ? <PostCard post={latest} headingLevel="h3" variant="feature" /> : <EmptyState title="Aucun billet" />}
+      </Section>
+
+      <Section title="En cours de lecture" id="lecture" href="/culture/books/" linkLabel="Tous les livres">
+        {
+          reading.length > 0 ? (
+            <ul class="home__reading">
+              {reading.map((book) => (
+                <li>
+                  <BookCover book={book} authorNames={authorNames(book.authors)} showShelf={false} />
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <EmptyState title="Aucune lecture en cours" />
+          )
+        }
+      </Section>
+    </div>
 
     {
       quote && (
-        <section aria-labelledby="citation">
-          <h2 id="citation">Une citation</h2>
-          <QuoteCard quote={quote}>
-            {author && <cite slot="author">{author.name}</cite>}
+        <Section title="Une citation" id="citation" href="/culture/quotes/" linkLabel="Toutes les citations">
+          <QuoteCard quote={quote} size="feature">
+            {author && <cite slot="author" class="home__author">{author.name}</cite>}
           </QuoteCard>
-        </section>
+        </Section>
       )
     }
-
-    <nav aria-labelledby="sections">
-      <h2 id="sections">Ailleurs sur le site</h2>
-      <ul class="sections">
-        {
-          SECTIONS.map(({ href, label, text }) => (
-            <li>
-              <a href={href}>{label}</a> — {text}
-            </li>
-          ))
-        }
-      </ul>
-    </nav>
-  </Stack>
+  </div>
 </Base>
 
 <style>
-  h2 {
-    margin-block-start: 0;
-  }
-
-  .sections {
+  .home {
     display: flex;
     flex-direction: column;
-    gap: var(--lu-space-2);
+    gap: calc(var(--lu-space-10) * 1.6);
+    margin-block-start: calc(-1 * var(--lu-space-10));
+
+    & > :global(.page-header) {
+      margin-block-end: calc(-1 * var(--lu-space-6));
+    }
+
+    & :global(.page-header__meta) {
+      gap: var(--lu-space-3);
+      margin-block-start: var(--lu-space-4);
+    }
+  }
+
+  .home__pair {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    gap: var(--lu-space-10);
+  }
+
+  .home__reading {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(10rem, 13rem));
+    gap: var(--lu-space-5);
     margin: 0;
-    padding-inline-start: var(--lu-space-5);
+    padding: 0;
+    list-style: none;
+  }
+
+  .home__author {
+    font-style: normal;
+  }
+
+  @media (max-width: 55.99rem) {
+    .home__pair {
+      grid-template-columns: minmax(0, 1fr);
+    }
   }
 </style>
