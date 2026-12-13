@@ -1,0 +1,102 @@
+---
+import { render } from 'astro:content';
+import { PostDate, readingMinutes, readingTimeLabel, type AdjacentPosts, type Post } from '../../../entities/post';
+import { Breadcrumb } from '../../../shared/ui/breadcrumb';
+import { Container } from '../../../shared/ui/container';
+import { MetaList } from '../../../shared/ui/meta-list';
+import { PageHeader } from '../../../shared/ui/page-header';
+import PostPager from './PostPager.astro';
+
+interface Props {
+  post: Post;
+  adjacent: AdjacentPosts;
+}
+
+const { post, adjacent } = Astro.props;
+const { Content } = await render(post);
+const minutes = readingMinutes(post.body ?? '');
+---
+
+<Container as="article" size="measure" class="post-article">
+  <PageHeader title={post.data.title} description={post.data.description}>
+    <Breadcrumb slot="breadcrumb" label="Fil d'Ariane" trail={[{ href: '/blog/', label: 'Blog' }, { label: post.data.title }]} />
+    <MetaList slot="meta">
+      <li><PostDate date={post.data.date} /></li>
+      <li>{readingTimeLabel(minutes)}</li>
+      {post.data.tags.length > 0 && <li>{post.data.tags.map((tag) => <span class="lu-tag">{tag}</span>)}</li>}
+    </MetaList>
+  </PageHeader>
+
+  <div class="lu-markdown post-article__body">
+    <Content />
+  </div>
+
+  <footer class="post-article__footer">
+    <PostPager {...adjacent} />
+  </footer>
+</Container>
+
+<style>
+  .post-article__body {
+    max-inline-size: none;
+    font-size: var(--lu-font-size-lg);
+    line-height: 1.75;
+
+    & > :global(* + *) {
+      margin-block-start: 1.1em;
+    }
+
+    & :global(h2) {
+      margin-block-start: 2.2em;
+      padding-block-end: 0;
+      border: 0;
+      font-size: var(--lu-font-size-xl);
+      letter-spacing: -0.015em;
+    }
+
+    & :global(h3) {
+      margin-block-start: 1.8em;
+      font-size: var(--lu-font-size-lg);
+    }
+
+    & :global(a) {
+      text-decoration: underline;
+      text-decoration-color: color-mix(in oklab, var(--lu-color-primary) 40%, transparent);
+      text-underline-offset: 0.2em;
+      transition: text-decoration-color var(--lu-motion-hover-duration) var(--lu-motion-hover-easing);
+
+      &:hover {
+        text-decoration-color: currentColor;
+      }
+    }
+
+    & :global(blockquote) {
+      padding: var(--lu-space-1) 0 var(--lu-space-1) var(--lu-space-6);
+      border-inline-start: 2px solid var(--lu-color-primary);
+      color: var(--lu-color-foreground);
+      font-size: var(--lu-font-size-xl);
+      line-height: 1.5;
+    }
+
+    & :global(pre) {
+      padding: var(--lu-space-4) var(--lu-space-5);
+      border: 1px solid var(--lu-color-border);
+      font-size: var(--lu-font-size-sm);
+      line-height: 1.65;
+    }
+
+    & :global(:not(pre) > code) {
+      border: 1px solid var(--lu-color-border);
+    }
+
+    & :global(hr) {
+      margin-block: 2.5em;
+    }
+  }
+
+  .post-article__footer {
+    margin-block-start: var(--lu-space-10);
+    padding-block-start: var(--lu-space-8);
+    border-block-start: 1px solid var(--lu-color-border);
+  }
+</style>

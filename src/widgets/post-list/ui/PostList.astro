@@ -1,0 +1,36 @@
+---
+import { PostCard, type Post } from '../../../entities/post';
+import { EmptyState } from '../../../shared/ui/empty-state';
+
+interface Props {
+  posts: Post[];
+}
+
+const { posts } = Astro.props;
+---
+
+{
+  posts.length === 0 ? (
+    <EmptyState title="Aucun billet" />
+  ) : (
+    <ul class="post-list">
+      {posts.map((post) => (
+        <li>
+          <PostCard post={post} />
+        </li>
+      ))}
+    </ul>
+  )
+}
+
+<style>
+  .post-list {
+    margin: calc(-1 * var(--lu-space-8)) 0 0;
+    padding: 0;
+    list-style: none;
+
+    & > li:last-child > :global(.post-card) {
+      border-block-end: 0;
+    }
+  }
+</style>

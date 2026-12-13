@@ -1,10 +1,11 @@
 ---
+import { longDate } from '../lib/date';
+
 interface Props {
   date: Date;
 }
 
 const { date } = Astro.props;
-const format = new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long' });
 ---
 
-<time datetime={date.toISOString()}>{format.format(date)}</time>
+<time datetime={date.toISOString()}>{longDate(date)}</time>

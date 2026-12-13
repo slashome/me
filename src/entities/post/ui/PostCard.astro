@@ -1,0 +1,203 @@
+---
+import { Icon } from '../../../shared/ui/icon';
+import { dateParts, longDate } from '../lib/date';
+import { readingMinutes, readingTimeLabel } from '../lib/reading-time';
+import { postHref, type Post } from '../model/post';
+
+interface Props {
+  post: Post;
+  headingLevel?: 'h2' | 'h3';
+  variant?: 'row' | 'feature';
+}
+
+const { post, headingLevel: Heading = 'h2', variant = 'row' } = Astro.props;
+const { day, monthYear } = dateParts(post.data.date);
+const minutes = readingMinutes(post.body ?? '');
+---
+
+<article class:list={['post-card', `post-card--${variant}`]}>
+  <time class="post-card__date" datetime={post.data.date.toISOString()} aria-label={longDate(post.data.date)}>
+    <span class="post-card__day" aria-hidden="true">{day}</span>
+    <span class="post-card__month" aria-hidden="true">{monthYear}</span>
+  </time>
+  <div class="post-card__main">
+    <Heading class="post-card__title">
+      <a class="post-card__link" href={postHref(post)}>{post.data.title}</a>
+    </Heading>
+    <p class="post-card__lede">{post.data.description}</p>
+    <p class="post-card__meta">
+      <span>{readingTimeLabel(minutes)}</span>
+      {post.data.tags.map((tag) => <span class="lu-tag">{tag}</span>)}
+    </p>
+  </div>
+  <span class="post-card__arrow" aria-hidden="true"><Icon name="arrow-right" /></span>
+</article>
+
+<style>
+  .post-card {
+    position: relative;
+    display: grid;
+    grid-template-columns: 5.5rem 1fr auto;
+    align-items: start;
+    gap: var(--lu-space-6);
+    padding-block: var(--lu-space-8);
+    border-block-end: 1px solid var(--lu-color-border);
+  }
+
+  .post-card--feature {
+    padding: var(--lu-space-8);
+    border: 1px solid var(--lu-color-border);
+    border-radius: var(--lu-radius-lg);
+    background: var(--lu-color-background);
+    transition:
+      border-color var(--lu-motion-hover-duration) var(--lu-motion-hover-easing),
+      box-shadow var(--lu-motion-hover-duration) var(--lu-motion-hover-easing);
+
+    &:hover {
+      border-color: color-mix(in oklab, var(--lu-color-primary) 35%, var(--lu-color-border));
+      box-shadow: var(--lu-shadow-md);
+    }
+  }
+
+  .post-card__date {
+    display: flex;
+    flex-direction: column;
+    gap: var(--lu-space-1);
+    padding-block-start: var(--lu-space-1);
+    border-block-start: 2px solid var(--lu-color-primary);
+  }
+
+  .post-card__day {
+    font-size: calc(var(--lu-font-size-xl) * 1.6);
+    font-weight: var(--lu-font-weight-semibold);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.03em;
+    line-height: 1;
+  }
+
+  .post-card__month {
+    color: var(--lu-color-muted-foreground);
+    font-size: var(--lu-font-size-xs);
+    font-weight: var(--lu-font-weight-medium);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .post-card__main {
+    display: flex;
+    flex-direction: column;
+    gap: var(--lu-space-2);
+    min-inline-size: 0;
+  }
+
+  .post-card__title {
+    margin: 0;
+    font-size: calc(var(--lu-font-size-xl) * 1.2);
+    letter-spacing: -0.02em;
+  }
+
+  .post-card__link {
+    color: var(--lu-color-foreground);
+    text-decoration: none;
+    transition: color var(--lu-motion-hover-duration) var(--lu-motion-hover-easing);
+
+    &::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: var(--lu-radius-lg);
+    }
+
+    &:focus-visible {
+      outline: none;
+
+      &::after {
+        outline: 2px solid var(--lu-color-ring);
+        outline-offset: 2px;
+      }
+    }
+  }
+
+  .post-card__lede {
+    margin: 0;
+    max-inline-size: 60ch;
+    color: var(--lu-color-muted-foreground);
+  }
+
+  .post-card__meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--lu-space-2) var(--lu-space-3);
+    margin: var(--lu-space-1) 0 0;
+    color: var(--lu-color-muted-foreground);
+    font-size: var(--lu-font-size-sm);
+  }
+
+  .post-card__arrow {
+    --icon-size: 1.25rem;
+    align-self: center;
+    color: var(--lu-color-muted-foreground);
+    transition:
+      color var(--lu-motion-hover-duration) var(--lu-motion-hover-easing),
+      translate var(--lu-motion-hover-duration) var(--lu-motion-hover-easing);
+  }
+
+  .post-card:hover {
+    & .post-card__link {
+      color: var(--lu-color-primary);
+    }
+
+    & .post-card__arrow {
+      color: var(--lu-color-primary);
+      translate: 4px 0;
+    }
+  }
+
+  @media (max-width: 39.99rem) {
+    .post-card {
+      grid-template-columns: 1fr;
+      gap: var(--lu-space-3);
+    }
+
+    .post-card--feature {
+      padding: var(--lu-space-6);
+    }
+
+    .post-card__date {
+      flex-direction: row;
+      align-items: baseline;
+      gap: var(--lu-space-2);
+      border-block-start: 0;
+      padding-block-start: 0;
+    }
+
+    .post-card__day {
+      font-size: var(--lu-font-size-sm);
+      letter-spacing: 0;
+    }
+
+    .post-card__day,
+    .post-card__month {
+      color: var(--lu-color-primary);
+      font-size: var(--lu-font-size-xs);
+      font-weight: var(--lu-font-weight-semibold);
+    }
+
+    .post-card__title {
+      font-size: var(--lu-font-size-xl);
+    }
+
+    .post-card__arrow {
+      display: none;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .post-card--feature,
+    .post-card__link,
+    .post-card__arrow {
+      transition: none;
+    }
+  }
+</style>

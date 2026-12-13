@@ -1,44 +1,21 @@
 ---
-import { render } from 'astro:content';
 import Base from '../../app/layouts/Base.astro';
-import { PostDate, posts, type Post } from '../../entities/post';
-import { Breadcrumb } from '../../shared/ui/breadcrumb';
+import { adjacentPosts, posts, type AdjacentPosts, type Post } from '../../entities/post';
+import { PostArticle } from '../../widgets/post-article';
 
 export async function getStaticPaths() {
-  return (await posts()).map((post) => ({ params: { slug: post.id }, props: { post } }));
+  const all = await posts();
+  return all.map((post) => ({ params: { slug: post.id }, props: { post, adjacent: adjacentPosts(all, post) } }));
 }
 
 interface Props {
   post: Post;
+  adjacent: AdjacentPosts;
 }
 
-const { post } = Astro.props;
-const { Content } = await render(post);
+const { post, adjacent } = Astro.props;
 ---
 
 <Base title={post.data.title} description={post.data.description}>
-  <Breadcrumb label="Fil d'Ariane" trail={[{ href: '/blog/', label: 'Blog' }, { label: post.data.title }]} />
-  <article>
-    <header>
-      <h1>{post.data.title}</h1>
-      <p class="meta">
-        <PostDate date={post.data.date} />
-        {post.data.tags.map((tag) => <span class="lu-tag">{tag}</span>)}
-      </p>
-    </header>
-    <div class="lu-markdown">
-      <Content />
-    </div>
-  </article>
+  <PostArticle post={post} adjacent={adjacent} />
 </Base>
-
-<style>
-  .meta {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: var(--lu-space-2);
-    color: var(--lu-color-muted-foreground);
-    font-size: var(--lu-font-size-sm);
-  }
-</style>
