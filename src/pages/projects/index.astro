@@ -1,11 +1,10 @@
 ---
 import Base from '../../app/layouts/Base.astro';
-import { projects } from '../../entities/project';
+import { ProjectGrid, projects } from '../../entities/project';
 import { GITHUB_URL } from '../../shared/config';
 import { Icon } from '../../shared/ui/icon';
 import { MetaList } from '../../shared/ui/meta-list';
 import { PageHeader } from '../../shared/ui/page-header';
-import { ProjectGrid } from '../../widgets/project-grid';
 
 const all = projects();
 const active = all.filter((project) => project.status === 'actif').length;

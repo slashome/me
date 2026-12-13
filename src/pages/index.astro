@@ -3,14 +3,13 @@ import Base from '../app/layouts/Base.astro';
 import { BookCover, books } from '../entities/book';
 import { people } from '../entities/person';
 import { PostCard, posts } from '../entities/post';
-import { projects } from '../entities/project';
+import { ProjectGrid, projects } from '../entities/project';
 import { pickQuote, QuoteCard, quotes } from '../entities/quote';
 import { OWNER_NAME, TAGLINE } from '../shared/config';
 import { EmptyState } from '../shared/ui/empty-state';
 import { Icon } from '../shared/ui/icon';
 import { PageHeader } from '../shared/ui/page-header';
 import { Section } from '../shared/ui/section';
-import { ProjectGrid } from '../widgets/project-grid';
 
 const names = people();
 const featured = projects().filter((project) => project.featured);
