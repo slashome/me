@@ -1,10 +1,12 @@
 ---
 import { render } from 'astro:content';
-import { PostDate, readingMinutes, readingTimeLabel, type AdjacentPosts, type Post } from '../../../entities/post';
+import { POST_LANG, PostDate, postText, readingMinutes, readingTimeLabel, type AdjacentPosts, type Post } from '../../../entities/post';
+import { getLangFromUrl, localizePath, t } from '../../../shared/lib/i18n';
 import { Breadcrumb } from '../../../shared/ui/breadcrumb';
 import { Container } from '../../../shared/ui/container';
 import { MetaList } from '../../../shared/ui/meta-list';
 import { PageHeader } from '../../../shared/ui/page-header';
+import { SourceLanguage } from '../../../shared/ui/source-language';
 import PostPager from './PostPager.astro';
 
 interface Props {
@@ -15,19 +17,25 @@ interface Props {
 const { post, adjacent } = Astro.props;
 const { Content } = await render(post);
 const minutes = readingMinutes(post.body ?? '');
+const lang = getLangFromUrl(Astro.url);
 ---
 
 <Container as="article" size="measure" class="post-article">
-  <PageHeader title={post.data.title} description={post.data.description}>
-    <Breadcrumb slot="breadcrumb" label="Fil d'Ariane" trail={[{ href: '/blog/', label: 'Blog' }, { label: post.data.title }]} />
+  <PageHeader title={post.data.title} description={post.data.description} lang={POST_LANG}>
+    <Breadcrumb
+      slot="breadcrumb"
+      label={t(lang, 'layout.breadcrumb')}
+      trail={[{ href: localizePath('/blog/', lang), label: t(lang, 'nav.blog') }, { label: post.data.title, lang: POST_LANG }]}
+    />
     <MetaList slot="meta">
       <li><PostDate date={post.data.date} /></li>
-      <li>{readingTimeLabel(minutes)}</li>
-      {post.data.tags.length > 0 && <li>{post.data.tags.map((tag) => <span class="lu-tag">{tag}</span>)}</li>}
+      <li>{readingTimeLabel(minutes, lang)}</li>
+      {POST_LANG !== lang && <li><SourceLanguage localized={postText(post.data.title, lang)} /></li>}
+      {post.data.tags.length > 0 && <li lang={POST_LANG}>{post.data.tags.map((tag) => <span class="lu-tag">{tag}</span>)}</li>}
     </MetaList>
   </PageHeader>
 
-  <div class="lu-markdown post-article__body">
+  <div class="lu-markdown post-article__body" lang={POST_LANG}>
     <Content />
   </div>
 

@@ -1,6 +1,7 @@
 ---
 import { BookCover, shelfHeading, shelves, type Book } from '../../../entities/book';
 import type { Person } from '../../../entities/person';
+import { getLangFromUrl, t } from '../../../shared/lib/i18n';
 import { EmptyState } from '../../../shared/ui/empty-state';
 import { Grid } from '../../../shared/ui/grid';
 import { Section } from '../../../shared/ui/section';
@@ -11,6 +12,7 @@ interface Props {
 }
 
 const { books, people } = Astro.props;
+const lang = getLangFromUrl(Astro.url);
 
 const groups = shelves()
   .map((shelf) => ({ shelf, books: books.filter((book) => book.shelf === shelf) }))
@@ -21,11 +23,11 @@ const authorNames = (book: Book): string[] => book.authors.map((slug) => people.
 
 {
   groups.length === 0 ? (
-    <EmptyState title="Aucun livre" />
+    <EmptyState title={t(lang, 'books.none')} />
   ) : (
     <div class="book-shelf">
       {groups.map(({ shelf, books: shelved }) => (
-        <Section title={shelfHeading(shelf)} id={`etagere-${shelf}`}>
+        <Section title={shelfHeading(shelf, lang)} id={`etagere-${shelf}`}>
           <Grid as="ul" min="11rem" gap="6" class="book-shelf__grid">
             {shelved.map((book) => (
               <li>

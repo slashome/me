@@ -1,3 +1,5 @@
+import { t, type Lang } from '../../../shared/lib/i18n';
+
 const WORDS_PER_MINUTE = 220;
 
 const MARKDOWN_NOISE = /```[\s\S]*?```|`[^`]*`|!?\[([^\]]*)\]\([^)]*\)|[#>*_~-]/g;
@@ -7,4 +9,4 @@ export function readingMinutes(markdown: string): number {
   return Math.max(1, Math.round(words / WORDS_PER_MINUTE));
 }
 
-export const readingTimeLabel = (minutes: number): string => `${minutes} min de lecture`;
+export const readingTimeLabel = (minutes: number, lang: Lang): string => t(lang, 'post.readingTime')(minutes);

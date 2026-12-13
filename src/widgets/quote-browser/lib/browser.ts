@@ -1,7 +1,13 @@
 import '@slashome/lumen/sheet';
+import { DEFAULT_LANG, isLang, type Lang } from '../../../shared/lib/i18n';
 import { quoteCountLabel } from './count';
 
 const ALL = '';
+
+const pageLang = (): Lang => {
+  const lang = document.documentElement.lang;
+  return isLang(lang) ? lang : DEFAULT_LANG;
+};
 
 function bindFilter(root: HTMLElement): void {
   const group = root.querySelector<HTMLElement>('[data-quote-filter]');
@@ -18,7 +24,7 @@ function bindFilter(root: HTMLElement): void {
       item.hidden = !match;
       if (match) shown += 1;
     });
-    if (count) count.textContent = quoteCountLabel(shown);
+    if (count) count.textContent = quoteCountLabel(shown, pageLang());
   };
 
   toggles.forEach((toggle) =>

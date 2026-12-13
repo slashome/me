@@ -1,4 +1,5 @@
 ---
+import { getLangFromUrl } from '../../../shared/lib/i18n';
 import { shelfLabel } from '../lib/shelf';
 import { bookTint } from '../lib/tint';
 import type { Book } from '../model/book';
@@ -22,7 +23,7 @@ const { book, authorNames, headingLevel: Heading = 'h3', showShelf = true } = As
   {
     showShelf && book.shelf && (
       <p class="book__shelf">
-        <span class:list={['lu-badge', book.shelf === 'reading' ? 'lu-badge--primary' : 'lu-badge--outline']}>{shelfLabel(book.shelf)}</span>
+        <span class:list={['lu-badge', book.shelf === 'reading' ? 'lu-badge--primary' : 'lu-badge--outline']}>{shelfLabel(book.shelf, getLangFromUrl(Astro.url))}</span>
       </p>
     )
   }

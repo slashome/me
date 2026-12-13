@@ -1,5 +1,6 @@
 ---
 import { ProjectGrid, ProjectStatus, repoLabel, type Project } from '../../../entities/project';
+import { getLangFromUrl, localizePath, t } from '../../../shared/lib/i18n';
 import { Breadcrumb } from '../../../shared/ui/breadcrumb';
 import { Icon } from '../../../shared/ui/icon';
 import { PageHeader } from '../../../shared/ui/page-header';
@@ -12,18 +13,20 @@ interface Props {
 
 const { project, related } = Astro.props;
 const tags = project.tags ?? [];
+const lang = getLangFromUrl(Astro.url);
+const projectsHref = localizePath('/projects/', lang);
 ---
 
 <article class="project-detail">
-  <PageHeader eyebrow="Projet" title={project.name} description={project.description}>
-    <Breadcrumb slot="breadcrumb" label="Fil d'Ariane" trail={[{ href: '/projects/', label: 'Projets' }, { label: project.name }]} />
+  <PageHeader eyebrow={t(lang, 'project.eyebrow')} title={project.name} description={project.description}>
+    <Breadcrumb slot="breadcrumb" label={t(lang, 'layout.breadcrumb')} trail={[{ href: projectsHref, label: t(lang, 'nav.projects') }, { label: project.name }]} />
     {
       (project.repo || project.links?.length) && (
         <Fragment slot="actions">
           {project.repo && (
             <a class="lu-button" href={project.repo}>
               <Icon name="github" />
-              Voir le dépôt
+              {t(lang, 'project.seeRepo')}
             </a>
           )}
           {project.links?.map((link) => (
@@ -39,13 +42,13 @@ const tags = project.tags ?? [];
 
   <dl class="project-detail__facts">
     <div class="project-detail__fact">
-      <dt>Statut</dt>
+      <dt>{t(lang, 'project.status')}</dt>
       <dd><ProjectStatus status={project.status} /></dd>
     </div>
     {
       project.language && (
         <div class="project-detail__fact">
-          <dt>Langage</dt>
+          <dt>{t(lang, 'project.language')}</dt>
           <dd>{project.language}</dd>
         </div>
       )
@@ -53,7 +56,7 @@ const tags = project.tags ?? [];
     {
       tags.length > 0 && (
         <div class="project-detail__fact">
-          <dt>Étiquettes</dt>
+          <dt>{t(lang, 'project.tags')}</dt>
           <dd class="project-detail__tags">
             {tags.map((tag) => (
               <span class="lu-tag">{tag}</span>
@@ -65,7 +68,7 @@ const tags = project.tags ?? [];
     {
       project.kind && (
         <div class="project-detail__fact">
-          <dt>Type</dt>
+          <dt>{t(lang, 'project.kind')}</dt>
           <dd>{project.kind}</dd>
         </div>
       )
@@ -73,7 +76,7 @@ const tags = project.tags ?? [];
     {
       project.repo && (
         <div class="project-detail__fact">
-          <dt>Dépôt</dt>
+          <dt>{t(lang, 'project.repo')}</dt>
           <dd>
             <a class="project-detail__repo" href={project.repo}>
               {repoLabel(project.repo)}
@@ -86,7 +89,7 @@ const tags = project.tags ?? [];
 
   {
     related.length > 0 && (
-      <Section title="Projets liés" id="projets-lies" href="/projects/" linkLabel="Voir tous les projets">
+      <Section title={t(lang, 'project.related')} id="projets-lies" href={projectsHref} linkLabel={t(lang, 'home.allProjects')}>
         <ProjectGrid projects={related} headingLevel="h3" />
       </Section>
     )

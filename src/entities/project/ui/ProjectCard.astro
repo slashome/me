@@ -1,4 +1,5 @@
 ---
+import { getLangFromUrl } from '../../../shared/lib/i18n';
 import { Card } from '../../../shared/ui/card';
 import { Icon } from '../../../shared/ui/icon';
 import { projectHref } from '../lib/href';
@@ -11,10 +12,11 @@ interface Props {
 }
 
 const { project, headingLevel: Heading = 'h2' } = Astro.props;
+const lang = getLangFromUrl(Astro.url);
 const tags = project.tags ?? [];
 ---
 
-<Card href={projectHref(project)} class="project-card">
+<Card href={projectHref(project, lang)} class="project-card">
   <div slot="header" class="project-card__top">
     <Heading class="project-card__name">{project.name}</Heading>
     <ProjectStatus status={project.status} />

@@ -1,16 +1,36 @@
+import { localizePath, t, type Lang, type MessageKey } from '../lib/i18n';
 import type { NavLink } from '../lib/navigation';
 
 export type NavItem = NavLink;
 
-export const NAVIGATION: NavItem[] = [
-  { href: '/', label: 'Accueil' },
-  { href: '/projects/', label: 'Projets' },
-  { href: '/profile/', label: 'Profil' },
-  { href: '/blog/', label: 'Blog' },
-  { href: '/culture/quotes/', label: 'Culture', match: '/culture/' },
+interface NavEntry {
+  href: string;
+  label: MessageKey & `nav.${string}`;
+  match?: string;
+  exact?: boolean;
+}
+
+const MAIN: NavEntry[] = [
+  { href: '/', label: 'nav.home', exact: true },
+  { href: '/projects/', label: 'nav.projects' },
+  { href: '/profile/', label: 'nav.profile' },
+  { href: '/blog/', label: 'nav.blog' },
+  { href: '/culture/quotes/', label: 'nav.culture', match: '/culture/' },
 ];
 
-export const CULTURE_NAVIGATION: NavItem[] = [
-  { href: '/culture/quotes/', label: 'Citations' },
-  { href: '/culture/books/', label: 'Livres' },
+const CULTURE: NavEntry[] = [
+  { href: '/culture/quotes/', label: 'nav.quotes' },
+  { href: '/culture/books/', label: 'nav.books' },
 ];
+
+const localizeEntries = (entries: NavEntry[], lang: Lang): NavItem[] =>
+  entries.map(({ href, label, match, exact }) => ({
+    href: localizePath(href, lang),
+    label: t(lang, label),
+    match: match && localizePath(match, lang),
+    exact,
+  }));
+
+export const navigation = (lang: Lang): NavItem[] => localizeEntries(MAIN, lang);
+
+export const cultureNavigation = (lang: Lang): NavItem[] => localizeEntries(CULTURE, lang);

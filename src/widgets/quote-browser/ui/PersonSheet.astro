@@ -1,6 +1,7 @@
 ---
 import type { Person } from '../../../entities/person';
 import { QuoteCard, type Quote } from '../../../entities/quote';
+import { getLangFromUrl } from '../../../shared/lib/i18n';
 import { quoteCountLabel } from '../lib/count';
 
 interface Props {
@@ -9,12 +10,13 @@ interface Props {
 }
 
 const { person, quotes } = Astro.props;
+const lang = getLangFromUrl(Astro.url);
 ---
 
 <template data-person-template={person.slug} data-name={person.name}>
   <div class="person-sheet">
     {person.bio && <p class="person-sheet__bio">{person.bio}</p>}
-    <h3 class="person-sheet__count">{quoteCountLabel(quotes.length)}</h3>
+    <h3 class="person-sheet__count">{quoteCountLabel(quotes.length, lang)}</h3>
     <ul class="person-sheet__list">
       {
         quotes.map((quote) => (

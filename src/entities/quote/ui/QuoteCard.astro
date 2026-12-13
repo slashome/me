@@ -1,5 +1,8 @@
 ---
+import { getLangFromUrl } from '../../../shared/lib/i18n';
+import { SourceLanguage } from '../../../shared/ui/source-language';
 import { attributionLabel } from '../lib/attribution';
+import { localizedQuote } from '../lib/localized';
 import type { Quote } from '../model/quote';
 
 interface Props {
@@ -8,23 +11,19 @@ interface Props {
 }
 
 const { quote, size = 'default' } = Astro.props;
+const lang = getLangFromUrl(Astro.url);
+const shown = localizedQuote(quote, lang);
 ---
 
 <figure class:list={['quote-card', `quote-card--${size}`]}>
   <span class="quote-card__mark" aria-hidden="true">“</span>
-  <blockquote class="quote-card__text" lang={quote.lang}>{quote.text}</blockquote>
-  {
-    quote.translation && (
-      <p class="quote-card__translation" lang={quote.translation.lang}>
-        {quote.translation.text}
-      </p>
-    )
-  }
+  <blockquote class="quote-card__text" lang={shown.lang}>{shown.text}</blockquote>
+  <SourceLanguage localized={shown} class="quote-card__source" />
   {
     (Astro.slots.has('author') || quote.attribution) && (
       <figcaption class="quote-card__caption">
         <slot name="author" />
-        {quote.attribution && <span class="lu-badge lu-badge--outline">{attributionLabel(quote.attribution)}</span>}
+        {quote.attribution && <span class="lu-badge lu-badge--outline">{attributionLabel(quote.attribution, lang)}</span>}
       </figcaption>
     )
   }
@@ -71,14 +70,6 @@ const { quote, size = 'default' } = Astro.props;
     text-wrap: pretty;
   }
 
-  .quote-card__translation {
-    margin: 0;
-    padding-inline-start: var(--lu-space-3);
-    border-inline-start: 2px solid var(--lu-color-border);
-    color: var(--lu-color-muted-foreground);
-    font-size: var(--lu-font-size-sm);
-  }
-
   .quote-card__caption {
     display: flex;
     flex-wrap: wrap;
@@ -119,10 +110,6 @@ const { quote, size = 'default' } = Astro.props;
       line-height: 1.35;
       letter-spacing: -0.02em;
       text-wrap: balance;
-    }
-
-    & .quote-card__translation {
-      font-size: var(--lu-font-size-base);
     }
   }
 

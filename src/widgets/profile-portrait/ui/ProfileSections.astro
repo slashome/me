@@ -1,5 +1,6 @@
 ---
-import { describeLevel, levelIndex, levelLabels, type Goal, type Learning, type Skill } from '../../../entities/profile';
+import { levelDescriber, levelIndex, levelLabels, type Goal, type Learning, type Skill } from '../../../entities/profile';
+import { getLangFromUrl, t } from '../../../shared/lib/i18n';
 import { Card } from '../../../shared/ui/card';
 import { Grid } from '../../../shared/ui/grid';
 import { LevelScale } from '../../../shared/ui/level-scale';
@@ -12,13 +13,15 @@ interface Props {
 }
 
 const { skills, learning, goals } = Astro.props;
-const levels = levelLabels();
+const lang = getLangFromUrl(Astro.url);
+const levels = levelLabels(lang);
+const describeLevel = levelDescriber(lang);
 ---
 
 <div class="profile-sections">
   {
     skills.length > 0 && (
-      <Section title="Compétences" id="competences">
+      <Section title={t(lang, 'profile.skills')} id="competences">
         <dl class="profile-sections__skills">
           {skills.map((skill) => (
             <div class="profile-sections__skill">
@@ -36,7 +39,7 @@ const levels = levelLabels();
 
   {
     learning.length > 0 && (
-      <Section title="J'apprends" id="j-apprends">
+      <Section title={t(lang, 'profile.learning')} id="j-apprends">
         <Grid as="ul" min="14rem" gap="4" class="profile-sections__cards">
           {learning.map((entry) => (
             <li>
@@ -53,7 +56,7 @@ const levels = levelLabels();
 
   {
     goals.length > 0 && (
-      <Section title="Objectifs" id="objectifs">
+      <Section title={t(lang, 'profile.goals')} id="objectifs">
         <Grid as="ul" min="14rem" gap="4" class="profile-sections__cards">
           {goals.map((goal) => (
             <li>

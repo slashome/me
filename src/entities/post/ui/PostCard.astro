@@ -1,8 +1,10 @@
 ---
+import { dateParts, getLangFromUrl, longDate } from '../../../shared/lib/i18n';
 import { Icon } from '../../../shared/ui/icon';
-import { dateParts, longDate } from '../lib/date';
+import { SourceLanguage } from '../../../shared/ui/source-language';
+import { localizedPostHref, POST_LANG, postText } from '../lib/lang';
 import { readingMinutes, readingTimeLabel } from '../lib/reading-time';
-import { postHref, type Post } from '../model/post';
+import type { Post } from '../model/post';
 
 interface Props {
   post: Post;
@@ -11,24 +13,27 @@ interface Props {
 }
 
 const { post, headingLevel: Heading = 'h2', variant = 'row' } = Astro.props;
-const { day, monthYear } = dateParts(post.data.date);
+const lang = getLangFromUrl(Astro.url);
+const { day, monthYear } = dateParts(post.data.date, lang);
+const title = postText(post.data.title, lang);
 const minutes = readingMinutes(post.body ?? '');
 ---
 
 <article class:list={['post-card', `post-card--${variant}`]}>
   <time class="post-card__date" datetime={post.data.date.toISOString()}>
-    <span class="lu-visually-hidden">{longDate(post.data.date)}</span>
+    <span class="lu-visually-hidden">{longDate(post.data.date, lang)}</span>
     <span class="post-card__day" aria-hidden="true">{day}</span>
     <span class="post-card__month" aria-hidden="true">{monthYear}</span>
   </time>
   <div class="post-card__main">
-    <Heading class="post-card__title">
-      <a class="post-card__link" href={postHref(post)}>{post.data.title}</a>
+    <Heading class="post-card__title" lang={POST_LANG}>
+      <a class="post-card__link" href={localizedPostHref(post, lang)}>{post.data.title}</a>
     </Heading>
-    <p class="post-card__lede">{post.data.description}</p>
+    <p class="post-card__lede" lang={POST_LANG}>{post.data.description}</p>
     <p class="post-card__meta">
-      <span>{readingTimeLabel(minutes)}</span>
-      {post.data.tags.map((tag) => <span class="lu-tag">{tag}</span>)}
+      <span>{readingTimeLabel(minutes, lang)}</span>
+      <SourceLanguage localized={title} />
+      {post.data.tags.map((tag) => <span class="lu-tag" lang={POST_LANG}>{tag}</span>)}
     </p>
   </div>
   <span class="post-card__arrow" aria-hidden="true"><Icon name="arrow-right" /></span>

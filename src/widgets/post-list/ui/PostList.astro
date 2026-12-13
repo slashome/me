@@ -1,5 +1,6 @@
 ---
 import { PostCard, type Post } from '../../../entities/post';
+import { getLangFromUrl, t } from '../../../shared/lib/i18n';
 import { EmptyState } from '../../../shared/ui/empty-state';
 
 interface Props {
@@ -11,7 +12,7 @@ const { posts } = Astro.props;
 
 {
   posts.length === 0 ? (
-    <EmptyState title="Aucun billet" />
+    <EmptyState title={t(getLangFromUrl(Astro.url), 'home.noPost')} />
   ) : (
     <ul class="post-list">
       {posts.map((post) => (
