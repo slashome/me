@@ -105,7 +105,7 @@ const { quote, size = 'default' } = Astro.props;
   .quote-card--feature {
     gap: var(--lu-space-6);
     padding: clamp(var(--lu-space-6), 5vw, calc(var(--lu-space-10) * 1.6));
-    padding-block-start: clamp(var(--lu-space-10), 7vw, calc(var(--lu-space-10) * 2));
+    padding-block-start: clamp(calc(var(--lu-space-10) * 1.7), 7vw, calc(var(--lu-space-10) * 2));
 
     & .quote-card__mark {
       inset-block-start: clamp(var(--lu-space-1), 2vw, var(--lu-space-6));
