@@ -4,7 +4,7 @@ import { BookCover, books } from '../entities/book';
 import { people } from '../entities/person';
 import { PostCard, posts } from '../entities/post';
 import { ProjectGrid, projects } from '../entities/project';
-import { pickQuote, QuoteCard, quotes } from '../entities/quote';
+import { RandomQuote } from '../features/random-quote';
 import { OWNER_NAME, TAGLINE } from '../shared/config';
 import { EmptyState } from '../shared/ui/empty-state';
 import { Icon } from '../shared/ui/icon';
@@ -15,8 +15,6 @@ const names = people();
 const featured = projects().filter((project) => project.featured);
 const [latest] = await posts();
 const reading = books().filter((book) => book.shelf === 'reading');
-const quote = pickQuote(quotes());
-const author = quote?.author ? names.get(quote.author) : undefined;
 const authorNames = (slugs: string[]): string[] => slugs.map((slug) => names.get(slug)?.name ?? slug);
 ---
 
@@ -31,6 +29,8 @@ const authorNames = (slugs: string[]): string[] => slugs.map((slug) => names.get
         <a class="lu-button lu-button--outline" href="/profile/">Profil</a>
       </Fragment>
     </PageHeader>
+
+    <RandomQuote />
 
     <Section title="Projets à la une" id="projets" href="/projects/" linkLabel="Voir tous les projets">
       <ProjectGrid projects={featured} headingLevel="h3" />
@@ -57,16 +57,6 @@ const authorNames = (slugs: string[]): string[] => slugs.map((slug) => names.get
         }
       </Section>
     </div>
-
-    {
-      quote && (
-        <Section title="Une citation" id="citation" href="/culture/quotes/" linkLabel="Toutes les citations">
-          <QuoteCard quote={quote} size="feature">
-            {author && <cite slot="author" class="home__author">{author.name}</cite>}
-          </QuoteCard>
-        </Section>
-      )
-    }
   </div>
 </Base>
 
@@ -100,10 +90,6 @@ const authorNames = (slugs: string[]): string[] => slugs.map((slug) => names.get
     margin: 0;
     padding: 0;
     list-style: none;
-  }
-
-  .home__author {
-    font-style: normal;
   }
 
   @media (max-width: 55.99rem) {
