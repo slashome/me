@@ -1,4 +1,4 @@
-type Current = 'page' | 'true' | undefined;
+export type Current = 'page' | 'true' | undefined;
 
 const trimSlash = (path: string): string => path.replace(/\/+$/, '') || '/';
 

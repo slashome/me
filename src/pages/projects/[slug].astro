@@ -2,7 +2,7 @@
 import Base from '../../app/layouts/Base.astro';
 import { projects, statusLabel, type Project } from '../../entities/project';
 import { Stack } from '../../shared/ui/stack';
-import { Breadcrumb } from '../../widgets/breadcrumb';
+import { Breadcrumb } from '../../shared/ui/breadcrumb';
 
 export function getStaticPaths() {
   return projects().map((project) => ({ params: { slug: project.slug }, props: { project } }));
@@ -17,7 +17,7 @@ const stack = [project.language, ...(project.tags ?? [])].filter((entry): entry 
 ---
 
 <Base title={project.name} description={project.description}>
-  <Breadcrumb trail={[{ href: '/projects/', label: 'Projets' }, { label: project.name }]} />
+  <Breadcrumb label="Fil d'Ariane" trail={[{ href: '/projects/', label: 'Projets' }, { label: project.name }]} />
   <Stack gap="6">
     <header>
       <h1>{project.name}</h1>

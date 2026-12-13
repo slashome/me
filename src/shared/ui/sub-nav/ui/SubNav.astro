@@ -1,0 +1,69 @@
+---
+import { currentState, type NavLink } from '../../../lib/navigation';
+
+interface Props {
+  links: NavLink[];
+  label: string;
+}
+
+const { links, label } = Astro.props;
+const pathname = Astro.url.pathname;
+---
+
+<nav class="sub-nav" aria-label={label}>
+  <ul class="sub-nav__list">
+    {
+      links.map((link) => (
+        <li>
+          <a class="sub-nav__link" href={link.href} aria-current={currentState(link.href, pathname, link.match)}>
+            {link.label}
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</nav>
+
+<style>
+  .sub-nav__list {
+    display: inline-flex;
+    gap: var(--lu-space-1);
+    margin: 0;
+    padding: var(--lu-space-1);
+    border: 1px solid var(--lu-color-border);
+    border-radius: var(--lu-radius-lg);
+    background: var(--lu-color-muted);
+    list-style: none;
+  }
+
+  .sub-nav__link {
+    display: inline-flex;
+    align-items: center;
+    block-size: var(--lu-control-height-sm);
+    padding-inline: var(--lu-space-4);
+    border-radius: var(--lu-radius-md);
+    color: var(--lu-color-muted-foreground);
+    font-size: var(--lu-font-size-sm);
+    font-weight: var(--lu-font-weight-medium);
+    text-decoration: none;
+    transition:
+      color var(--lu-motion-hover-duration) var(--lu-motion-hover-easing),
+      background-color var(--lu-motion-hover-duration) var(--lu-motion-hover-easing);
+
+    &:hover {
+      color: var(--lu-color-foreground);
+    }
+
+    &[aria-current] {
+      background: var(--lu-color-background);
+      color: var(--lu-color-foreground);
+      box-shadow: var(--lu-shadow-sm);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .sub-nav__link {
+      transition: none;
+    }
+  }
+</style>
