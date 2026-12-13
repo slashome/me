@@ -21,7 +21,7 @@ interface BookRecord {
   private?: boolean;
 }
 
-const SHELF_ORDER: Shelf[] = ['reading', 'read', 'unread', 'wanted'];
+export const SHELF_ORDER: Shelf[] = ['reading', 'read', 'unread', 'wanted'];
 
 const shelfRank = (shelf?: Shelf): number => (shelf ? SHELF_ORDER.indexOf(shelf) : SHELF_ORDER.length);
 

@@ -1,0 +1,62 @@
+---
+import { BookCover, shelfHeading, shelves, type Book } from '../../../entities/book';
+import type { Person } from '../../../entities/person';
+import { EmptyState } from '../../../shared/ui/empty-state';
+import { Grid } from '../../../shared/ui/grid';
+import { Section } from '../../../shared/ui/section';
+
+interface Props {
+  books: Book[];
+  people: Map<string, Person>;
+}
+
+const { books, people } = Astro.props;
+
+const groups = shelves()
+  .map((shelf) => ({ shelf, books: books.filter((book) => book.shelf === shelf) }))
+  .filter((group) => group.books.length > 0);
+
+const authorNames = (book: Book): string[] => book.authors.map((slug) => people.get(slug)?.name ?? slug);
+---
+
+{
+  groups.length === 0 ? (
+    <EmptyState title="Aucun livre" />
+  ) : (
+    <div class="book-shelf">
+      {groups.map(({ shelf, books: shelved }) => (
+        <Section title={shelfHeading(shelf)} id={`etagere-${shelf}`}>
+          <Grid as="ul" min="11rem" gap="6" class="book-shelf__grid">
+            {shelved.map((book) => (
+              <li>
+                <BookCover book={book} authorNames={authorNames(book)} showShelf={false} />
+              </li>
+            ))}
+          </Grid>
+        </Section>
+      ))}
+    </div>
+  )
+}
+
+<style>
+  .book-shelf {
+    display: flex;
+    flex-direction: column;
+    gap: var(--lu-space-10);
+  }
+
+  .book-shelf :global(.book-shelf__grid) {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 11rem), 13rem));
+  }
+
+  @media (max-width: 39.99rem) {
+    .book-shelf :global(.book-shelf__grid) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--lu-space-4);
+    }
+  }
+</style>
