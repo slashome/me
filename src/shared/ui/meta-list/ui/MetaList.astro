@@ -1,0 +1,38 @@
+---
+interface Props {
+  label?: string;
+}
+
+const { label } = Astro.props;
+---
+
+<ul class="meta-list" aria-label={label}>
+  <slot />
+</ul>
+
+<style>
+  .meta-list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--lu-space-1) 0;
+    margin: 0;
+    padding: 0;
+    color: var(--lu-color-muted-foreground);
+    font-size: var(--lu-font-size-sm);
+    list-style: none;
+
+    & > :global(li) {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--lu-space-1-5);
+    }
+
+    & > :global(li + li)::before {
+      content: '·';
+      margin-inline: var(--lu-space-2);
+      color: var(--lu-color-border);
+      font-weight: var(--lu-font-weight-semibold);
+    }
+  }
+</style>

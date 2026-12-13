@@ -1,0 +1,18 @@
+---
+interface Props {
+  title: string;
+}
+
+const { title } = Astro.props;
+---
+
+<div class="lu-empty-state empty-state">
+  <p class="lu-empty-state__title">{title}</p>
+  <slot />
+</div>
+
+<style>
+  .empty-state {
+    background: color-mix(in oklab, var(--lu-color-muted) 40%, transparent);
+  }
+</style>
