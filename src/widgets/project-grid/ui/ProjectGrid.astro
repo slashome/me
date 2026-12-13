@@ -10,7 +10,7 @@ interface Props {
 const { projects, headingLevel } = Astro.props;
 ---
 
-<Grid as="ul" min="16rem" class="project-grid">
+<Grid as="ul" min="18rem" gap="5" class="project-grid">
   {
     projects.map((project) => (
       <li>

@@ -1,13 +1,14 @@
 ---
 interface Props {
   href?: string;
+  class?: string;
 }
 
-const { href } = Astro.props;
+const { href, class: className } = Astro.props;
 const Tag = href ? 'a' : 'article';
 ---
 
-<Tag class:list={['card', { 'card--link': href }]} href={href}>
+<Tag class:list={['card', { 'card--link': href }, className]} href={href}>
   {
     Astro.slots.has('media') && (
       <div class="card__media">
@@ -42,20 +43,26 @@ const Tag = href ? 'a' : 'article';
   .card {
     display: flex;
     flex-direction: column;
+    gap: var(--lu-space-3);
     overflow: hidden;
+    padding: var(--lu-space-6);
     border: 1px solid var(--lu-color-border);
     border-radius: var(--lu-radius-lg);
     background: var(--lu-color-background);
     color: var(--lu-color-foreground);
-    box-shadow: var(--lu-shadow-sm);
   }
 
   .card--link {
     text-decoration: none;
-    transition: box-shadow var(--lu-motion-hover-duration) var(--lu-motion-hover-easing);
+    transition:
+      border-color var(--lu-motion-hover-duration) var(--lu-motion-hover-easing),
+      box-shadow var(--lu-motion-hover-duration) var(--lu-motion-hover-easing),
+      translate var(--lu-motion-hover-duration) var(--lu-motion-hover-easing);
 
     &:hover {
+      border-color: color-mix(in oklab, var(--lu-color-primary) 35%, var(--lu-color-border));
       box-shadow: var(--lu-shadow-md);
+      translate: 0 -2px;
     }
 
     &:focus-visible {
@@ -64,38 +71,35 @@ const Tag = href ? 'a' : 'article';
     }
   }
 
-  .card__header,
-  .card__body,
-  .card__footer {
-    padding-inline: var(--lu-space-5);
-  }
+  .card__media {
+    margin: calc(-1 * var(--lu-space-6)) calc(-1 * var(--lu-space-6)) 0;
 
-  .card__header {
-    padding-block-start: var(--lu-space-5);
-    font-weight: var(--lu-font-weight-semibold);
+    & :global(img) {
+      display: block;
+      inline-size: 100%;
+      block-size: auto;
+    }
   }
 
   .card__body {
-    padding-block: var(--lu-space-3);
     color: var(--lu-color-muted-foreground);
     font-size: var(--lu-font-size-sm);
+    line-height: 1.6;
   }
 
   .card__footer {
     margin-block-start: auto;
-    padding-block-end: var(--lu-space-5);
+    padding-block-start: var(--lu-space-2);
     font-size: var(--lu-font-size-sm);
-  }
-
-  .card__media :global(img) {
-    display: block;
-    inline-size: 100%;
-    block-size: auto;
   }
 
   @media (prefers-reduced-motion: reduce) {
     .card--link {
       transition: none;
+
+      &:hover {
+        translate: none;
+      }
     }
   }
 </style>

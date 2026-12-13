@@ -1,0 +1,48 @@
+---
+import { statusLabel } from '../lib/status';
+import type { ProjectStatus } from '../model/project';
+
+interface Props {
+  status: ProjectStatus;
+}
+
+const { status } = Astro.props;
+---
+
+<span class:list={['project-status', `project-status--${status}`]}>
+  <span class="project-status__dot" aria-hidden="true"></span>
+  {statusLabel(status)}
+</span>
+
+<style>
+  .project-status {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--lu-space-1-5);
+    color: var(--lu-color-muted-foreground);
+    font-size: var(--lu-font-size-xs);
+    font-weight: var(--lu-font-weight-medium);
+    white-space: nowrap;
+  }
+
+  .project-status__dot {
+    inline-size: 0.5rem;
+    block-size: 0.5rem;
+    border: 1.5px solid var(--lu-color-muted-foreground);
+    border-radius: var(--lu-radius-full);
+  }
+
+  .project-status--actif {
+    color: var(--lu-color-foreground);
+
+    & .project-status__dot {
+      border-color: var(--lu-color-primary);
+      background: var(--lu-color-primary);
+      box-shadow: 0 0 0 3px color-mix(in oklab, var(--lu-color-primary) 18%, transparent);
+    }
+  }
+
+  .project-status--archive .project-status__dot {
+    border-style: dashed;
+  }
+</style>
