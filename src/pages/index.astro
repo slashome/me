@@ -2,7 +2,7 @@
 import Base from '../app/layouts/Base.astro';
 import { people } from '../entities/person';
 import { projects } from '../entities/project';
-import { pickQuote, QuoteBlock, quotes } from '../entities/quote';
+import { pickQuote, QuoteCard, quotes } from '../entities/quote';
 import { OWNER_NAME, TAGLINE } from '../shared/config';
 import { Stack } from '../shared/ui/stack';
 import { ProjectGrid } from '../widgets/project-grid';
@@ -35,9 +35,9 @@ const SECTIONS = [
       quote && (
         <section aria-labelledby="citation">
           <h2 id="citation">Une citation</h2>
-          <QuoteBlock quote={quote}>
+          <QuoteCard quote={quote}>
             {author && <cite slot="author">{author.name}</cite>}
-          </QuoteBlock>
+          </QuoteCard>
         </section>
       )
     }

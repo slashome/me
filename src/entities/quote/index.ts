@@ -1,4 +1,4 @@
-export { default as QuoteBlock } from './ui/QuoteBlock.astro';
+export { default as QuoteCard } from './ui/QuoteCard.astro';
 export { quotes } from './model/quote';
 export { pickQuote } from './lib/pick';
 export { attributionLabel } from './lib/attribution';

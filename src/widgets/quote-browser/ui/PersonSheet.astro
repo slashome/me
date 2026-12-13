@@ -1,0 +1,61 @@
+---
+import type { Person } from '../../../entities/person';
+import { QuoteCard, type Quote } from '../../../entities/quote';
+import { quoteCountLabel } from '../lib/count';
+
+interface Props {
+  person: Person;
+  quotes: Quote[];
+}
+
+const { person, quotes } = Astro.props;
+---
+
+<template data-person-template={person.slug} data-name={person.name}>
+  <div class="person-sheet">
+    {person.bio && <p class="person-sheet__bio">{person.bio}</p>}
+    <h3 class="person-sheet__count">{quoteCountLabel(quotes.length)}</h3>
+    <ul class="person-sheet__list">
+      {
+        quotes.map((quote) => (
+          <li>
+            <QuoteCard quote={quote} size="compact" />
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</template>
+
+<style>
+  .person-sheet {
+    display: flex;
+    flex-direction: column;
+    gap: var(--lu-space-4);
+  }
+
+  .person-sheet__bio {
+    margin: 0;
+    padding-block-end: var(--lu-space-4);
+    border-block-end: 1px solid var(--lu-color-border);
+    line-height: 1.65;
+  }
+
+  .person-sheet__count {
+    margin: 0;
+    color: var(--lu-color-muted-foreground);
+    font-size: var(--lu-font-size-xs);
+    font-weight: var(--lu-font-weight-semibold);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .person-sheet__list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--lu-space-3);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+</style>

@@ -1,4 +1,5 @@
 import '@slashome/lumen/sheet';
+import { quoteCountLabel } from './count';
 
 const ALL = '';
 
@@ -17,7 +18,7 @@ function bindFilter(root: HTMLElement): void {
       item.hidden = !match;
       if (match) shown += 1;
     });
-    if (count) count.textContent = `${shown} ${shown > 1 ? 'citations' : 'citation'}`;
+    if (count) count.textContent = quoteCountLabel(shown);
   };
 
   toggles.forEach((toggle) =>
