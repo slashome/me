@@ -1,12 +1,12 @@
 import rss from '@astrojs/rss';
 import type { APIRoute } from 'astro';
 import { postHref, posts } from '../entities/post';
-import { OWNER_NAME, SITE_NAME } from '../shared/config';
+import { OWNER_NAME, SITE_NAME, TAGLINE } from '../shared/config';
 
 export const GET: APIRoute = async (context) =>
   rss({
     title: SITE_NAME,
-    description: `Notes et articles de ${OWNER_NAME}.`,
+    description: `${OWNER_NAME} — ${TAGLINE}`,
     site: context.site!,
     trailingSlash: true,
     items: (await posts()).map((post) => ({
