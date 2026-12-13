@@ -12,7 +12,7 @@ interface Props {
 }
 
 const { name, tagline, contacts } = Astro.props;
-const lists = { skills: skills(), learning: learning(), goals: goals() };
+const lists = { skills: await skills(), learning: await learning(), goals: await goals() };
 const hasSections = Object.values(lists).some((list) => list.length > 0);
 ---
 

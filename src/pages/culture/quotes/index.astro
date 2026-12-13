@@ -12,5 +12,5 @@ import { QuoteBrowser } from '../../../widgets/quote-browser';
   <PageHeader eyebrow="Culture" title="Citations">
     <CultureNav slot="actions" />
   </PageHeader>
-  <QuoteBrowser quotes={quotes()} people={people()} concepts={concepts()} />
+  <QuoteBrowser quotes={await quotes()} people={await people()} concepts={await concepts()} />
 </Base>

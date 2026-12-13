@@ -1,6 +1,7 @@
-import { readOptionalKeyed } from '../../../shared/lib/content';
+import { getCollection } from 'astro:content';
+import { SKILL_LEVELS } from '../../../shared/lib/content';
 
-export const SKILL_LEVELS = ['decouverte', 'pratique', 'aisance', 'maitrise'] as const;
+export { SKILL_LEVELS };
 
 export type SkillLevel = (typeof SKILL_LEVELS)[number];
 
@@ -9,39 +10,28 @@ interface Visibility {
   private?: boolean;
 }
 
-export interface SkillRecord extends Visibility {
+export interface Skill {
+  slug: string;
   name: string;
   level: SkillLevel;
   note?: string;
 }
 
-export interface LearningRecord extends Visibility {
+export interface Learning {
+  slug: string;
   name: string;
   note?: string;
 }
 
-export interface GoalRecord extends Visibility {
-  name: string;
-  note?: string;
-}
+export type Goal = Learning;
 
-export type Skill = Omit<SkillRecord, keyof Visibility> & { slug: string };
-export type Learning = Omit<LearningRecord, keyof Visibility> & { slug: string };
-export type Goal = Omit<GoalRecord, keyof Visibility> & { slug: string };
+const isPublic = ({ data }: { data: Visibility }): boolean => !data.draft && !data.private;
 
-export const PROFILE_FILES = {
-  skills: 'skills.json',
-  learning: 'learning.json',
-  goals: 'goals.json',
-} as const;
+export const skills = async (): Promise<Skill[]> =>
+  (await getCollection('skills', isPublic)).map(({ id, data: { name, level, note } }) => ({ slug: id, name, level, note }));
 
-function visible<T extends Visibility & { slug: string }>(records: T[]): Omit<T, keyof Visibility>[] {
-  return records.filter((r) => !r.draft && !r.private).map(({ draft, private: hidden, ...rest }) => rest);
-}
+export const learning = async (): Promise<Learning[]> =>
+  (await getCollection('learning', isPublic)).map(({ id, data: { name, note } }) => ({ slug: id, name, note }));
 
-export const skills = (): Skill[] =>
-  visible(readOptionalKeyed<SkillRecord>(PROFILE_FILES.skills)).filter((s) => SKILL_LEVELS.includes(s.level));
-
-export const learning = (): Learning[] => visible(readOptionalKeyed<LearningRecord>(PROFILE_FILES.learning));
-
-export const goals = (): Goal[] => visible(readOptionalKeyed<GoalRecord>(PROFILE_FILES.goals));
+export const goals = async (): Promise<Goal[]> =>
+  (await getCollection('goals', isPublic)).map(({ id, data: { name, note } }) => ({ slug: id, name, note }));

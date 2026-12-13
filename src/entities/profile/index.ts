@@ -1,3 +1,3 @@
-export { goals, learning, skills, PROFILE_FILES, SKILL_LEVELS } from './model/profile';
+export { goals, learning, skills, SKILL_LEVELS } from './model/profile';
 export { describeLevel, levelIndex, levelLabels, LEVEL_LABELS } from './lib/level';
-export type { Goal, GoalRecord, Learning, LearningRecord, Skill, SkillLevel, SkillRecord } from './model/profile';
+export type { Goal, Learning, Skill, SkillLevel } from './model/profile';

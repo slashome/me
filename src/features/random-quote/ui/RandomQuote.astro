@@ -5,9 +5,9 @@ import { pickQuote, quotes as allQuotes } from '../../../entities/quote';
 import { Section } from '../../../shared/ui/section';
 import { buildQuotePayloads } from '../model/payload';
 
-const names = people();
-const subjects = concepts();
-const quotes = allQuotes();
+const names = await people();
+const subjects = await concepts();
+const quotes = await allQuotes();
 const quote = pickQuote(quotes);
 const author = quote?.author ? names.get(quote.author) : undefined;
 const quoteSubjects = quote
