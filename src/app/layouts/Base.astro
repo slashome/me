@@ -6,21 +6,24 @@ import '@fontsource/inter/400.css';
 import '@fontsource/inter/500.css';
 import '@fontsource/inter/600.css';
 import '../styles/lumen.css';
-import { GITHUB_URL, NAVIGATION, SITE_NAME } from '../../shared/config';
+import { GITHUB_URL, NAVIGATION, OWNER_NAME, SITE_NAME, TAGLINE } from '../../shared/config';
 import { AppearanceInit, AppearanceToggle } from '../../shared/ui/appearance-toggle';
 import { Container } from '../../shared/ui/container';
+import { IconButton } from '../../shared/ui/icon-button';
+import { SiteFooter } from '../../shared/ui/site-footer';
 import { SiteHeader } from '../../shared/ui/site-header';
 
 interface Props {
   title: string;
-  description: string;
+  description?: string;
 }
 
-const { title, description } = Astro.props;
+const { title, description = `${OWNER_NAME} — ${TAGLINE}` } = Astro.props;
 
 const path = Astro.url.pathname;
 const canonical = new URL(path, Astro.site);
 const fullTitle = path === '/' ? SITE_NAME : `${title} — ${SITE_NAME}`;
+const [brandRoot, ...brandRest] = SITE_NAME.split('/');
 ---
 
 <html lang="fr">
@@ -42,16 +45,23 @@ const fullTitle = path === '/' ? SITE_NAME : `${title} — ${SITE_NAME}`;
 
   <body>
     <a class="skip-link lu-button" href="#contenu">Aller au contenu</a>
-    <Container>
-      <SiteHeader name={SITE_NAME} links={NAVIGATION} navLabel="Navigation principale">
-        <AppearanceToggle slot="actions" label="Mode sombre" />
-      </SiteHeader>
-    </Container>
+    <SiteHeader name={SITE_NAME} links={NAVIGATION} navLabel="Navigation principale">
+      <Fragment slot="brand">{brandRoot}{brandRest.length > 0 && <span class="brand-suffix">/{brandRest.join('/')}</span>}</Fragment>
+      <Fragment slot="actions">
+        <IconButton href={GITHUB_URL} icon="github" label="GitHub" />
+        <IconButton href="/rss.xml" icon="rss" label="Flux RSS" />
+        <AppearanceToggle label="Mode sombre" />
+      </Fragment>
+    </SiteHeader>
     <Container as="main" id="contenu">
       <slot />
     </Container>
-    <Container as="footer" class="site-footer">
-      <a href={GITHUB_URL}>GitHub</a>
-    </Container>
+    <SiteFooter>
+      <span>{SITE_NAME}</span>
+      <Fragment slot="links">
+        <a href={GITHUB_URL}>GitHub</a>
+        <a href="/rss.xml">RSS</a>
+      </Fragment>
+    </SiteFooter>
   </body>
 </html>

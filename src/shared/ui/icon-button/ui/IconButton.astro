@@ -1,0 +1,45 @@
+---
+import type { HTMLAttributes } from 'astro/types';
+import { Icon, type IconName } from '../../icon';
+
+type Props = (HTMLAttributes<'a'> & HTMLAttributes<'button'>) & {
+  label: string;
+  icon?: IconName;
+  href?: string;
+};
+
+const { label, icon, href, class: className, ...attributes } = Astro.props;
+const Tag = href ? 'a' : 'button';
+---
+
+<Tag
+  class:list={['lu-button', 'lu-button--ghost', 'lu-button--icon', 'icon-button', className]}
+  href={href}
+  type={href ? undefined : 'button'}
+  aria-label={label}
+  title={label}
+  {...attributes}
+>
+  {icon ? <Icon name={icon} /> : <slot />}
+</Tag>
+
+<style>
+  .icon-button {
+    --icon-size: 1.125rem;
+    color: var(--lu-color-muted-foreground);
+    transition:
+      background-color var(--lu-motion-hover-duration) var(--lu-motion-hover-easing),
+      color var(--lu-motion-hover-duration) var(--lu-motion-hover-easing);
+
+    &:hover,
+    &:focus-visible {
+      color: var(--lu-color-foreground);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .icon-button {
+      transition: none;
+    }
+  }
+</style>

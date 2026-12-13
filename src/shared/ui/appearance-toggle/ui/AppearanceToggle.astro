@@ -1,4 +1,7 @@
 ---
+import { Icon } from '../../icon';
+import { IconButton } from '../../icon-button';
+
 interface Props {
   label: string;
 }
@@ -6,17 +9,45 @@ interface Props {
 const { label } = Astro.props;
 ---
 
-<button
-  type="button"
-  class="lu-button lu-button--ghost lu-button--sm"
-  aria-pressed="false"
-  data-appearance-toggle
->
-  {label}
-</button>
+<IconButton label={label} aria-pressed="false" data-appearance-toggle>
+  <span class="appearance-toggle__icon appearance-toggle__icon--to-dark"><Icon name="moon" /></span>
+  <span class="appearance-toggle__icon appearance-toggle__icon--to-light"><Icon name="sun" /></span>
+</IconButton>
 
 <script>
   import { bindAppearanceToggles } from '../lib/appearance';
 
   bindAppearanceToggles();
 </script>
+
+<style>
+  .appearance-toggle__icon {
+    display: inline-flex;
+  }
+
+  .appearance-toggle__icon--to-light {
+    display: none;
+  }
+
+  :global(:root[data-appearance='dark']) {
+    & .appearance-toggle__icon--to-dark {
+      display: none;
+    }
+
+    & .appearance-toggle__icon--to-light {
+      display: inline-flex;
+    }
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :global(:root:not([data-appearance])) {
+      & .appearance-toggle__icon--to-dark {
+        display: none;
+      }
+
+      & .appearance-toggle__icon--to-light {
+        display: inline-flex;
+      }
+    }
+  }
+</style>
