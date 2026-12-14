@@ -1,12 +1,7 @@
 ---
 import './breadcrumb.css';
-import Mark from '../../entities/brand/Mark.astro';
-
-export interface Crumb {
-  href?: string;
-  label: string;
-  lang?: string;
-}
+import { Mark } from '../../../entities/brand';
+import type { Crumb } from '../model/crumb';
 
 interface Props {
   trail: Crumb[];

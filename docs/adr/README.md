@@ -16,3 +16,4 @@ lui-même.
 | # | Décision | Statut |
 |---|---|---|
 | [0001](./0001-profile-plutot-que-a-propos.md) | `/profile/` plutôt que `/about/` ou `/character/` | Accepted |
+| [0002](./0002-full-feature-sliced-design.md) | Adopt full Feature-Sliced Design (segments + public index barrels) | Accepted |

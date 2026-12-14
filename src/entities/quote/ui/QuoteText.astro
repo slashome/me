@@ -1,9 +1,9 @@
 ---
 import './quote-text.css';
 import TranslationCredit from './TranslationCredit.astro';
-import type { Agent, Item } from '../../shared/lib/content';
-import { languageName } from '../../shared/lib/language';
-import { quoteReading } from './translations';
+import type { Agent, Item } from '../../../shared/lib/content';
+import { languageName } from '../../../shared/lib/language';
+import { quoteReading } from '../lib/translations';
 
 interface Props {
   item: Pick<Item, 'text' | 'lang' | 'translations'>;

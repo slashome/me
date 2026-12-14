@@ -1,7 +1,6 @@
 ---
 import Screen from '../app/layouts/Screen.astro';
-import ProjectCard from '../entities/project/ProjectCard.astro';
-import { projects } from '../entities/project/projects';
+import { ProjectCard, projects } from '../entities/project';
 
 const featured = projects.filter((p) => p.featured);
 const rest = projects.filter((p) => !p.featured);
