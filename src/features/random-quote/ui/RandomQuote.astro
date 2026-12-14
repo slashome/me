@@ -19,16 +19,21 @@ const payload = JSON.stringify(payloads).replace(/</g, '\\u003c');
 {
   shown && (
     <Section title={t(lang, 'home.quote')} id="citation" href={localizePath('/culture/quotes/', lang)} linkLabel={t(lang, 'home.allQuotes')} visuallyHiddenTitle>
-      <figure class="random-quote" id="random-quote" data-slug={shown.slug}>
+      <figure class="random-quote" id="random-quote" data-lang-carry="quote" data-lang-carry-value={shown.slug}>
         <span class="random-quote__mark" aria-hidden="true">
           “
         </span>
-        <blockquote class="random-quote__text" lang={shown.lang}>
-          {shown.text}
+        <blockquote class="random-quote__text" lang={shown.original.lang}>
+          {shown.original.text}
         </blockquote>
-        <p class="random-quote__source" hidden={!shown.source}>
-          {shown.source}
-        </p>
+        <div class="random-quote__note" hidden={!shown.translation && !shown.source}>
+          <p class="random-quote__translation" lang={shown.translation?.lang ?? lang} hidden={!shown.translation}>
+            {shown.translation?.text}
+          </p>
+          <p class="random-quote__source" hidden={!shown.source}>
+            {shown.source}
+          </p>
+        </div>
         <figcaption class="random-quote__caption" hidden={!shown.author}>
           <cite class="random-quote__author">{shown.author?.name}</cite>
         </figcaption>
@@ -47,15 +52,34 @@ const payload = JSON.stringify(payloads).replace(/</g, '\\u003c');
           const data = document.getElementById('random-quote-data');
           if (root && data) {
             const pool = JSON.parse(data.textContent || '[]');
-            const others = pool.filter((entry) => entry.slug !== root.dataset.slug);
-            const pick = (others.length > 0 ? others : pool)[Math.floor(Math.random() * (others.length > 0 ? others.length : pool.length))];
+            const params = new URLSearchParams(location.search);
+            const wanted = params.get('quote');
+            const kept = wanted === null ? undefined : pool.find((entry) => entry.slug === wanted);
+            if (wanted !== null) {
+              params.delete('quote');
+              const query = params.toString();
+              history.replaceState(history.state, '', `${location.pathname}${query ? `?${query}` : ''}${location.hash}`);
+            }
+            const others = pool.filter((entry) => entry.slug !== root.dataset.langCarryValue);
+            const candidates = others.length > 0 ? others : pool;
+            const pick = kept || candidates[Math.floor(Math.random() * candidates.length)];
             if (pick) {
               const cidAttribute = [...root.attributes].map((attribute) => attribute.name).find((name) => name.startsWith('data-astro-cid-'));
 
               const text = root.querySelector('.random-quote__text');
               if (text) {
-                text.textContent = pick.text;
-                text.setAttribute('lang', pick.lang);
+                text.textContent = pick.original.text;
+                text.setAttribute('lang', pick.original.lang);
+              }
+
+              const note = root.querySelector('.random-quote__note');
+              if (note) note.hidden = !pick.translation && !pick.source;
+
+              const translation = root.querySelector('.random-quote__translation');
+              if (translation) {
+                translation.hidden = !pick.translation;
+                translation.textContent = pick.translation ? pick.translation.text : '';
+                if (pick.translation) translation.setAttribute('lang', pick.translation.lang);
               }
 
               const source = root.querySelector('.random-quote__source');
@@ -85,7 +109,7 @@ const payload = JSON.stringify(payloads).replace(/</g, '\\u003c');
                 meta.hidden = pick.subjects.length === 0;
               }
 
-              root.dataset.slug = pick.slug;
+              root.dataset.langCarryValue = pick.slug;
             }
           }
         } catch {}
@@ -122,6 +146,33 @@ const payload = JSON.stringify(payloads).replace(/</g, '\\u003c');
     line-height: 1.25;
     letter-spacing: -0.02em;
     text-wrap: balance;
+  }
+
+  .random-quote__note {
+    display: flex;
+    flex-direction: column;
+    gap: var(--lu-space-1-5);
+    margin-block-start: calc(-1 * var(--lu-space-1));
+  }
+
+  .random-quote__note[hidden],
+  .random-quote__translation[hidden] {
+    display: none;
+  }
+
+  .random-quote__translation {
+    max-inline-size: 48rem;
+    margin: 0;
+    padding-inline-start: var(--lu-space-4);
+    border-inline-start: 2px solid color-mix(in oklab, var(--lu-color-primary) 35%, var(--lu-color-border));
+    color: var(--lu-color-muted-foreground);
+    font-size: clamp(var(--lu-font-size-base), 2vw, var(--lu-font-size-xl));
+    line-height: 1.5;
+    text-wrap: pretty;
+
+    &:not([hidden]) + .random-quote__source {
+      padding-inline-start: calc(var(--lu-space-4) + 2px);
+    }
   }
 
   .random-quote__source {
