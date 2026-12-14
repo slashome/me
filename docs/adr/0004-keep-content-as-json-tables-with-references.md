@@ -14,9 +14,10 @@ than it gave:
   pinned a version of the site to validate against (`.engine-version`), and a
   `repository_dispatch` token had to wake the site's deploy on every content
   merge. A change of data shape meant two pull requests.
-- The validation rules lived in a draft engine (`_draft/collection/`) that the
-  site never ran; the site itself read the files with `JSON.parse` and trusted
-  them.
+- The validation rules lived in a draft engine (`_draft/collection/`, since
+  removed; its ideas are kept in the Ariane reflexion `slashome/me#R011`) that
+  the site never ran; the site itself read the files with `JSON.parse` and
+  trusted them.
 - The files repeated what their location already said (`"type": "citation"` on
   every quote, `"kind": "aphorisme"` on every aphorism) and stored translations
   as arrays, so nothing stopped two translations into the same language.
