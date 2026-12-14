@@ -1,4 +1,4 @@
-import { defineCollection } from 'astro:content';
+import { defineCollection, reference } from 'astro:content';
 import { file, glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import {
@@ -25,8 +25,21 @@ const blog = defineCollection({
     title: z.string(),
     date: z.coerce.date(),
     description: z.string(),
+    lang: language.default('fr').describe('Language the post is written in.'),
     tags: z.array(z.string()).default([]),
     draft: z.boolean().default(false),
+  }),
+});
+
+const postTranslations = defineCollection({
+  loader: glob({ base: './src/content/blog-translations', pattern: '**/*.md' }),
+  schema: z.strictObject({
+    translationOf: reference('blog').describe('The post this file translates.'),
+    lang: language.describe('Language of this translation. Never the language of the original post.'),
+    title: z.string().min(1),
+    description: z.string().min(1),
+    tags: z.array(z.string().min(1)).default([]),
+    ...editorialTranslation,
   }),
 });
 
@@ -34,12 +47,14 @@ const people = defineCollection({
   loader: table('people'),
   schema: z
     .strictObject({
-      kind: z.enum(['person', 'group', 'organization', 'character']),
+      kind: z
+        .enum(['person', 'group', 'organization', 'character', 'software'])
+        .describe('`software` credits a program, such as a translation by Claude; it is never listed on the site.'),
       name: z.string().min(1),
       sortName: z.string().optional().describe('"Last, First" for people; leave out for a mononym or a non-person.'),
       lang: language.optional().describe('Language of `bio`. Required when there is a bio.'),
       bio: z.string().optional(),
-      translations: translations({ bio: z.string().min(1) }),
+      translations: translations({ bio: z.string().min(1), ...editorialTranslation }),
       born: partialDate.optional(),
       died: partialDate.optional(),
       gender: z.enum(['f', 'm', 'other']).optional().describe('Used to render gendered role labels. Never rendered as such.'),
@@ -52,7 +67,7 @@ const people = defineCollection({
               text: z.string().min(1),
               lang: language.optional(),
               note: z.string().optional(),
-              translations: translations({ text: z.string().min(1) }),
+              translations: translations({ text: z.string().min(1), ...editorialTranslation }),
             })
             .superRefine(noTranslationInOriginal),
         )
@@ -73,7 +88,7 @@ const concepts = defineCollection({
     .strictObject({
       name: z.string().min(1),
       lang: language,
-      translations: translations({ name: z.string().min(1) }),
+      translations: translations({ name: z.string().min(1), ...editorialTranslation }),
     })
     .superRefine(noTranslationInOriginal),
 });
@@ -145,7 +160,7 @@ const projects = defineCollection({
       name: z.string().min(1),
       lang: language.describe('Language of `description` and `tags`.'),
       description: z.string().min(1),
-      translations: translations({ description: z.string().min(1), tags: z.array(z.string().min(1)).optional() }),
+      translations: translations({ description: z.string().min(1), tags: z.array(z.string().min(1)).optional(), ...editorialTranslation }),
       status: z.enum(['actif', 'dormant', 'archive']),
       kind: z.string().optional(),
       repo: z.url({ protocol: /^https?$/ }).optional().describe('Only for a public repository.'),
@@ -161,7 +176,7 @@ const profileEntry = z.strictObject({
   name: z.string().min(1),
   lang: language,
   note: z.string().optional(),
-  translations: translations({ name: z.string().min(1), note: z.string().min(1).optional() }),
+  translations: translations({ name: z.string().min(1), note: z.string().min(1).optional(), ...editorialTranslation }),
   ...visibility,
 });
 
@@ -174,4 +189,4 @@ const learning = defineCollection({ loader: table('learning'), schema: profileEn
 
 const goals = defineCollection({ loader: table('goals'), schema: profileEntry.superRefine(noTranslationInOriginal) });
 
-export const collections = { blog, people, concepts, quotes, aphorisms, books, projects, skills, learning, goals };
+export const collections = { blog, postTranslations, people, concepts, quotes, aphorisms, books, projects, skills, learning, goals };

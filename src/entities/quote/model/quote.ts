@@ -1,6 +1,7 @@
 import { getCollection } from 'astro:content';
 import { PEN_NAME } from '../../../shared/config';
 import { inFileOrder } from '../../../shared/lib/content';
+import { translatable, type Translatable } from '../../../shared/lib/i18n';
 
 export type QuoteKind = 'citation' | 'aphorisme';
 
@@ -11,37 +12,34 @@ export interface Credit {
   roles: string[];
 }
 
-interface Translation {
-  lang: string;
-  text: string;
-}
-
 export interface Quote {
   slug: string;
   kind: QuoteKind;
-  text: string;
-  lang?: string;
-  translation?: Translation;
+  title: Translatable;
+  text: Translatable;
   author?: string;
   people: string[];
   concepts: string[];
   attribution?: Attribution;
 }
 
-const SITE_LANG = 'fr';
-
-const isPublic = (record: { draft?: boolean; private?: boolean }): boolean => !record.draft && !record.private;
-
-type Translations = Partial<Record<string, { text: string }>>;
-
 interface IdRef {
   id: string;
 }
 
-function siteTranslation(lang: string, translations: Translations = {}): Translation | undefined {
-  const translation = lang === SITE_LANG ? undefined : translations[SITE_LANG];
-  return translation ? { lang: SITE_LANG, text: translation.text } : undefined;
+interface QuoteText {
+  title: string;
+  text: string;
+  lang: string;
+  translations?: Partial<Record<string, { title?: string; text: string }>>;
 }
+
+const isPublic = (record: { draft?: boolean; private?: boolean }): boolean => !record.draft && !record.private;
+
+const texts = ({ title, text, lang, translations }: QuoteText): Pick<Quote, 'title' | 'text'> => ({
+  title: translatable(title, lang, translations, (translation) => translation.title),
+  text: translatable(text, lang, translations, (translation) => translation.text),
+});
 
 function mainAuthor(credits: { agent: IdRef; roles: string[] }[]): string | undefined {
   return (credits.find((c) => c.roles.includes('author')) ?? credits[0])?.agent.id;
@@ -51,31 +49,27 @@ const ids = (refs: IdRef[] = []): string[] => refs.map((ref) => ref.id);
 
 async function citations(): Promise<Quote[]> {
   return inFileOrder(await getCollection('quotes', ({ data }) => isPublic(data))).map(
-    ({ id, data: { text, lang, translations, credits, concepts, attribution } }): Quote => ({
+    ({ id, data }): Quote => ({
       slug: id,
       kind: 'citation',
-      text,
-      lang,
-      translation: siteTranslation(lang, translations),
-      author: mainAuthor(credits),
-      people: [...new Set(credits.map((c) => c.agent.id))],
-      concepts: ids(concepts),
-      attribution,
+      ...texts(data),
+      author: mainAuthor(data.credits),
+      people: [...new Set(data.credits.map((c) => c.agent.id))],
+      concepts: ids(data.concepts),
+      attribution: data.attribution,
     }),
   );
 }
 
 async function aphorisms(): Promise<Quote[]> {
   return inFileOrder(await getCollection('aphorisms', ({ data }) => isPublic(data))).map(
-    ({ id, data: { text, lang, translations, concepts } }): Quote => ({
+    ({ id, data }): Quote => ({
       slug: id,
       kind: 'aphorisme',
-      text,
-      lang,
-      translation: siteTranslation(lang, translations),
+      ...texts(data),
       author: PEN_NAME.slug,
       people: [PEN_NAME.slug],
-      concepts: ids(concepts),
+      concepts: ids(data.concepts),
     }),
   );
 }

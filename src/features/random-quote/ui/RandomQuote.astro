@@ -10,7 +10,7 @@ const lang = getLangFromUrl(Astro.url);
 const names = await people();
 const subjects = await concepts();
 const quotes = await allQuotes();
-const quote = pickQuote(quotes);
+const quote = pickQuote(quotes, lang);
 const payloads = quotes.map((entry) => buildQuotePayload(entry, names, subjects, lang));
 const shown = quote ? buildQuotePayload(quote, names, subjects, lang) : undefined;
 const payload = JSON.stringify(payloads).replace(/</g, '\\u003c');
@@ -34,7 +34,9 @@ const payload = JSON.stringify(payloads).replace(/</g, '\\u003c');
         </figcaption>
         <div class="random-quote__meta" hidden={shown.subjects.length === 0}>
           {shown.subjects.map((subject) => (
-            <span class="random-quote__subject">{subject.name}</span>
+            <span class="random-quote__subject" lang={subject.lang}>
+              {subject.name}
+            </span>
           ))}
         </div>
       </figure>
@@ -76,6 +78,7 @@ const payload = JSON.stringify(payloads).replace(/</g, '\\u003c');
                   const span = document.createElement('span');
                   span.className = 'random-quote__subject';
                   span.textContent = subject.name;
+                  span.setAttribute('lang', subject.lang);
                   if (cidAttribute) span.setAttribute(cidAttribute, '');
                   meta.appendChild(span);
                 });

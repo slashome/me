@@ -1,7 +1,7 @@
 ---
 import Base from '../../../app/layouts/Base.astro';
 import { projects, relatedProjects, type Project } from '../../../entities/project';
-import { LOCALES } from '../../../shared/lib/i18n';
+import { getLangFromUrl, localize, LOCALES } from '../../../shared/lib/i18n';
 import { ProjectDetail } from '../../../widgets/project-detail';
 
 export async function getStaticPaths() {
@@ -17,8 +17,9 @@ interface Props {
 }
 
 const { project, related } = Astro.props;
+const lang = getLangFromUrl(Astro.url);
 ---
 
-<Base title={project.name} description={project.description}>
+<Base title={project.name} description={localize(project.description, lang).text}>
   <ProjectDetail project={project} related={related} />
 </Base>

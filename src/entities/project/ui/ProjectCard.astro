@@ -1,7 +1,8 @@
 ---
-import { getLangFromUrl } from '../../../shared/lib/i18n';
+import { getLangFromUrl, localize } from '../../../shared/lib/i18n';
 import { Card } from '../../../shared/ui/card';
 import { Icon } from '../../../shared/ui/icon';
+import { SourceLanguage } from '../../../shared/ui/source-language';
 import { projectHref } from '../lib/href';
 import type { Project } from '../model/project';
 import ProjectStatus from './ProjectStatus.astro';
@@ -13,7 +14,8 @@ interface Props {
 
 const { project, headingLevel: Heading = 'h2' } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
-const tags = project.tags ?? [];
+const description = localize(project.description, lang);
+const tags = localize(project.tags, lang);
 ---
 
 <Card href={projectHref(project, lang)} class="project-card">
@@ -21,11 +23,12 @@ const tags = project.tags ?? [];
     <Heading class="project-card__name">{project.name}</Heading>
     <ProjectStatus status={project.status} />
   </div>
-  <p class="project-card__summary">{project.description}</p>
+  <p class="project-card__summary" lang={description.lang}>{description.text}</p>
+  <SourceLanguage localized={description} class="project-card__source" />
   <div slot="footer" class="project-card__foot">
     <span class="project-card__stack">
       {project.language && <span class="project-card__language">{project.language}</span>}
-      {tags.map((tag) => <span class="project-card__tag">{tag}</span>)}
+      {tags.text.map((tag) => <span class="project-card__tag" lang={tags.lang}>{tag}</span>)}
     </span>
     <span class="project-card__arrow"><Icon name="arrow-right" /></span>
   </div>

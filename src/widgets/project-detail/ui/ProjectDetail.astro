@@ -1,10 +1,11 @@
 ---
 import { ProjectGrid, ProjectStatus, repoLabel, type Project } from '../../../entities/project';
-import { getLangFromUrl, localizePath, t } from '../../../shared/lib/i18n';
+import { getLangFromUrl, localize, localizePath, t } from '../../../shared/lib/i18n';
 import { Breadcrumb } from '../../../shared/ui/breadcrumb';
 import { Icon } from '../../../shared/ui/icon';
 import { PageHeader } from '../../../shared/ui/page-header';
 import { Section } from '../../../shared/ui/section';
+import { SourceLanguage } from '../../../shared/ui/source-language';
 
 interface Props {
   project: Project;
@@ -12,13 +13,15 @@ interface Props {
 }
 
 const { project, related } = Astro.props;
-const tags = project.tags ?? [];
 const lang = getLangFromUrl(Astro.url);
+const description = localize(project.description, lang);
+const tags = localize(project.tags, lang);
 const projectsHref = localizePath('/projects/', lang);
 ---
 
 <article class="project-detail">
-  <PageHeader eyebrow={t(lang, 'project.eyebrow')} title={project.name} description={project.description}>
+  <PageHeader eyebrow={t(lang, 'project.eyebrow')} title={project.name} description={description.text} descriptionLang={description.lang}>
+    {description.sourceLang && <SourceLanguage slot="meta" localized={description} />}
     <Breadcrumb slot="breadcrumb" label={t(lang, 'layout.breadcrumb')} trail={[{ href: projectsHref, label: t(lang, 'nav.projects') }, { label: project.name }]} />
     {
       (project.repo || project.links?.length) && (
@@ -54,11 +57,11 @@ const projectsHref = localizePath('/projects/', lang);
       )
     }
     {
-      tags.length > 0 && (
+      tags.text.length > 0 && (
         <div class="project-detail__fact">
           <dt>{t(lang, 'project.tags')}</dt>
-          <dd class="project-detail__tags">
-            {tags.map((tag) => (
+          <dd class="project-detail__tags" lang={tags.lang}>
+            {tags.text.map((tag) => (
               <span class="lu-tag">{tag}</span>
             ))}
           </dd>

@@ -1,7 +1,7 @@
 ---
 import Base from '../../../app/layouts/Base.astro';
 import { adjacentPosts, posts, type AdjacentPosts, type Post } from '../../../entities/post';
-import { LOCALES } from '../../../shared/lib/i18n';
+import { getLangFromUrl, localize, LOCALES } from '../../../shared/lib/i18n';
 import { PostArticle } from '../../../widgets/post-article';
 
 export async function getStaticPaths() {
@@ -17,8 +17,9 @@ interface Props {
 }
 
 const { post, adjacent } = Astro.props;
+const lang = getLangFromUrl(Astro.url);
 ---
 
-<Base title={post.data.title} description={post.data.description}>
+<Base title={localize(post.title, lang).text} description={localize(post.description, lang).text}>
   <PostArticle post={post} adjacent={adjacent} />
 </Base>

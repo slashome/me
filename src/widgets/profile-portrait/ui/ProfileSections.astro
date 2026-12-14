@@ -1,10 +1,11 @@
 ---
 import { levelDescriber, levelIndex, levelLabels, type Goal, type Learning, type Skill } from '../../../entities/profile';
-import { getLangFromUrl, t } from '../../../shared/lib/i18n';
+import { getLangFromUrl, localize, t } from '../../../shared/lib/i18n';
 import { Card } from '../../../shared/ui/card';
 import { Grid } from '../../../shared/ui/grid';
 import { LevelScale } from '../../../shared/ui/level-scale';
 import { Section } from '../../../shared/ui/section';
+import { SourceLanguage } from '../../../shared/ui/source-language';
 
 interface Props {
   skills: Skill[];
@@ -16,6 +17,7 @@ const { skills, learning, goals } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 const levels = levelLabels(lang);
 const describeLevel = levelDescriber(lang);
+const shown = (entry: Learning) => ({ name: localize(entry.name, lang), note: entry.note && localize(entry.note, lang) });
 ---
 
 <div class="profile-sections">
@@ -23,15 +25,23 @@ const describeLevel = levelDescriber(lang);
     skills.length > 0 && (
       <Section title={t(lang, 'profile.skills')} id="competences">
         <dl class="profile-sections__skills">
-          {skills.map((skill) => (
-            <div class="profile-sections__skill">
-              <dt>{skill.name}</dt>
-              <dd>
-                <LevelScale levels={levels} current={levelIndex(skill.level)} describe={describeLevel} />
-                {skill.note && <p class="profile-sections__note">{skill.note}</p>}
-              </dd>
-            </div>
-          ))}
+          {skills.map((skill) => {
+            const { name, note } = shown(skill);
+            return (
+              <div class="profile-sections__skill">
+                <dt lang={name.lang}>{name.text}</dt>
+                <dd>
+                  <LevelScale levels={levels} current={levelIndex(skill.level)} describe={describeLevel} />
+                  {note && (
+                    <p class="profile-sections__note" lang={note.lang}>
+                      {note.text}
+                    </p>
+                  )}
+                  {note && <SourceLanguage localized={note} />}
+                </dd>
+              </div>
+            );
+          })}
         </dl>
       </Section>
     )
@@ -41,14 +51,24 @@ const describeLevel = levelDescriber(lang);
     learning.length > 0 && (
       <Section title={t(lang, 'profile.learning')} id="j-apprends">
         <Grid as="ul" min="14rem" gap="4" class="profile-sections__cards">
-          {learning.map((entry) => (
-            <li>
-              <Card>
-                <h3 slot="header" class="profile-sections__name">{entry.name}</h3>
-                {entry.note && <p class="profile-sections__note">{entry.note}</p>}
-              </Card>
-            </li>
-          ))}
+          {learning.map((entry) => {
+            const { name, note } = shown(entry);
+            return (
+              <li>
+                <Card>
+                  <h3 slot="header" class="profile-sections__name" lang={name.lang}>
+                    {name.text}
+                  </h3>
+                  {note && (
+                    <p class="profile-sections__note" lang={note.lang}>
+                      {note.text}
+                    </p>
+                  )}
+                  {note && <SourceLanguage localized={note} />}
+                </Card>
+              </li>
+            );
+          })}
         </Grid>
       </Section>
     )
@@ -58,14 +78,24 @@ const describeLevel = levelDescriber(lang);
     goals.length > 0 && (
       <Section title={t(lang, 'profile.goals')} id="objectifs">
         <Grid as="ul" min="14rem" gap="4" class="profile-sections__cards">
-          {goals.map((goal) => (
-            <li>
-              <Card>
-                <h3 slot="header" class="profile-sections__name">{goal.name}</h3>
-                {goal.note && <p class="profile-sections__note">{goal.note}</p>}
-              </Card>
-            </li>
-          ))}
+          {goals.map((goal) => {
+            const { name, note } = shown(goal);
+            return (
+              <li>
+                <Card>
+                  <h3 slot="header" class="profile-sections__name" lang={name.lang}>
+                    {name.text}
+                  </h3>
+                  {note && (
+                    <p class="profile-sections__note" lang={note.lang}>
+                      {note.text}
+                    </p>
+                  )}
+                  {note && <SourceLanguage localized={note} />}
+                </Card>
+              </li>
+            );
+          })}
         </Grid>
       </Section>
     )

@@ -1,7 +1,8 @@
 ---
 import type { Person } from '../../../entities/person';
 import { QuoteCard, type Quote } from '../../../entities/quote';
-import { getLangFromUrl } from '../../../shared/lib/i18n';
+import { getLangFromUrl, localize } from '../../../shared/lib/i18n';
+import { SourceLanguage } from '../../../shared/ui/source-language';
 import { quoteCountLabel } from '../lib/count';
 
 interface Props {
@@ -11,11 +12,21 @@ interface Props {
 
 const { person, quotes } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
+const bio = person.bio && localize(person.bio, lang);
 ---
 
 <template data-person-template={person.slug} data-name={person.name}>
   <div class="person-sheet">
-    {person.bio && <p class="person-sheet__bio">{person.bio}</p>}
+    {
+      bio && (
+        <div class="person-sheet__about">
+          <p class="person-sheet__bio" lang={bio.lang}>
+            {bio.text}
+          </p>
+          <SourceLanguage localized={bio} />
+        </div>
+      )
+    }
     <h3 class="person-sheet__count">{quoteCountLabel(quotes.length, lang)}</h3>
     <ul class="person-sheet__list">
       {
@@ -36,10 +47,16 @@ const lang = getLangFromUrl(Astro.url);
     gap: var(--lu-space-4);
   }
 
-  .person-sheet__bio {
-    margin: 0;
+  .person-sheet__about {
+    display: flex;
+    flex-direction: column;
+    gap: var(--lu-space-1-5);
     padding-block-end: var(--lu-space-4);
     border-block-end: 1px solid var(--lu-color-border);
+  }
+
+  .person-sheet__bio {
+    margin: 0;
     line-height: 1.65;
   }
 
