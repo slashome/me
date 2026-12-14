@@ -12,6 +12,9 @@ interface Props {
 const { quote, size = 'default' } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 const { original, translation, source } = displayedQuote(quote, lang);
+const renderSlot = async (name: string): Promise<string> => (Astro.slots.has(name) ? (await Astro.slots.render(name)).trim() : '');
+const author = await renderSlot('author');
+const meta = await renderSlot('meta');
 ---
 
 <figure class:list={['quote-card', `quote-card--${size}`]}>
@@ -30,17 +33,17 @@ const { original, translation, source } = displayedQuote(quote, lang);
     )
   }
   {
-    (Astro.slots.has('author') || quote.attribution) && (
+    (author || quote.attribution) && (
       <figcaption class="quote-card__caption">
-        <slot name="author" />
+        {author && <Fragment set:html={author} />}
         {quote.attribution && <span class="lu-badge lu-badge--outline">{attributionLabel(quote.attribution, lang)}</span>}
       </figcaption>
     )
   }
   {
-    Astro.slots.has('meta') && (
+    meta && (
       <div class="quote-card__meta">
-        <slot name="meta" />
+        <Fragment set:html={meta} />
       </div>
     )
   }
