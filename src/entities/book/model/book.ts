@@ -1,4 +1,5 @@
-import { readKeyed } from '../../../shared/lib/content';
+import { getCollection } from 'astro:content';
+import { inFileOrder } from '../../../shared/lib/content';
 
 export type Shelf = 'wanted' | 'unread' | 'reading' | 'read';
 
@@ -11,27 +12,16 @@ export interface Book {
   pinned?: boolean;
 }
 
-interface BookRecord {
-  title: string;
-  credits: { agent: string; roles: string[] }[];
-  shelf?: Shelf;
-  published?: string;
-  pinned?: boolean;
-  draft?: boolean;
-  private?: boolean;
-}
-
 export const SHELF_ORDER: Shelf[] = ['reading', 'read', 'unread', 'wanted'];
 
 const shelfRank = (shelf?: Shelf): number => (shelf ? SHELF_ORDER.indexOf(shelf) : SHELF_ORDER.length);
 
-export function books(): Book[] {
-  return readKeyed<BookRecord>('items/livres.json')
-    .filter((record) => !record.draft && !record.private)
-    .map(({ slug, title, credits, shelf, published, pinned }) => ({
-      slug,
+export async function books(): Promise<Book[]> {
+  return inFileOrder(await getCollection('books', ({ data }) => !data.draft && !data.private))
+    .map(({ id, data: { title, credits, shelf, published, pinned } }) => ({
+      slug: id,
       title,
-      authors: credits.filter((c) => c.roles.includes('author')).map((c) => c.agent),
+      authors: credits.filter((c) => c.roles.includes('author')).map((c) => c.agent.id),
       shelf,
       published,
       pinned,

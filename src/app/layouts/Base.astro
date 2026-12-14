@@ -7,6 +7,7 @@ import '@fontsource/inter/500.css';
 import '@fontsource/inter/600.css';
 import '../styles/lumen.css';
 import { GITHUB_URL, NAVIGATION, OWNER_NAME, SITE_NAME, TAGLINE } from '../../shared/config';
+import { assertContentIntegrity } from '../../shared/lib/content';
 import { AppearanceInit, AppearanceToggle } from '../../shared/ui/appearance-toggle';
 import { Container } from '../../shared/ui/container';
 import { IconButton } from '../../shared/ui/icon-button';
@@ -17,6 +18,8 @@ interface Props {
   title: string;
   description?: string;
 }
+
+await assertContentIntegrity();
 
 const { title, description = `${OWNER_NAME} — ${TAGLINE}` } = Astro.props;
 

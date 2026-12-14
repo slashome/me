@@ -11,10 +11,10 @@ import { Icon } from '../shared/ui/icon';
 import { PageHeader } from '../shared/ui/page-header';
 import { Section } from '../shared/ui/section';
 
-const names = people();
-const featured = projects().filter((project) => project.featured);
+const names = await people();
+const featured = (await projects()).filter((project) => project.featured);
 const [latest] = await posts();
-const reading = books().filter((book) => book.shelf === 'reading');
+const reading = (await books()).filter((book) => book.shelf === 'reading');
 const authorNames = (slugs: string[]): string[] => slugs.map((slug) => names.get(slug)?.name ?? slug);
 ---
 

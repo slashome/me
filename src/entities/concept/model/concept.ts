@@ -1,10 +1,11 @@
-import { readKeyed } from '../../../shared/lib/content';
+import { getCollection } from 'astro:content';
+import { inFileOrder } from '../../../shared/lib/content';
 
 export interface Concept {
   slug: string;
   name: string;
 }
 
-export function concepts(): Map<string, Concept> {
-  return new Map(readKeyed<{ name: string }>('concepts.json').map(({ slug, name }) => [slug, { slug, name }]));
+export async function concepts(): Promise<Map<string, Concept>> {
+  return new Map(inFileOrder(await getCollection('concepts')).map(({ id, data }) => [id, { slug: id, name: data.name }]));
 }

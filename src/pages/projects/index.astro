@@ -6,7 +6,7 @@ import { Icon } from '../../shared/ui/icon';
 import { MetaList } from '../../shared/ui/meta-list';
 import { PageHeader } from '../../shared/ui/page-header';
 
-const all = projects();
+const all = await projects();
 const active = all.filter((project) => project.status === 'actif').length;
 ---
 

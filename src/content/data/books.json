@@ -1,0 +1,149 @@
+{
+  "$schema": "../../../.astro/collections/books.schema.json",
+  "weil-oeuvres": {
+    "title": "Œuvres",
+    "lang": "fr",
+    "credits": [
+      {
+        "agent": "simone-weil",
+        "roles": [
+          "author"
+        ]
+      }
+    ],
+    "published": "1999",
+    "shelf": "reading",
+    "pinned": true,
+    "context": "⚠️ édition à confirmer — le volume Quarto de Gallimard, sauf erreur.",
+    "added": "2026-08-30",
+    "concepts": [
+      "spiritualite",
+      "societe",
+      "connaissance"
+    ]
+  },
+  "platon-la-republique": {
+    "title": "La République",
+    "lang": "fr",
+    "credits": [
+      {
+        "agent": "platon",
+        "roles": [
+          "author"
+        ]
+      }
+    ],
+    "shelf": "unread",
+    "context": "Écrite au IVᵉ siècle avant notre ère. `published` reste vide : une date ISO tronquée ne sait pas dire « avant notre ère », et inventer un millésime casserait le tri de tout le fonds.",
+    "added": "2026-08-30",
+    "concepts": [
+      "democratie",
+      "societe",
+      "liberte"
+    ]
+  },
+  "marx-le-capital": {
+    "title": "Le Capital",
+    "lang": "fr",
+    "credits": [
+      {
+        "agent": "karl-marx",
+        "roles": [
+          "author"
+        ]
+      }
+    ],
+    "published": "1867",
+    "shelf": "wanted",
+    "context": "⚠️ 1867 est la date du livre premier ; les deux suivants sont posthumes. Édition et traduction à choisir.",
+    "added": "2026-08-30",
+    "concepts": [
+      "societe",
+      "liberte"
+    ]
+  },
+  "weil-l-enracinement": {
+    "title": "L'Enracinement",
+    "lang": "fr",
+    "credits": [
+      {
+        "agent": "simone-weil",
+        "roles": [
+          "author"
+        ]
+      }
+    ],
+    "published": "1949",
+    "shelf": "unread",
+    "context": "⚠️ posthume — écrit à Londres en 1943, publié en 1949. À recouper.",
+    "added": "2026-08-30",
+    "concepts": [
+      "societe",
+      "spiritualite",
+      "liberte"
+    ]
+  },
+  "spinoza-l-ethique": {
+    "title": "L'Éthique",
+    "lang": "fr",
+    "credits": [
+      {
+        "agent": "baruch-spinoza",
+        "roles": [
+          "author"
+        ]
+      }
+    ],
+    "published": "1677",
+    "shelf": "wanted",
+    "context": "⚠️ posthume, publiée l'année de sa mort. Titre latin : Ethica, ordine geometrico demonstrata.",
+    "added": "2026-08-30",
+    "concepts": [
+      "connaissance",
+      "liberte",
+      "sens"
+    ]
+  },
+  "kant-vers-la-paix-perpetuelle": {
+    "title": "Vers la paix perpétuelle",
+    "lang": "fr",
+    "credits": [
+      {
+        "agent": "emmanuel-kant",
+        "roles": [
+          "author"
+        ]
+      }
+    ],
+    "published": "1795",
+    "shelf": "wanted",
+    "context": "Titre original : Zum ewigen Frieden. Une fédération d'États libres sous un petit nombre de règles universelles.",
+    "added": "2026-10-11",
+    "concepts": [
+      "guerre",
+      "universalite",
+      "societe"
+    ]
+  },
+  "stiegler-la-technique-et-le-temps": {
+    "title": "La Technique et le Temps",
+    "lang": "fr",
+    "credits": [
+      {
+        "agent": "bernard-stiegler",
+        "roles": [
+          "author"
+        ]
+      }
+    ],
+    "published": "2018",
+    "shelf": "unread",
+    "context": "⚠️ édition intégrale en un volume, Fayard 2018 sauf erreur. Réunit La faute d'Épiméthée (1994), La désorientation (1996) et Le temps du cinéma et la question du mal-être (2001).",
+    "added": "2026-10-11",
+    "concepts": [
+      "temps",
+      "connaissance",
+      "societe"
+    ]
+  }
+}

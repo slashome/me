@@ -1,0 +1,111 @@
+{
+  "$schema": "../../../.astro/collections/concepts.schema.json",
+  "art": {
+    "name": "Art",
+    "lang": "fr"
+  },
+  "barbarie": {
+    "name": "Barbarie",
+    "lang": "fr"
+  },
+  "betise": {
+    "name": "Bêtise",
+    "lang": "fr"
+  },
+  "connaissance": {
+    "name": "Connaissance",
+    "lang": "fr"
+  },
+  "creation": {
+    "name": "Création",
+    "lang": "fr"
+  },
+  "direction-au-sens-leadership": {
+    "name": "Direction (au sens leadership)",
+    "lang": "fr"
+  },
+  "douleur": {
+    "name": "Douleur",
+    "lang": "fr"
+  },
+  "democratie": {
+    "name": "Démocratie",
+    "lang": "fr"
+  },
+  "ecologie": {
+    "name": "Ecologie",
+    "lang": "fr"
+  },
+  "empathie": {
+    "name": "Empathie",
+    "lang": "fr"
+  },
+  "guerre": {
+    "name": "Guerre",
+    "lang": "fr"
+  },
+  "imagination": {
+    "name": "Imagination",
+    "lang": "fr"
+  },
+  "inaction": {
+    "name": "Inaction",
+    "lang": "fr"
+  },
+  "liberte": {
+    "name": "Liberté",
+    "lang": "fr"
+  },
+  "mal": {
+    "name": "Mal",
+    "lang": "fr"
+  },
+  "peur": {
+    "name": "Peur",
+    "lang": "fr"
+  },
+  "reussite": {
+    "name": "Réussite",
+    "lang": "fr"
+  },
+  "revolte": {
+    "name": "Révolte",
+    "lang": "fr"
+  },
+  "revolution": {
+    "name": "Révolution",
+    "lang": "fr"
+  },
+  "sens": {
+    "name": "Sens",
+    "lang": "fr"
+  },
+  "societe": {
+    "name": "Société",
+    "lang": "fr"
+  },
+  "souffrance": {
+    "name": "Souffrance",
+    "lang": "fr"
+  },
+  "spiritualite": {
+    "name": "Spiritualité",
+    "lang": "fr"
+  },
+  "temps": {
+    "name": "Temps",
+    "lang": "fr"
+  },
+  "universalite": {
+    "name": "Universalité",
+    "lang": "fr"
+  },
+  "vie": {
+    "name": "Vie",
+    "lang": "fr"
+  },
+  "education": {
+    "name": "Éducation",
+    "lang": "fr"
+  }
+}

@@ -3,8 +3,6 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
-  repository_dispatch:
-    types: [content-updated]
   workflow_dispatch:
 concurrency:
   group: pages
@@ -19,14 +17,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Le moteur
-        uses: actions/checkout@v4
-      - name: Le contenu
-        uses: actions/checkout@v4
-        with:
-          repository: slashome/_me
-          ref: main
-          path: content
+      - uses: actions/checkout@v4
 
       - uses: pnpm/action-setup@v6
 
@@ -36,6 +27,7 @@ jobs:
           cache: pnpm
 
       - run: pnpm install --frozen-lockfile
+      - run: pnpm run check
       - run: pnpm run build
 
       - uses: actions/upload-pages-artifact@v3
