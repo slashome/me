@@ -19,7 +19,7 @@ const payload = JSON.stringify(payloads).replace(/</g, '\\u003c');
 {
   shown && (
     <Section title={t(lang, 'home.quote')} id="citation" href={localizePath('/culture/quotes/', lang)} linkLabel={t(lang, 'home.allQuotes')} visuallyHiddenTitle>
-      <figure class="random-quote" id="random-quote" data-slug={shown.slug}>
+      <figure class="random-quote" id="random-quote" data-lang-carry="quote" data-lang-carry-value={shown.slug}>
         <span class="random-quote__mark" aria-hidden="true">
           “
         </span>
@@ -52,9 +52,17 @@ const payload = JSON.stringify(payloads).replace(/</g, '\\u003c');
           const data = document.getElementById('random-quote-data');
           if (root && data) {
             const pool = JSON.parse(data.textContent || '[]');
-            const others = pool.filter((entry) => entry.slug !== root.dataset.slug);
+            const params = new URLSearchParams(location.search);
+            const wanted = params.get('quote');
+            const kept = wanted === null ? undefined : pool.find((entry) => entry.slug === wanted);
+            if (wanted !== null) {
+              params.delete('quote');
+              const query = params.toString();
+              history.replaceState(history.state, '', `${location.pathname}${query ? `?${query}` : ''}${location.hash}`);
+            }
+            const others = pool.filter((entry) => entry.slug !== root.dataset.langCarryValue);
             const candidates = others.length > 0 ? others : pool;
-            const pick = candidates[Math.floor(Math.random() * candidates.length)];
+            const pick = kept || candidates[Math.floor(Math.random() * candidates.length)];
             if (pick) {
               const cidAttribute = [...root.attributes].map((attribute) => attribute.name).find((name) => name.startsWith('data-astro-cid-'));
 
@@ -101,7 +109,7 @@ const payload = JSON.stringify(payloads).replace(/</g, '\\u003c');
                 meta.hidden = pick.subjects.length === 0;
               }
 
-              root.dataset.slug = pick.slug;
+              root.dataset.langCarryValue = pick.slug;
             }
           }
         } catch {}
