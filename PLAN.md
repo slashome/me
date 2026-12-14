@@ -2,7 +2,7 @@
 
 ## Contexte
 
-Le dépôt `slashome/me` (cloné dans `~/workspace/projects/slashome/me`) est un placeholder vide : un README (`# website`, à corriger) et une LICENSE GPL v3, un seul commit. Objectif : un site personnel évolutif sur `slashome.me` qui suive Florian dans le temps — projets/repos, présentation (« ID Card » avec compétences), citations favorites, blog.
+Le dépôt `slashome/me` (cloné dans `~/workspace/projects/slashome/me`) est un placeholder vide : un README (`# website`, à corriger), un seul commit. Objectif : un site personnel évolutif sur `slashome.me` qui suive Florian dans le temps — projets/repos, présentation (« ID Card » avec compétences), citations favorites, blog.
 
 Décisions prises :
 - **Stack : Astro** (statique, contenu Markdown, quasi zéro JS livré, durable)

@@ -21,7 +21,6 @@
   },
   "private": true,
   "description": "Site personnel slashome.me",
-  "license": "MIT",
   "devDependencies": {
     "@astrojs/check": "^0.9.10",
     "@types/node": "^26.4.0",
