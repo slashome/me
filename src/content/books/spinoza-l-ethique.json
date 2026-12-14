@@ -1,0 +1,33 @@
+{
+  "title": "L'Éthique",
+  "lang": "fr",
+  "translations": {
+    "en": {
+      "title": "Ethics",
+      "translatorNote": "Titre usuel des traductions anglaises.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Ética",
+      "translatorNote": "Titre usuel des traductions espagnoles.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "baruch-spinoza",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "published": "1677",
+  "shelf": "wanted",
+  "context": "⚠️ posthume, publiée l'année de sa mort. Titre latin : Ethica, ordine geometrico demonstrata.",
+  "added": "2026-08-30",
+  "concepts": [
+    "connaissance",
+    "liberte",
+    "sens"
+  ]
+}

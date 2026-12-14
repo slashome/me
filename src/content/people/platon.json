@@ -1,0 +1,22 @@
+{
+  "kind": "person",
+  "name": "Platon",
+  "lang": "fr",
+  "bio": "Philosophe grec. Mononyme d'usage : pas de sortName.",
+  "translations": {
+    "en": {
+      "bio": "Greek philosopher. Known by a single name: no sortName.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "bio": "Filósofo griego. Conocido por un solo nombre: sin sortName.",
+      "translatedBy": "claude"
+    }
+  },
+  "links": [
+    {
+      "label": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Platon"
+    }
+  ]
+}

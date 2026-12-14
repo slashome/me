@@ -1,0 +1,14 @@
+{
+  "name": "Démocratie",
+  "lang": "fr",
+  "translations": {
+    "en": {
+      "name": "Democracy",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "name": "Democracia",
+      "translatedBy": "claude"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "title": "La République",
+  "lang": "fr",
+  "translations": {
+    "en": {
+      "title": "The Republic",
+      "translatorNote": "Titre usuel des traductions anglaises.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "La República",
+      "translatorNote": "Titre usuel des traductions espagnoles.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "platon",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "shelf": "unread",
+  "context": "Écrite au IVᵉ siècle avant notre ère. `published` reste vide : une date ISO tronquée ne sait pas dire « avant notre ère », et inventer un millésime casserait le tri de tout le fonds.",
+  "added": "2026-08-30",
+  "concepts": [
+    "democratie",
+    "societe",
+    "liberte"
+  ]
+}

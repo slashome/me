@@ -1,0 +1,14 @@
+{
+  "name": "Vie",
+  "lang": "fr",
+  "translations": {
+    "en": {
+      "name": "Life",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "name": "Vida",
+      "translatedBy": "claude"
+    }
+  }
+}

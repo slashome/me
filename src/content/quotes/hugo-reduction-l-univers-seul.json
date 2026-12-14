@@ -1,0 +1,26 @@
+{
+  "title": "La réduction de l'univers à un seul être…",
+  "lang": "fr",
+  "text": "La réduction de l'univers à un seul être, la dilatation d'un seul être jusqu'à Dieu, voilà l'amour.",
+  "translations": {
+    "en": {
+      "title": "The reduction of the universe to a single…",
+      "text": "The reduction of the universe to a single being, the expansion of a single being even to God, that is love.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "La reducción del universo a un solo ser, la…",
+      "text": "La reducción del universo a un solo ser, la dilatación de un solo ser hasta Dios: eso es el amor.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "victor-hugo",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "added": "2026-08-29"
+}

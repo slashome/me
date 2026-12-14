@@ -1,0 +1,14 @@
+{
+  "name": "Mal",
+  "lang": "fr",
+  "translations": {
+    "en": {
+      "name": "Evil",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "name": "Mal",
+      "translatedBy": "claude"
+    }
+  }
+}

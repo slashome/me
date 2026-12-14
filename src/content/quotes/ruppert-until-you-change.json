@@ -1,0 +1,34 @@
+{
+  "title": "Until you change the way money works, you…",
+  "lang": "en",
+  "text": "Until you change the way money works, you change nothing.",
+  "translations": {
+    "fr": {
+      "title": "Tant qu’on ne change pas la façon dont…",
+      "text": "Tant qu’on ne change pas la façon dont l’argent fonctionne, on ne change rien.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Mientras no cambies la forma en que funciona…",
+      "text": "Mientras no cambies la forma en que funciona el dinero, no cambias nada.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "michael-ruppert",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Interview de Michael Ruppert (figure du documentaire Collapse de Chris Smith, 2009) par The Occupied Times, journal du mouvement Occupy London, publiée le 2 décembre 2011. Il prononce la phrase deux fois, à propos de la taxe Robin des bois puis en conclusion. Elle ne vient pas du film Collapse.",
+  "sources": [
+    {
+      "label": "The Occupied Times — « Money Talks: Mike Ruppert » (2 décembre 2011)",
+      "url": "https://theoccupiedtimes.org/?p=1294"
+    }
+  ],
+  "published": "2011",
+  "added": "2026-08-29"
+}

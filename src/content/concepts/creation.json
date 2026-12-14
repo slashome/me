@@ -1,0 +1,14 @@
+{
+  "name": "Création",
+  "lang": "fr",
+  "translations": {
+    "en": {
+      "name": "Creation",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "name": "Creación",
+      "translatedBy": "claude"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "person",
+  "name": "Francis Bacon",
+  "sortName": "Bacon, Francis",
+  "lang": "fr",
+  "bio": "Philosophe et homme d'État anglais, chancelier sous Jacques Ier. Dans le Novum Organum (1620), il oppose à la logique d'Aristote une méthode fondée sur l'observation et l'induction, et fait de la connaissance de la nature la condition du pouvoir sur elle.",
+  "translations": {
+    "en": {
+      "bio": "English philosopher and statesman, Lord Chancellor under James I. In the Novum Organum (1620), he sets against Aristotle's logic a method founded on observation and induction, and makes knowledge of nature the condition of power over it.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "bio": "Filósofo y estadista inglés, canciller bajo Jacobo I. En el Novum Organum (1620) opone a la lógica de Aristóteles un método basado en la observación y la inducción, y hace del conocimiento de la naturaleza la condición del poder sobre ella.",
+      "translatedBy": "claude"
+    }
+  },
+  "born": "1561-01-22",
+  "died": "1626-04-09",
+  "gender": "m",
+  "wikidata": "Q37388",
+  "links": [
+    {
+      "label": "Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Francis_Bacon_(philosophe)"
+    }
+  ]
+}

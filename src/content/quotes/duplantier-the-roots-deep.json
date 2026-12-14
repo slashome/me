@@ -1,0 +1,41 @@
+{
+  "title": "Roots so deep, head so high",
+  "lang": "en",
+  "text": "Roots so deep, head so high",
+  "translations": {
+    "fr": {
+      "title": "Les racines si profondes, la tête si haute",
+      "text": "Les racines si profondes, la tête si haute",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Raíces tan hondas, cabeza tan alta",
+      "text": "Raíces tan hondas, cabeza tan alta",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "joe-duplantier",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "concepts": [
+    "spiritualite"
+  ],
+  "context": "Song Love from Gojira band\n\nParoles de « Love », 12e titre de Terra Incognita, premier album studio de Gojira (2001). Le groupe est français, mais Joe Duplantier écrit ses textes en anglais : l’anglais est bien la langue originale. Le relevé des paroles (Metal Kingdom) donne « Roots so deep, head so high », sans « The » ni « and the ».",
+  "sources": [
+    {
+      "label": "Metal Kingdom — paroles de « Love » (Gojira, Terra Incognita)",
+      "url": "https://www.metalkingdom.net/lyrics-song/gojira-love-12614"
+    },
+    {
+      "label": "Wikipedia — Terra Incognita (album de Gojira)",
+      "url": "https://en.wikipedia.org/wiki/Terra_Incognita_(Gojira_album)"
+    }
+  ],
+  "published": "2001",
+  "added": "2026-08-29"
+}

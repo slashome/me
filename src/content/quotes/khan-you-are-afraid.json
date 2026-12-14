@@ -1,0 +1,28 @@
+{
+  "title": "If you are afraid, don't do it. If…",
+  "lang": "en",
+  "text": "If you are afraid, don't do it. If you are doing it, don't be afraid.",
+  "translations": {
+    "fr": {
+      "title": "Si tu as peur, ne le fais pas. Si tu le fais…",
+      "text": "Si tu as peur, ne le fais pas. Si tu le fais, n'aie pas peur.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Si tienes miedo, no lo hagas. Si lo haces, no…",
+      "text": "Si tienes miedo, no lo hagas. Si lo haces, no tengas miedo.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "gengis-khan",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Original non retrouvé. La phrase circule seulement en anglais, sur des sites de citations qui ne donnent aucune source. Elle n'a été retrouvée dans aucun texte mongol ancien ni dans aucune étude sur Gengis Khan, qui attire beaucoup de citations apocryphes. Un original éventuel serait en mongol, langue absente de la liste.",
+  "attribution": "disputed",
+  "added": "2026-08-29"
+}

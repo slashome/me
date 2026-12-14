@@ -1,0 +1,28 @@
+{
+  "title": "Je préfère les critiques sévères d'une personne intelligente…",
+  "lang": "fr",
+  "text": "Je préfère les critiques sévères d'une personne intelligente au soutien aveugle des masses",
+  "translations": {
+    "en": {
+      "title": "I prefer the harsh criticism of one…",
+      "text": "I prefer the harsh criticism of one intelligent person to the blind support of the masses.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Prefiero la crítica severa de una persona…",
+      "text": "Prefiero la crítica severa de una persona inteligente al apoyo ciego de las masas.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "johannes-kepler",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Original introuvable : aucune source ne relie cette phrase à un écrit latin ou allemand de Kepler (œuvres, correspondance). Elle ne circule que sur des sites de citations, sans référence.",
+  "attribution": "disputed",
+  "added": "2026-08-29"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Life is not primarily a quest for pleasure…",
+  "lang": "en",
+  "text": "Life is not primarily a quest for pleasure, as Freud believed, or a quest for power, as Alfred Adler taught, but a quest for meaning. The greatest task for any person is to find meaning in his or her life.",
+  "translations": {
+    "fr": {
+      "title": "La vie n'est pas d'abord une quête du…",
+      "text": "La vie n'est pas d'abord une quête du plaisir, comme le croyait Freud, ni une quête du pouvoir, comme l'enseignait Alfred Adler, mais une quête de sens. La plus grande tâche de chacun est de trouver un sens à sa vie.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "La vida no es ante todo una búsqueda de…",
+      "text": "La vida no es ante todo una búsqueda de placer, como creía Freud, ni una búsqueda de poder, como enseñaba Alfred Adler, sino una búsqueda de sentido. La mayor tarea de cualquier persona es encontrar un sentido a su vida.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "harold-s-kushner",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "concepts": [
+    "vie",
+    "sens"
+  ],
+  "context": "Avant-propos de Harold S. Kushner à la réédition de Man's Search for Meaning de Viktor Frankl (Beacon Press, 2006), où il résume « l'une des idées clés » de Frankl. La phrase circule sous le nom de Frankl, mais elle n'est pas de lui. Le texte stocké portait « his or her own life » ; l'avant-propos dit « his or her life ».",
+  "sources": [
+    {
+      "label": "Beacon Press — Man's Search for Meaning (2006), « Foreword by Harold S. Kushner »",
+      "url": "https://www.beacon.org/Mans-Search-for-Meaning-P602.aspx"
+    }
+  ],
+  "published": "2006",
+  "added": "2026-08-29"
+}

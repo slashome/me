@@ -7,5 +7,7 @@ import { buildQuoteCollection } from '../../../../widgets/quote-browser';
 
 export const getStaticPaths = langParams;
 
-export const GET: APIRoute = async ({ url }) =>
-  Response.json(buildQuoteCollection(await quotes(), await people(), await concepts(), getLangFromUrl(url)));
+export const GET: APIRoute = async ({ url }) => {
+  const lang = getLangFromUrl(url);
+  return Response.json(buildQuoteCollection(await quotes(lang), await people(), await concepts(), lang));
+};

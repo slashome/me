@@ -1,0 +1,14 @@
+{
+  "name": "Empathie",
+  "lang": "fr",
+  "translations": {
+    "en": {
+      "name": "Empathy",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "name": "Empatía",
+      "translatedBy": "claude"
+    }
+  }
+}

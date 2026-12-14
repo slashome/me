@@ -1,0 +1,39 @@
+{
+  "title": "Desire, to know why, and how, Curiosity…",
+  "lang": "en",
+  "text": "Desire, to know why, and how, Curiosity; such as is in no living creature but Man: so that Man is distinguished, not onely by his Reason; but also by this singular Passion from other Animals; in whom the appetite of food, and other pleasures of Sense, by prædominance, take away the care of knowing causes; which is a Lust of the mind, that by a perseverance of delight in the continuall and indefatigable generation of Knowledge, exceedeth the short vehemence of any carnall Pleasure.",
+  "translations": {
+    "fr": {
+      "title": "Le désir de savoir pourquoi et comment : la…",
+      "text": "Le désir de savoir pourquoi et comment : la CURIOSITÉ. On ne la trouve chez aucune créature vivante, sauf chez l’homme ; si bien que l’homme se distingue des autres animaux non seulement par sa raison, mais aussi par cette passion singulière. Chez eux, l’appétit de nourriture et des autres plaisirs des sens, par sa prédominance, ôte le souci de connaître les causes. La curiosité est une concupiscence de l’esprit qui, par la persistance du plaisir pris à engendrer sans relâche et sans lassitude de la connaissance, l’emporte sur la brève véhémence de tout plaisir charnel.",
+      "translatorNote": "« Lust » est rendu par « concupiscence », comme dans l’article de M. A. Soubbotnik (Filozofski vestnik, 2003) ; la longue phrase de Hobbes est découpée en trois. Des traductions publiées existent (Tricaud, Sirey 1971 ; Folliot, Les Classiques des sciences sociales) mais n’ont pas pu être consultées.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "El deseo de saber por qué y cómo: la…",
+      "text": "El deseo de saber por qué y cómo: la CURIOSIDAD. No se halla en ninguna criatura viviente salvo en el hombre, de modo que el hombre se distingue de los demás animales no solo por su razón, sino también por esta pasión singular. En ellos, el apetito de alimento y de los demás placeres de los sentidos, por su predominio, quita el cuidado de conocer las causas. La curiosidad es una concupiscencia del espíritu que, por la perseverancia del deleite en la continua e incansable generación de conocimiento, excede la breve vehemencia de cualquier placer carnal.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "thomas-hobbes",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Thomas Hobbes, Leviathan (1651), première partie, chapitre VI (« Of the Interiour Beginnings of Voluntary Motions, commonly called the Passions »), dans la liste des passions. La formule « Curiosity is the lust of the Mind » qui circule est une condensation de cette phrase. Texte de l’édition de 1651, orthographe d’origine.",
+  "sources": [
+    {
+      "label": "Wikisource — Leviathan (1651), chapitre 6",
+      "url": "https://en.wikisource.org/wiki/Leviathan_(1651)/Chapter_6"
+    },
+    {
+      "label": "M. A. Soubbotnik, « Le Behemoth de Hobbes… », Filozofski vestnik, 2003 (traduit « lust » par « concupiscence »)",
+      "url": "https://ojs.zrc-sazu.si/filozofski-vestnik/article/download/3395/3092/8832"
+    }
+  ],
+  "published": "1651",
+  "added": "2026-08-29"
+}

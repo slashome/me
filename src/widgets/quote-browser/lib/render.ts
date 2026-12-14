@@ -83,7 +83,6 @@ export function renderPersonTemplate(
 
   if (person.bio) {
     setText(content.querySelector('.person-sheet__bio'), person.bio.text, person.bio.lang);
-    fillOrRemove(content.querySelector('.source-language'), person.bio.source);
   } else {
     content.querySelector('.person-sheet__about')?.remove();
   }

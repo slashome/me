@@ -1,0 +1,34 @@
+{
+  "title": "Le détachement ne signifie pas que vous ne…",
+  "lang": "fr",
+  "text": "Le détachement ne signifie pas que vous ne devez rien posséder. Mais que rien ne doit vous posséder.",
+  "translations": {
+    "en": {
+      "title": "Detachment is not that you should own…",
+      "text": "Detachment is not that you should own nothing, but that nothing should own you.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "El desapego no significa que no debas poseer…",
+      "text": "El desapego no significa que no debas poseer nada, sino que nada debe poseerte.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "ali-ibn-abi-talib",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Original non retrouvé. La forme arabe qui circule (« ليس الزهد أن لا تملك شيئاً، بل الزهد ألا يملكك شيء ») n'a été retrouvée ni dans le Nahj al-Balagha ni dans une autre source ancienne attribuée à Ali. Interrogé sur son authenticité, Al-Islam.org ne donne aucune référence à Ali et renvoie seulement à une parole proche du soufi Abu al-Husayn al-Nuri (m. 907), rapportée par al-Hujwiri (Kashf al-Mahjub) : « Le soufi est celui qui ne possède rien et n'est possédé par rien. »",
+  "attribution": "disputed",
+  "sources": [
+    {
+      "label": "Al-Islam.org, question sur l'authenticité de la parole (réponse de Rebecca Masterton)",
+      "url": "https://al-islam.org/node/99021"
+    }
+  ],
+  "added": "2026-08-29"
+}

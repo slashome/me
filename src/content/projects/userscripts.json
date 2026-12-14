@@ -1,0 +1,30 @@
+{
+  "name": "userscripts",
+  "lang": "fr",
+  "description": "Ma collection de userscripts.",
+  "translations": {
+    "en": {
+      "description": "My collection of userscripts.",
+      "tags": [
+        "browser",
+        "tinkering"
+      ],
+      "translatedBy": "claude"
+    },
+    "es": {
+      "description": "Mi colección de userscripts.",
+      "tags": [
+        "navegador",
+        "bricolaje"
+      ],
+      "translatedBy": "claude"
+    }
+  },
+  "status": "actif",
+  "repo": "https://github.com/slashome/userscripts",
+  "tags": [
+    "navigateur",
+    "bricolage"
+  ],
+  "language": "JavaScript"
+}

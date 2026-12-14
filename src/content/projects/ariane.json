@@ -1,0 +1,33 @@
+{
+  "name": "ariane",
+  "lang": "fr",
+  "description": "Une méthode de gestion de projet assistée par IA, en fichiers, hiérarchique — le fil qui traverse tous les autres projets.",
+  "translations": {
+    "en": {
+      "description": "An AI-assisted project management method, in files, hierarchical — the thread that runs through every other project.",
+      "tags": [
+        "method",
+        "agents",
+        "CLI"
+      ],
+      "translatedBy": "claude"
+    },
+    "es": {
+      "description": "Un método de gestión de proyectos asistido por IA, en archivos, jerárquico: el hilo que atraviesa todos los demás proyectos.",
+      "tags": [
+        "método",
+        "agentes",
+        "CLI"
+      ],
+      "translatedBy": "claude"
+    }
+  },
+  "status": "actif",
+  "repo": "https://github.com/slashome/ariane",
+  "tags": [
+    "méthode",
+    "agents",
+    "CLI"
+  ],
+  "featured": true
+}

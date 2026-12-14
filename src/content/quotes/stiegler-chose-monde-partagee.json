@@ -1,0 +1,28 @@
+{
+  "title": "La chose du monde la plus partagée aujourd’hui…",
+  "lang": "fr",
+  "text": "La chose du monde la plus partagée aujourd’hui c’est la bêtise, parce que la révolution conservatrice à organisê la domination, la bêtise systémique.",
+  "translations": {
+    "en": {
+      "title": "The most widely shared thing in the world…",
+      "text": "The most widely shared thing in the world today is stupidity, because the conservative revolution organised domination: systemic stupidity.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Lo más compartido del mundo hoy es la…",
+      "text": "Lo más compartido del mundo hoy es la estupidez, porque la revolución conservadora organizó la dominación: la estupidez sistémica.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "bernard-stiegler",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Au sujet des électeurs du FN pour lesquels le bouc émissaire sont les étrangers et pour l’extrème gauche le bouc émissaire c’est l’extréme droite, Le",
+  "link": "https://www.youtube.com/watch?v=YS_BgfSYELQ",
+  "added": "2026-08-29"
+}

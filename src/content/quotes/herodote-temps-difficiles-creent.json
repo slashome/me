@@ -1,0 +1,43 @@
+{
+  "title": "Les temps difficiles créent des hommes forts, les…",
+  "lang": "fr",
+  "text": "Les temps difficiles créent des hommes forts, les hommes forts créent des moments bons, les bons moments créent des hommes faibles, les hommes faibles créent des temps difficiles",
+  "translations": {
+    "en": {
+      "title": "Hard times create strong men, strong men…",
+      "text": "Hard times create strong men, strong men create good times, good times create weak men, and weak men create hard times.",
+      "translatorNote": "Formulation anglaise de G. Michael Hopf (Those Who Remain, 2016), d’où vient la phrase.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Los tiempos difíciles crean hombres fuertes…",
+      "text": "Los tiempos difíciles crean hombres fuertes, los hombres fuertes crean buenos tiempos, los buenos tiempos crean hombres débiles y los hombres débiles crean tiempos difíciles.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "herodote",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Citation modifiee avec le temps. La formule en quatre temps est moderne : elle est connue par le roman Those Who Remain de G. Michael Hopf (2016), qui dit l'avoir écrite en 2015 (« Hard times create strong men. Strong men create good times. Good times create weak men. And, weak men create hard times. »), avec des précurseurs américains (« Hard times make strong men », Walter Williams, 1932). Rien de tel chez Hérodote. Le passage le plus proche est la fin des Histoires (IX, 122, 3), où Cyrus refuse que les Perses quittent leur pays rude : « φιλέειν γὰρ ἐκ τῶν μαλακῶν χώρων μαλακοὺς γίνεσθαι· οὐ γὰρ τι τῆς αὐτῆς γῆς εἶναι καρπόν τε θωμαστὸν φύειν καὶ ἄνδρας ἀγαθοὺς τὰ πολέμια » — trad. Larcher : « les pays les plus délicieux ne produisent ordinairement que des hommes mous et efféminés, et la même terre qui porte les plus beaux fruits n'engendre point des hommes belliqueux ». L'idée de cycle n'y figure pas.",
+  "attribution": "misattributed",
+  "sources": [
+    {
+      "label": "Barry Popik, « Hard times create strong men… »",
+      "url": "https://barrypopik.com/blog/hard_times_create_strong_men"
+    },
+    {
+      "label": "Hérodote, Histoires, IX, 122 (texte grec, éd. Godley) — Perseus",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0125:book=9:chapter=122:section=3"
+    },
+    {
+      "label": "Hérodote, Histoire, trad. Larcher (1850), livre IX — Wikisource",
+      "url": "https://fr.wikisource.org/wiki/Histoire_(H%C3%A9rodote)/Trad._Larcher,_1850/Livre_IX"
+    }
+  ],
+  "added": "2026-08-29"
+}

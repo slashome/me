@@ -9,15 +9,21 @@ export interface Translatable<T = string> {
 export interface Localized<T = string> {
   text: T;
   lang: string;
-  sourceLang?: string;
+}
+
+export interface Sourced<T = string> extends Localized<T> {
+  original: Localized<T>;
   translated: boolean;
 }
 
 export function localize<T>(field: Translatable<T>, siteLang: Lang): Localized<T> {
-  if (field.lang === siteLang) return { text: field.text, lang: field.lang, translated: false };
-  const translation = field.translations[siteLang];
-  if (translation !== undefined) return { text: translation, lang: siteLang, sourceLang: field.lang, translated: true };
-  return { text: field.text, lang: field.lang, sourceLang: field.lang, translated: false };
+  const translation = field.lang === siteLang ? undefined : field.translations[siteLang];
+  return translation === undefined ? { text: field.text, lang: field.lang } : { text: translation, lang: siteLang };
+}
+
+export function localizeWithSource<T>(field: Translatable<T>, siteLang: Lang): Sourced<T> {
+  const shown = localize(field, siteLang);
+  return { ...shown, original: { text: field.text, lang: field.lang }, translated: shown.lang !== field.lang };
 }
 
 export function translatable<T, R>(

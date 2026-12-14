@@ -1,0 +1,34 @@
+{
+  "title": "La premiere victime des guerres c’est la vérite",
+  "lang": "fr",
+  "text": "La première victime des guerres, c’est la vérité.",
+  "translations": {
+    "en": {
+      "title": "In war, truth is the first casualty",
+      "text": "In war, truth is the first casualty.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "La primera víctima de la guerra es la verdad",
+      "text": "La primera víctima de la guerra es la verdad.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "eschyle",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Dit par Lambda le 18 mai 2024 a 15:15. Original non retrouvé chez Eschyle : Quote Investigator juge l'attribution sans fondement. Le plus ancien emploi connu est celui d'Ethel Annakin (Mrs Philip Snowden) dans un discours à San Diego en juillet 1915 (« truth is the first casualty of warfare »), qui le présentait déjà comme un mot anonyme ; il est souvent prêté au sénateur Hiram Johnson (1917) sans preuve. Le rapprochement avec Eschyle viendrait d'un fragment sans rapport direct (« Dieu ne se détourne pas d'une juste tromperie ») et apparaît vers 1950-1965.",
+  "attribution": "misattributed",
+  "sources": [
+    {
+      "label": "Quote Investigator, « Truth Is the First Casualty in War » (2020)",
+      "url": "https://quoteinvestigator.com/2020/04/11/casualty/"
+    }
+  ],
+  "added": "2026-08-29"
+}

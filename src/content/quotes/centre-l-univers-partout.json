@@ -1,0 +1,30 @@
+{
+  "title": "Le centre de l'univers est partout, et sa…",
+  "lang": "fr",
+  "text": "Le centre de l'univers est partout, et sa circonférence nulle part",
+  "translations": {
+    "en": {
+      "title": "The centre of the universe is everywhere, and…",
+      "text": "The centre of the universe is everywhere, and its circumference nowhere.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "El centro del universo está en todas partes…",
+      "text": "El centro del universo está en todas partes, y su circunferencia en ninguna.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [],
+  "context": "Une idée née au Moyen Âge dans le Livre des XXIV Philosophes pour décrire Dieu, reprise et radicalisée par Giordano Bruno au XVIe siècle pour décrire un univers infini sans centre fixe, puis popularisée par Pascal dans ses Pensées. Tous l'ont formulée avec le mot \"sphère\" — image géométrique contradictoire pour désigner l'infini. C'est la version épurée, sans \"sphère\", attribuée au vidéaste Monsieur Phi, qui en est la formulation la plus rigoureuse. Formulations d’origine : « Deus est sphaera infinita cuius centrum est ubique, circumferentia nusquam » (Liber XXIV philosophorum, définition II, plus ancien manuscrit connu au XIIe siècle) ; « C’est une sphère infinie dont le centre est partout, la circonférence nulle part » (Pascal, Pensées, fragment « Disproportion de l’homme »). La vidéo de Monsieur Phi qui emploierait la version sans « sphère » n’a pas été retrouvée.",
+  "sources": [
+    {
+      "label": "Book of the 24 Philosophers — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Book_of_the_24_Philosophers"
+    },
+    {
+      "label": "Pascal, Pensées — « C'est une sphère infinie dont le centre est partout… » (L'Internaute)",
+      "url": "https://www.linternaute.fr/citation/4196/c-est-une-sphere-infinie-dont-le-centre-est-partout--la--blaise-pascal/"
+    }
+  ],
+  "added": "2026-08-29"
+}

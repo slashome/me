@@ -26,4 +26,4 @@ export const skeletonPerson = (lang: Lang): Person => ({
   nicknames: [],
 });
 
-export const skeletonSubject = (lang: Lang): Localized => ({ text: '', lang, translated: false });
+export const skeletonSubject = (lang: Lang): Localized => ({ text: '', lang });

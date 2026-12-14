@@ -1,0 +1,14 @@
+{
+  "name": "Temps",
+  "lang": "fr",
+  "translations": {
+    "en": {
+      "name": "Time",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "name": "Tiempo",
+      "translatedBy": "claude"
+    }
+  }
+}

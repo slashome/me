@@ -1,0 +1,39 @@
+{
+  "title": "Exactly for the sake of what is new…",
+  "lang": "en",
+  "text": "Exactly for the sake of what is new and revolutionary in every child, education must be conservative; it must preserve this newness and introduce it as a new thing into an old world, which, however revolutionary its actions may be, is always, from the standpoint of the next generation, superannuated and close to destruction.",
+  "translations": {
+    "fr": {
+      "title": "C'est justement pour préserver ce qui est…",
+      "text": "C'est justement pour préserver ce qui est neuf et révolutionnaire dans chaque enfant que l'éducation doit être conservatrice, c'est-à-dire assurer ‘la continuité du monde’ : elle doit protéger cette nouveauté et l’introduire comme un ferment nouveau dans un monde déjà vieux.",
+      "translatorNote": "Traduction française déjà stockée, mais infidèle : l'incise « c'est-à-dire assurer ‘la continuité du monde’ » n'existe pas dans l'original, « comme un ferment nouveau » remplace « as a new thing », et la fin de la phrase (un monde qui, si révolutionnaire soit-il, est toujours, du point de vue de la génération suivante, suranné et proche de sa ruine) est omise."
+    },
+    "es": {
+      "title": "Precisamente por lo que hay de nuevo y…",
+      "text": "Precisamente por lo que hay de nuevo y revolucionario en cada niño, la educación ha de ser conservadora: debe proteger esa novedad e introducirla como algo nuevo en un mundo viejo que, por revolucionarios que sean sus actos, es siempre, desde el punto de vista de la generación siguiente, anticuado y cercano a la ruina.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "hannah-arendt",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Hannah Arendt, « The Crisis in Education », Partisan Review, vol. 25, n° 4 (automne 1958), p. 510 ; repris dans Between Past and Future (1961). Issu d'une conférence donnée en allemand à Brême en 1958, où Arendt emploie « bewahren » (préserver). La version française qui circule ajoute une incise absente de l'original.",
+  "attribution": "altered",
+  "sources": [
+    {
+      "label": "Partisan Review, vol. 25, n° 4 (1958), p. 510 (numérisation Boston University)",
+      "url": "https://www.bu.edu/partisanreview/books/PR1958V25N4/HTML/files/assets/basic-html/page22.html"
+    },
+    {
+      "label": "Hannah Arendt Center (Bard College), Amor Mundi, « For the Sake of What is New » (2013)",
+      "url": "https://hac.bard.edu/amor-mundi/for-the-sake-of-what-is-new-2013-01-28"
+    }
+  ],
+  "published": "1958",
+  "added": "2026-08-29"
+}

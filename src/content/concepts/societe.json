@@ -1,0 +1,14 @@
+{
+  "name": "Société",
+  "lang": "fr",
+  "translations": {
+    "en": {
+      "name": "Society",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "name": "Sociedad",
+      "translatedBy": "claude"
+    }
+  }
+}

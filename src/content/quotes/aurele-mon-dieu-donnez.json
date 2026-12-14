@@ -1,0 +1,44 @@
+{
+  "title": "Mon Dieu, donnez-moi la sérénité d'accepter les choses…",
+  "lang": "fr",
+  "text": "Mon Dieu, donnez-moi la sérénité d'accepter les choses que je ne peux pas changer, le courage de changer celles que je peux changer et la sagesse de distinguer les premières des secondes",
+  "translations": {
+    "en": {
+      "title": "God, grant me the serenity to accept the…",
+      "text": "God, grant me the serenity to accept the things I cannot change, the courage to change the things I can, and the wisdom to know the difference.",
+      "translatorNote": "Version anglaise usuelle de la prière de la sérénité (Reinhold Niebuhr).",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Dios, concédeme la serenidad para aceptar las…",
+      "text": "Dios, concédeme la serenidad para aceptar las cosas que no puedo cambiar, el valor para cambiar las que sí puedo y la sabiduría para reconocer la diferencia.",
+      "translatorNote": "Version espagnole usuelle de la prière de la sérénité.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "marc-aurele",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "C'est la « prière de la sérénité », rien de tel dans les Pensées de Marc Aurèle. Quote Investigator conclut que le théologien américain Reinhold Niebuhr en est très probablement l'auteur : première trace partielle en 1932 (journal de Winnifred Crane Wygal, qui la lui attribue), première version complète en trois parties en 1933. L'attribution à Marc Aurèle, comme à Cicéron, Boèce ou François d'Assise, ne repose sur aucune source.",
+  "attribution": "misattributed",
+  "sources": [
+    {
+      "label": "Quote Investigator, « Serenity Prayer » (2019)",
+      "url": "https://quoteinvestigator.com/2019/12/24/serenity/"
+    },
+    {
+      "label": "Wikipédia (en), Serenity Prayer",
+      "url": "https://en.wikipedia.org/wiki/Serenity_Prayer"
+    },
+    {
+      "label": "Ouest-France citations (attribution à Marc Aurèle)",
+      "url": "https://citations.ouest-france.fr/citation-marc-aurele/dieu-donnez-serenite-accepter-choses-106194.html"
+    }
+  ],
+  "added": "2026-08-29"
+}

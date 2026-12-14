@@ -1,0 +1,26 @@
+{
+  "title": "La science est l'asymptote de la vérité. Elle…",
+  "lang": "fr",
+  "text": "La science est l'asymptote de la vérité. Elle approche sans cesse et ne touche jamais",
+  "translations": {
+    "en": {
+      "title": "Science is the asymptote of truth. It…",
+      "text": "Science is the asymptote of truth. It approaches unceasingly and never touches.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "La ciencia es la asíntota de la verdad. Se…",
+      "text": "La ciencia es la asíntota de la verdad. Se acerca sin cesar y nunca la toca.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "victor-hugo",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "added": "2026-08-29"
+}

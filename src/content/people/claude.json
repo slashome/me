@@ -1,0 +1,10 @@
+{
+  "kind": "software",
+  "name": "Claude",
+  "links": [
+    {
+      "label": "Anthropic",
+      "url": "https://www.anthropic.com/claude"
+    }
+  ]
+}

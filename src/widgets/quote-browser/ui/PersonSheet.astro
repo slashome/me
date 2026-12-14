@@ -2,7 +2,6 @@
 import type { Person } from '../../../entities/person';
 import { QuoteCard, type Quote } from '../../../entities/quote';
 import { getLangFromUrl, localize } from '../../../shared/lib/i18n';
-import { SourceLanguage } from '../../../shared/ui/source-language';
 import { quoteCountLabel } from '../lib/count';
 
 interface Props {
@@ -23,7 +22,6 @@ const bio = person.bio && localize(person.bio, lang);
           <p class="person-sheet__bio" lang={bio.lang}>
             {bio.text}
           </p>
-          <SourceLanguage localized={bio} />
         </div>
       )
     }

@@ -1,0 +1,26 @@
+{
+  "title": "L’homme est fou, il adore un Dieu invisible…",
+  "lang": "fr",
+  "text": "L’homme est fou, il adore un Dieu invisible et détruit une nature visible, inconscient que la Nature qu’il détruit est le Dieu qu’il vénère.",
+  "translations": {
+    "en": {
+      "title": "Man is mad: he worships an invisible God and…",
+      "text": "Man is mad: he worships an invisible God and destroys a visible nature, unaware that the Nature he destroys is the God he venerates.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "El hombre está loco: adora a un Dios…",
+      "text": "El hombre está loco: adora a un Dios invisible y destruye una naturaleza visible, sin darse cuenta de que la Naturaleza que destruye es el Dios al que venera.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "hubert-reeves",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "added": "2026-08-29"
+}

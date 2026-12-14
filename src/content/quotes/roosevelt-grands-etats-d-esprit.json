@@ -1,0 +1,35 @@
+{
+  "title": "Great minds discuss ideas; average minds…",
+  "lang": "en",
+  "text": "Great minds discuss ideas; average minds discuss events; small minds discuss people.",
+  "translations": {
+    "fr": {
+      "title": "Les grands esprits discutent des idées, les…",
+      "text": "Les grands esprits discutent des idées, les esprits moyens discutent des événements, les petits esprits discutent des gens.",
+      "translatorNote": "Elle remplace la version stockée (« Les grands états d'esprit discutent des idées, les ordinaires discutent des événements et les petites personnes discutent »), qui était tronquée (le dernier complément manquait) et traduisait « minds » par « états d'esprit » et « small minds » par « petites personnes ».",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Las grandes mentes discuten ideas; las mentes…",
+      "text": "Las grandes mentes discuten ideas; las mentes promedio discuten sucesos; las mentes pequeñas discuten sobre personas.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "eleanor-roosevelt",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Attribuée à Eleanor Roosevelt à partir de 1987 (Hutchinson News), sans aucune référence ; Quote Investigator juge ce lien infondé. La maxime descend d’une remarque de l’historien Henry Thomas Buckle (rapportée en 1901 dans l’autobiographie de Charles Stewart : personnes / choses / idées) ; la variante « events » apparaît anonymement dans le New York Times en 1931, puis chez Hyman Rickover (1959), qui la donnait à un « unknown sage ».",
+  "attribution": "misattributed",
+  "sources": [
+    {
+      "label": "Quote Investigator — « Great Minds Discuss Ideas; Average Minds Discuss Events; Small Minds Discuss People »",
+      "url": "https://quoteinvestigator.com/2014/11/18/great-minds/"
+    }
+  ],
+  "added": "2026-08-29"
+}

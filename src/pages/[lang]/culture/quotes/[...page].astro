@@ -11,8 +11,13 @@ import { CultureNav } from '../../../../widgets/culture-nav';
 import { QUOTES_PER_PAGE, QuoteBrowser, quotesDataHref, quotesPageHref } from '../../../../widgets/quote-browser';
 
 export const getStaticPaths = (async ({ paginate }) => {
-  const all = await quotes();
-  return LOCALES.flatMap((lang) => paginate(all, { pageSize: QUOTES_PER_PAGE, params: { lang }, props: { all } }));
+  const pages = await Promise.all(
+    LOCALES.map(async (lang) => {
+      const all = await quotes(lang);
+      return paginate(all, { pageSize: QUOTES_PER_PAGE, params: { lang }, props: { all } });
+    }),
+  );
+  return pages.flat();
 }) satisfies GetStaticPaths;
 
 interface Props {

@@ -1,0 +1,30 @@
+{
+  "title": "La seule façon de faire face à un…",
+  "lang": "fr",
+  "text": "La seule façon de faire face à un monde non libre est de devenir si absolument libre que votre existence même est un acte de rébellion",
+  "translations": {
+    "en": {
+      "title": "The only way to deal with an unfree world is…",
+      "text": "The only way to deal with an unfree world is to become so absolutely free that your very existence is an act of rebellion.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "La única manera de enfrentarse a un mundo sin…",
+      "text": "La única manera de enfrentarse a un mundo sin libertad es volverse tan absolutamente libre que la propia existencia sea un acto de rebeldía.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "albert-camus",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "concepts": [
+    "liberte",
+    "revolution"
+  ],
+  "added": "2026-08-29"
+}

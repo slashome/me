@@ -1,0 +1,14 @@
+{
+  "name": "Réussite",
+  "lang": "fr",
+  "translations": {
+    "en": {
+      "name": "Success",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "name": "Éxito",
+      "translatedBy": "claude"
+    }
+  }
+}

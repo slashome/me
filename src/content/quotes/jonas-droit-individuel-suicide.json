@@ -1,0 +1,27 @@
+{
+  "title": "Le droit individuel au suicide, cela se discute…",
+  "lang": "fr",
+  "text": "Le droit individuel au suicide, cela se discute, le droit au suicide de l’humanité, cela ne se discute pas.",
+  "translations": {
+    "en": {
+      "title": "The individual's right to suicide is open to…",
+      "text": "The individual's right to suicide is open to debate; mankind's right to suicide is not.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "El derecho individual al suicidio se puede…",
+      "text": "El derecho individual al suicidio se puede discutir; el derecho de la humanidad al suicidio no se discute.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "hans-jonas",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Original introuvable. L'idée correspond à Das Prinzip Verantwortung (1979 ; Le Principe responsabilité, Cerf, 1990) : l'humanité n'a pas de droit au suicide collectif mais une obligation inconditionnelle d'exister. La phrase exacte (allemande ou française) n'a pas été trouvée ; seuls des résumés secondaires ont été consultés.",
+  "added": "2026-08-29"
+}

@@ -1,0 +1,29 @@
+{
+  "title": "La guerre, c'est le massacre de gens qui…",
+  "lang": "fr",
+  "text": "La guerre, c'est le massacre de gens qui ne se connaissent pas, au profit de gens qui se connaissent et ne se massacrent pas.",
+  "translations": {
+    "en": {
+      "title": "War is the massacre of people who do not know…",
+      "text": "War is the massacre of people who do not know each other, for the profit of people who know each other and do not massacre each other.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "La guerra es la masacre de gente que no se…",
+      "text": "La guerra es la masacre de gente que no se conoce, en provecho de gente que se conoce y no se masacra.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "paul-valery",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "concepts": [
+    "guerre"
+  ],
+  "added": "2026-08-29"
+}

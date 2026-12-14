@@ -1,0 +1,27 @@
+{
+  "name": "homebrew-tap",
+  "lang": "fr",
+  "description": "Le tap Homebrew des projets slashome.",
+  "translations": {
+    "en": {
+      "description": "The Homebrew tap of the slashome projects.",
+      "tags": [
+        "distribution"
+      ],
+      "translatedBy": "claude"
+    },
+    "es": {
+      "description": "El tap de Homebrew de los proyectos slashome.",
+      "tags": [
+        "distribución"
+      ],
+      "translatedBy": "claude"
+    }
+  },
+  "status": "actif",
+  "repo": "https://github.com/slashome/homebrew-tap",
+  "tags": [
+    "distribution"
+  ],
+  "language": "Ruby"
+}

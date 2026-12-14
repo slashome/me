@@ -1,0 +1,47 @@
+{
+  "title": "I sincerely believe that banking institutions are more…",
+  "lang": "en",
+  "text": "I sincerely believe that banking institutions are more dangerous to our liberties than standing armies. The issuing power should be taken from the banks and restored to the people to whom it properly belongs.",
+  "translations": {
+    "fr": {
+      "title": "Je crois sincèrement que les institutions…",
+      "text": "Je crois sincèrement que les institutions bancaires sont plus dangereuses pour nos libertés que les armées permanentes. Le pouvoir d’émission devrait être retiré aux banques et rendu au peuple, à qui il appartient légitimement.",
+      "translatorNote": "« issuing power » : le pouvoir d’émettre la monnaie.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Creo sinceramente que las instituciones…",
+      "text": "Creo sinceramente que las instituciones bancarias son más peligrosas para nuestras libertades que los ejércitos permanentes. El poder de emisión debería retirarse a los bancos y devolverse al pueblo, al que pertenece legítimamente.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "thomas-jefferson",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Citation composite, jugée en partie apocryphe par la fondation de Monticello. La première phrase déforme une lettre authentique de Jefferson à John Taylor du 28 mai 1816 : « And I sincerely believe, with you, that banking establishments are more dangerous than standing armies; » (« Et je crois sincèrement, comme vous, que les établissements bancaires sont plus dangereux que les armées permanentes »). La seconde (« The issuing power… ») n’a été trouvée dans aucun écrit de Jefferson ; ce serait une déformation d’une lettre à John Wayles Eppes (« Bank-paper must be suppressed, and the circulating medium must be restored to the nation to whom it belongs »). Les deux phrases sont accolées dès 1896 (Life Work of Thomas L. Nugent), avec une fausse référence à une lettre à Gallatin.",
+  "attribution": "altered",
+  "sources": [
+    {
+      "label": "Teaching American History — lettre de Jefferson à John Taylor, 28 mai 1816",
+      "url": "https://teachingamericanhistory.org/document/letter-to-john-taylor/"
+    },
+    {
+      "label": "Founders Online — Thomas Jefferson to John Taylor, 28 May 1816",
+      "url": "https://founders.archives.gov/documents/Jefferson/03-10-02-0053"
+    },
+    {
+      "label": "Monticello — Private Banks (Spurious Quotation)",
+      "url": "https://www.monticello.org/encyclopedia/private-banks-spurious-quotation"
+    },
+    {
+      "label": "Barry Popik — « I believe that banking institutions are more dangerous to our liberties than standing armies »",
+      "url": "https://barrypopik.com/blog/i_believe_that_banking_institutions_are_more_dangerous_to_our_liberties_tha"
+    }
+  ],
+  "added": "2026-08-29"
+}

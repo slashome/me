@@ -1,0 +1,49 @@
+{
+  "title": "Die Philosophen haben die Welt nur verschieden interpretiert…",
+  "lang": "de",
+  "text": "Die Philosophen haben die Welt nur verschieden interpretiert; es kommt aber darauf an, sie zu verändern.",
+  "translations": {
+    "fr": {
+      "title": "Les philosophes n'ont fait qu'interpréter le…",
+      "text": "Les philosophes n'ont fait qu'interpréter le monde de différentes manières, mais ce qui importe, c'est de le transformer",
+      "translatorNote": "Traduction française déjà stockée, fidèle à la version de 1888 (le « mais » rend le « aber » ajouté par Engels) ; édition d'origine non identifiée."
+    },
+    "en": {
+      "title": "The philosophers have only interpreted the…",
+      "text": "The philosophers have only interpreted the world, in various ways; the point, however, is to change it.",
+      "translatorNote": "Formulation anglaise usuelle de la onzième thèse sur Feuerbach.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Los filósofos no han hecho más que…",
+      "text": "Los filósofos no han hecho más que interpretar de diversos modos el mundo, pero de lo que se trata es de transformarlo.",
+      "translatorNote": "Formulation espagnole usuelle de la onzième thèse sur Feuerbach.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "karl-marx",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Karl Marx, Thèses sur Feuerbach, onzième thèse, écrites au printemps 1845 et publiées par Engels en 1888 en annexe de Ludwig Feuerbach und der Ausgang der klassischen deutschen Philosophie (Dietz). Le texte retenu est celui publié par Engels ; le manuscrit de Marx (1845) porte : « Die Philosophen haben die Welt nur verschieden interpretiert, es kömmt drauf an, sie zu verändern. »",
+  "sources": [
+    {
+      "label": "Marxists Internet Archive, Thesen über Feuerbach (texte d'Engels, 1888)",
+      "url": "https://www.marxists.org/deutsch/archiv/marx-engels/1845/thesen/thesfeue.htm"
+    },
+    {
+      "label": "Marxists Internet Archive, Thesen über Feuerbach (manuscrit de 1845)",
+      "url": "https://www.marxists.org/deutsch/archiv/marx-engels/1845/thesen/thesfeue-or.htm"
+    },
+    {
+      "label": "Wikisource (de), Thesen über Feuerbach",
+      "url": "https://de.wikisource.org/wiki/Thesen_%C3%BCber_Feuerbach"
+    }
+  ],
+  "published": "1888",
+  "added": "2026-08-29"
+}

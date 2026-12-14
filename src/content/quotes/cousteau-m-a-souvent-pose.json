@@ -1,0 +1,31 @@
+{
+  "title": "On m’a souvent posé cette question et je…",
+  "lang": "fr",
+  "text": "On m’a souvent posé cette question et je me la pose aussi. Quand j’y réfléchi bien, je suis optimiste parce que j’ai une grande foi en l’être humain et je crois qu’un jour les gens vont se révolter et prendre soin de la planète.",
+  "translations": {
+    "en": {
+      "title": "I have often been asked that question, and I…",
+      "text": "I have often been asked that question, and I ask it of myself too. When I really think it over, I am optimistic, because I have great faith in human beings, and I believe that one day people will rise up and take care of the planet.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Me han hecho a menudo esta pregunta, y yo…",
+      "text": "Me han hecho a menudo esta pregunta, y yo también me la hago. Cuando lo pienso bien, soy optimista, porque tengo una gran fe en el ser humano y creo que un día la gente se rebelará y cuidará del planeta.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "jacques-yves-cousteau",
+      "roles": [
+        "interviewee"
+      ]
+    }
+  ],
+  "concepts": [
+    "ecologie",
+    "revolte"
+  ],
+  "context": "Reponse a la question d’une journaliste Americaine: Capitaine, etes-vous optimiste sur la facon dont les nations vont gérer cette ressource qui est la notre ?",
+  "added": "2026-08-29"
+}

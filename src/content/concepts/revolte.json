@@ -1,0 +1,14 @@
+{
+  "name": "Révolte",
+  "lang": "fr",
+  "translations": {
+    "en": {
+      "name": "Revolt",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "name": "Rebeldía",
+      "translatedBy": "claude"
+    }
+  }
+}

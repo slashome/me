@@ -1,0 +1,18 @@
+{
+  "title": "Une victoire par la force est une défaite",
+  "lang": "fr",
+  "text": "Une victoire par la force est une défaite.",
+  "translations": {
+    "en": {
+      "title": "A victory by force is a defeat",
+      "text": "A victory by force is a defeat.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Una victoria por la fuerza es una derrota",
+      "text": "Una victoria por la fuerza es una derrota.",
+      "translatedBy": "claude"
+    }
+  },
+  "published": "2026-08-29"
+}

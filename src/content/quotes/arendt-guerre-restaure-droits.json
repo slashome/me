@@ -1,0 +1,28 @@
+{
+  "title": "La guerre ne restaure pas les droits, elle…",
+  "lang": "fr",
+  "text": "La guerre ne restaure pas les droits, elle redéfinit les pouvoirs",
+  "translations": {
+    "en": {
+      "title": "War does not restore rights, it redefines powers",
+      "text": "War does not restore rights, it redefines powers.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "La guerra no restaura los derechos: redefine…",
+      "text": "La guerra no restaura los derechos: redefine los poderes.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "hannah-arendt",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Original introuvable : aucune source (en français, anglais ou allemand) ne relie cette phrase à un texte d'Arendt. Recherches menées dans les études sur Arendt et les droits de l'homme (« le droit d'avoir des droits », Les Origines du totalitarisme) sans résultat. La formule semble récente et n'a pas d'équivalent anglais connu.",
+  "attribution": "disputed",
+  "added": "2026-08-29"
+}

@@ -6,7 +6,6 @@ import { Breadcrumb } from '../../../shared/ui/breadcrumb';
 import { Container } from '../../../shared/ui/container';
 import { MetaList } from '../../../shared/ui/meta-list';
 import { PageHeader } from '../../../shared/ui/page-header';
-import { SourceLanguage } from '../../../shared/ui/source-language';
 import PostPager from './PostPager.astro';
 
 interface Props {
@@ -34,7 +33,6 @@ const minutes = readingMinutes(content.text.body ?? '');
     <MetaList slot="meta">
       <li><PostDate date={post.date} /></li>
       <li>{readingTimeLabel(minutes, lang)}</li>
-      {content.sourceLang && <li><SourceLanguage localized={content} /></li>}
       {tags.text.length > 0 && <li lang={tags.lang}>{tags.text.map((tag) => <span class="lu-tag">{tag}</span>)}</li>}
     </MetaList>
   </PageHeader>

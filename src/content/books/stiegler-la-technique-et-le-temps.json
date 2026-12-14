@@ -1,0 +1,33 @@
+{
+  "title": "La Technique et le Temps",
+  "lang": "fr",
+  "translations": {
+    "en": {
+      "title": "Technics and Time",
+      "translatorNote": "Titre de la traduction anglaise publiée (Stanford University Press).",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "La técnica y el tiempo",
+      "translatorNote": "Titre de la traduction espagnole publiée (Hiru).",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "bernard-stiegler",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "published": "2018",
+  "shelf": "unread",
+  "context": "⚠️ édition intégrale en un volume, Fayard 2018 sauf erreur. Réunit La faute d'Épiméthée (1994), La désorientation (1996) et Le temps du cinéma et la question du mal-être (2001).",
+  "added": "2026-10-11",
+  "concepts": [
+    "temps",
+    "connaissance",
+    "societe"
+  ]
+}

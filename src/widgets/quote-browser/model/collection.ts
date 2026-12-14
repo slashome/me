@@ -1,7 +1,7 @@
 import type { Concept } from '../../../entities/concept';
 import type { Person } from '../../../entities/person';
 import { attributionLabel, displayedQuote, type Quote, type QuoteLine } from '../../../entities/quote';
-import { localize, sourceLanguageLabel, type Lang } from '../../../shared/lib/i18n';
+import { localize, type Lang } from '../../../shared/lib/i18n';
 
 export interface QuoteEntry {
   slug: string;
@@ -15,7 +15,7 @@ export interface QuoteEntry {
 
 export interface PersonEntry {
   name: string;
-  bio?: { text: string; lang: string; source?: string };
+  bio?: { text: string; lang: string };
   quotes: string[];
 }
 
@@ -34,7 +34,7 @@ function personEntry(person: Person, quotes: Quote[], lang: Lang): PersonEntry {
   const bio = person.bio && localize(person.bio, lang);
   return {
     name: person.name,
-    bio: bio ? { text: bio.text, lang: bio.lang, source: sourceLanguageLabel(bio, lang) } : undefined,
+    bio: bio ? { text: bio.text, lang: bio.lang } : undefined,
     quotes: quotes.filter((quote) => quote.people.includes(person.slug)).map((quote) => quote.slug),
   };
 }

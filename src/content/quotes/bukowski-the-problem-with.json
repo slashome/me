@@ -1,0 +1,35 @@
+{
+  "title": "The problem with the world is that the…",
+  "lang": "en",
+  "text": "The problem with the world is that the intelligent people are full of doubts, while the stupid ones are full of confidence",
+  "translations": {
+    "fr": {
+      "title": "Le problème de ce monde, c’est que les gens…",
+      "text": "Le problème de ce monde, c’est que les gens intelligents sont pleins de doutes, alors que les imbéciles sont pleins d’assurance.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "El problema del mundo es que las personas…",
+      "text": "El problema del mundo es que las personas inteligentes están llenas de dudas, mientras que las estúpidas están llenas de confianza.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "charles-bukowski",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Paraphrase élargie. Ce que Bukowski a réellement dit, dans une interview à la revue Arete (juillet-août 1989, reprise dans Sunlight Here I Am, 2003), concerne les écrivains : « But the problem is that bad writers tend to have the self-confidence, while the good ones tend to have self-doubt. » (« Mais le problème, c’est que les mauvais écrivains ont en général de l’assurance, alors que les bons doutent d’eux-mêmes. ») La version générale doit beaucoup à Bertrand Russell (1933 : « the stupid are cocksure while the intelligent are full of doubt ») et, plus loin, à Yeats (« The best lack all conviction… »).",
+  "attribution": "altered",
+  "sources": [
+    {
+      "label": "Quote Investigator — « The Best Lack All Conviction While the Worst Are Full of Passionate Intensity » (2015)",
+      "url": "https://quoteinvestigator.com/2015/03/04/self-doubt/"
+    }
+  ],
+  "published": "1989",
+  "added": "2026-08-29"
+}

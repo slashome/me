@@ -35,6 +35,8 @@ export type Goal = Learning;
 
 const isPublic = ({ data }: { data: Visibility }): boolean => !data.draft && !data.private;
 
+const bySlug = (a: { id: string }, b: { id: string }): number => a.id.localeCompare(b.id);
+
 const entry = (slug: string, { name, note, lang, translations }: ProfileData): Learning => ({
   slug,
   name: translatable(name, lang, translations, (translation) => translation.name),
@@ -42,8 +44,8 @@ const entry = (slug: string, { name, note, lang, translations }: ProfileData): L
 });
 
 export const skills = async (): Promise<Skill[]> =>
-  (await getCollection('skills', isPublic)).map(({ id, data }) => ({ ...entry(id, data), level: data.level }));
+  (await getCollection('skills', isPublic)).sort(bySlug).map(({ id, data }) => ({ ...entry(id, data), level: data.level }));
 
-export const learning = async (): Promise<Learning[]> => (await getCollection('learning', isPublic)).map(({ id, data }) => entry(id, data));
+export const learning = async (): Promise<Learning[]> => (await getCollection('learning', isPublic)).sort(bySlug).map(({ id, data }) => entry(id, data));
 
-export const goals = async (): Promise<Goal[]> => (await getCollection('goals', isPublic)).map(({ id, data }) => entry(id, data));
+export const goals = async (): Promise<Goal[]> => (await getCollection('goals', isPublic)).sort(bySlug).map(({ id, data }) => entry(id, data));

@@ -1,0 +1,34 @@
+{
+  "title": "The life that you want is on the…",
+  "lang": "en",
+  "text": "The life that you want is on the other side of the work you are avoiding",
+  "translations": {
+    "fr": {
+      "title": "La vie que tu veux se trouve de l’autre côté…",
+      "text": "La vie que tu veux se trouve de l’autre côté du travail que tu évites.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "La vida que quieres está al otro lado del…",
+      "text": "La vida que quieres está al otro lado del trabajo que estás evitando.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "jimmy-carr",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Source primaire non retrouvée. La phrase n’apparaît ni dans les citations relevées de son livre Before & Laughter (2021) sur Goodreads, ni dans les interviews et podcasts indexés (Chris Williamson, Diary of a CEO…). Formule proche du genre « développement personnel » qu’il pratique, mais attribution non vérifiée.",
+  "attribution": "disputed",
+  "sources": [
+    {
+      "label": "Goodreads — citations de Before & Laughter (Jimmy Carr)",
+      "url": "https://www.goodreads.com/work/quotes/91080939"
+    }
+  ],
+  "added": "2026-08-29"
+}

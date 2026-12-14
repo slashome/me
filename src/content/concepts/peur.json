@@ -1,0 +1,14 @@
+{
+  "name": "Peur",
+  "lang": "fr",
+  "translations": {
+    "en": {
+      "name": "Fear",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "name": "Miedo",
+      "translatedBy": "claude"
+    }
+  }
+}

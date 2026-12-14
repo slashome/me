@@ -1,0 +1,33 @@
+{
+  "title": "I pray you, I pray you, Mr. Lieutenant…",
+  "lang": "en",
+  "text": "I pray you, I pray you, Mr. Lieutenant, see me safe up, and for my coming down let me shift for myself.",
+  "translations": {
+    "fr": {
+      "title": "Je vous en prie, je vous en prie, Monsieur le…",
+      "text": "Je vous en prie, je vous en prie, Monsieur le lieutenant, aidez-moi à monter ; pour la descente, je me débrouillerai",
+      "translatorNote": "Traduction déjà présente dans la collection, d'origine non identifiée, fidèle à l'anglais."
+    },
+    "es": {
+      "title": "Os lo ruego, os lo ruego, señor teniente…",
+      "text": "Os lo ruego, os lo ruego, señor teniente, ayudadme a subir sano y salvo; para bajar, ya me las arreglaré yo solo.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "thomas-more",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Paroles de Thomas More au lieutenant de la Tour de Londres en montant sur l'échafaud, très branlant, à Tower Hill, le 6 juillet 1535. Elles ont été dites en anglais, pas en latin, et sont rapportées par son gendre William Roper dans sa Vie de Thomas More (écrite vers 1556, imprimée en 1626). Texte cité ici d'après l'édition modernisée des Harvard Classics.",
+  "sources": [
+    {
+      "label": "William Roper, The Life of Sir Thomas More (Harvard Classics) — Internet Modern History Sourcebook, Fordham",
+      "url": "https://sourcebooks.web.fordham.edu/mod/16Croper-more.asp"
+    }
+  ],
+  "added": "2026-08-29"
+}

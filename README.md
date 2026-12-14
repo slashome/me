@@ -1,50 +1,56 @@
 # slashome.me
 
-Mon site personnel — présentation, projets, blog, citations.
+My personal site — introduction, projects, blog, quotes.
 
-Construit avec [Astro](https://astro.build), déployé sur GitHub Pages.
+Built with [Astro](https://astro.build), deployed on GitHub Pages.
 
-Les décisions sont dans [`docs/adr/`](docs/adr/).
+Decisions live in [`docs/adr/`](docs/adr/).
 
-## Développement
+## Development
 
 ```bash
-nvm use          # 22.12 minimum, voir .nvmrc
+nvm use          # 22.12 minimum, see .nvmrc
 pnpm install
 pnpm dev         # http://localhost:4321
-pnpm check       # astro check (TypeScript strict)
-pnpm build       # build statique dans dist/
-pnpm preview     # sert dist/, tel qu'il sera déployé
+pnpm check       # astro check (strict TypeScript)
+pnpm build       # static build into dist/
+pnpm preview     # serves dist/, as it will be deployed
 ```
 
-**Pas de Docker, et c'est délibéré** : il n'y a ni base, ni service, ni backend —
-rien à isoler. La seule chose qui varie d'une machine à l'autre est la version de
-Node, et `.nvmrc` la fixe pour un coût nul. Le jour où un service apparaît, la
-question se reposera.
+**No Docker, on purpose**: there is no database, no service, no backend —
+nothing to isolate. The only thing that varies from one machine to another is
+the Node version, and `.nvmrc` pins it at no cost. The day a service appears,
+the question will come up again.
 
-## Où vit le contenu
+## Where content lives
 
-Tout le contenu est dans ce dépôt. Les données sont des tables JSON, une par type,
-dans `src/content/data/` : chaque entrée y est écrite une fois, sous son
-identifiant, et les autres la citent par cet identifiant (voir
+All content lives in this repository, **one file per item**, one folder per
+type, in `src/content/`. The file name is the id; other items refer to it by
+that id (see
+[ADR 0006](docs/adr/0006-store-content-as-one-file-per-item.md) and
 [ADR 0004](docs/adr/0004-keep-content-as-json-tables-with-references.md)).
 
-| Quoi | Où |
+| What | Where |
 |---|---|
-| Articles du blog | `src/content/blog/*.md` |
-| Projets | `src/content/data/projects.json` |
-| Citations | `src/content/data/quotes.json` → `people`, `concepts` |
-| Personnes, sujets | `src/content/data/people.json`, `concepts.json` |
-| Aphorismes | `src/content/data/aphorisms.json` → `concepts` |
-| Livres | `src/content/data/books.json` → `people`, `concepts` |
-| Compétences, apprentissages, objectifs (facultatifs) | `src/content/data/skills.json`, `learning.json`, `goals.json` |
-| Schémas des tables | `src/content.config.ts` |
-| Pages | `src/pages/`, composées des tranches de `src/` (voir [ADR 0002](docs/adr/0002-full-feature-sliced-design.md)) |
-| Styles | [Lumen](https://github.com/slashome/lumen) et ses jetons `--lu-*` |
+| Blog posts | `src/content/blog/<YYYY-MM-DD>-<slug>/<language>.md` (`fr.md`, `en.md`, `es.md`) |
+| Projects | `src/content/projects/<id>.json` |
+| Quotes | `src/content/quotes/<id>.json` → `people`, `concepts` |
+| People, subjects | `src/content/people/<id>.json`, `src/content/concepts/<id>.json` |
+| Aphorisms | `src/content/aphorisms/<id>.json` → `concepts` |
+| Books | `src/content/books/<id>.json` → `people`, `concepts` |
+| Skills, learning, goals (optional) | `src/content/skills/`, `learning/`, `goals/`: one `<id>.json` per entry |
+| Schemas | `src/content.config.ts` |
+| Pages | `src/pages/`, composed from the slices of `src/` (see [ADR 0002](docs/adr/0002-full-feature-sliced-design.md)) |
+| Styles | [Lumen](https://github.com/slashome/lumen) and its `--lu-*` tokens |
 
-Le build échoue sur une donnée invalide ou un identifiant qui ne mène nulle part.
-Chaque fichier déclare son `$schema`, que `pnpm check` (ou `pnpm dev`) génère dans
-`.astro/collections/` : l'éditeur complète et valide les champs en direct.
+A post is a dated folder; each language file is a complete version of it
+(title, description, tags, body), with no notion of an original. The URL stays
+`/<language>/blog/<slug>/`, without the date.
 
-Le déploiement part tout seul à chaque push sur `main`
+The build fails on invalid data, a malformed file name or an id that leads
+nowhere. `pnpm check` (or `pnpm dev`) generates the schemas in
+`.astro/collections/`, and `.vscode/settings.json` maps them to each folder:
+the editor completes and validates fields as you type.
+
+Deployment runs on its own on every push to `main`
 (`.github/workflows/deploy.yml`).

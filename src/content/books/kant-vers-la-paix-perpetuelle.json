@@ -1,0 +1,33 @@
+{
+  "title": "Vers la paix perpétuelle",
+  "lang": "fr",
+  "translations": {
+    "en": {
+      "title": "Toward Perpetual Peace",
+      "translatorNote": "Titre usuel des traductions anglaises récentes (aussi Perpetual Peace).",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Sobre la paz perpetua",
+      "translatorNote": "Titre usuel des traductions espagnoles (Tecnos).",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "emmanuel-kant",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "published": "1795",
+  "shelf": "wanted",
+  "context": "Titre original : Zum ewigen Frieden. Une fédération d'États libres sous un petit nombre de règles universelles.",
+  "added": "2026-10-11",
+  "concepts": [
+    "guerre",
+    "universalite",
+    "societe"
+  ]
+}

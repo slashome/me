@@ -1,0 +1,27 @@
+{
+  "title": "Plus on essaie de rentrer dans le moule…",
+  "lang": "fr",
+  "text": "Plus on essaie de rentrer dans le moule, plus on ressemble à une tarte.",
+  "translations": {
+    "en": {
+      "title": "The harder you try to fit the mould, the more…",
+      "text": "The harder you try to fit the mould, the more you end up looking like a pie.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Cuanto más intentas encajar en el molde, más…",
+      "text": "Cuanto más intentas encajar en el molde, más acabas pareciendo un pastel.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "anonyme",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Origine non retrouvée : la phrase exacte n’apparaît dans aucune source datée trouvée (recherche web de la formule entre guillemets) ; elle circule comme bon mot anonyme en français, le jeu de mots moule/tarte ne fonctionnant qu’en français.",
+  "added": "2026-08-29"
+}

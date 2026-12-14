@@ -1,0 +1,26 @@
+{
+  "title": "Les gamins c’est les meme dans tous les…",
+  "lang": "fr",
+  "text": "Les gamins c’est les meme dans tous les pays",
+  "translations": {
+    "en": {
+      "title": "Kids are the same in every country",
+      "text": "Kids are the same in every country.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Los críos son iguales en todos los países",
+      "text": "Los críos son iguales en todos los países.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "antoine-de-maximy",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "added": "2026-08-29"
+}

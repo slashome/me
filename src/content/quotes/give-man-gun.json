@@ -1,0 +1,39 @@
+{
+  "title": "Give a man a gun and he can…",
+  "lang": "en",
+  "text": "Give a man a gun and he can rob a bank, but give a man a bank, and he can rob the world.",
+  "translations": {
+    "fr": {
+      "title": "Donne une arme à un homme et il pourra…",
+      "text": "Donne une arme à un homme et il pourra braquer une banque ; mais donne-lui une banque, et il pourra braquer le monde.",
+      "translatorNote": "« braquer » est répété pour garder le parallélisme de « rob ».",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Dale un arma a un hombre y podrá robar un…",
+      "text": "Dale un arma a un hombre y podrá robar un banco; pero dale un banco y podrá robar el mundo.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "tyrell-wellick",
+      "roles": [
+        "speaker"
+      ]
+    }
+  ],
+  "context": "Tyrell Wellick dans la série Mr. Robot\n\nRéplique de Tyrell Wellick dans l’épisode 2 de la saison 1, « eps1.1_ones-and-zer0es.mpeg » (2015). La formule circulait déjà sur Twitter fin 2011, sans auteur établi (Kottke, Ritholtz) : la série la reprend plus qu’elle ne l’invente.",
+  "sources": [
+    {
+      "label": "Wikiquote — Mr. Robot, saison 1, eps1.1_ones-and-zer0es.mpeg",
+      "url": "https://en.wikiquote.org/wiki/Mr._Robot"
+    },
+    {
+      "label": "Kottke.org — « Give a man a bank and he can rob the world » (2011, premières occurrences sur Twitter)",
+      "url": "https://kottke.org/11/12/give-a-man-a-bank-and-he-can-rob-the-world"
+    }
+  ],
+  "published": "2015",
+  "added": "2026-08-29"
+}

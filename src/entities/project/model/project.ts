@@ -1,5 +1,4 @@
 import { getCollection } from 'astro:content';
-import { inFileOrder } from '../../../shared/lib/content';
 import { translatable, type Translatable } from '../../../shared/lib/i18n';
 
 export type ProjectStatus = 'actif' | 'dormant' | 'archive';
@@ -22,8 +21,16 @@ export interface Project {
   featured?: boolean;
 }
 
+const STATUS_ORDER: ProjectStatus[] = ['actif', 'dormant', 'archive'];
+
+const byPriority = (a: Project, b: Project): number =>
+  Number(!!b.featured) - Number(!!a.featured) ||
+  STATUS_ORDER.indexOf(a.status) - STATUS_ORDER.indexOf(b.status) ||
+  a.name.localeCompare(b.name) ||
+  a.slug.localeCompare(b.slug);
+
 export async function projects(): Promise<Project[]> {
-  const all = inFileOrder(await getCollection('projects')).map(
+  return (await getCollection('projects')).map(
     ({ id, data: { name, lang, description, translations, status, kind, repo, links, tags = [], language, featured } }): Project => ({
       slug: id,
       name,
@@ -36,6 +43,5 @@ export async function projects(): Promise<Project[]> {
       language,
       featured,
     }),
-  );
-  return [...all.filter((p) => p.featured), ...all.filter((p) => !p.featured)];
+  ).sort(byPriority);
 }

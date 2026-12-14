@@ -1,0 +1,31 @@
+{
+  "name": "knossos",
+  "lang": "fr",
+  "description": "La cité du labyrinthe — une carte vivante et hiérarchique des pages de votre front-end.",
+  "translations": {
+    "en": {
+      "description": "The city of the labyrinth — a living, hierarchical map of your front-end's pages.",
+      "tags": [
+        "front-end",
+        "visualisation"
+      ],
+      "translatedBy": "claude"
+    },
+    "es": {
+      "description": "La ciudad del laberinto: un mapa vivo y jerárquico de las páginas de tu front-end.",
+      "tags": [
+        "front-end",
+        "visualización"
+      ],
+      "translatedBy": "claude"
+    }
+  },
+  "status": "actif",
+  "repo": "https://github.com/slashome/knossos",
+  "tags": [
+    "front-end",
+    "visualisation"
+  ],
+  "language": "JavaScript",
+  "featured": true
+}

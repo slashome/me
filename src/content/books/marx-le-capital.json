@@ -1,0 +1,32 @@
+{
+  "title": "Le Capital",
+  "lang": "fr",
+  "translations": {
+    "en": {
+      "title": "Capital",
+      "translatorNote": "Titre usuel des traductions anglaises (Capital: A Critique of Political Economy).",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "El capital",
+      "translatorNote": "Titre usuel des traductions espagnoles.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "karl-marx",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "published": "1867",
+  "shelf": "wanted",
+  "context": "⚠️ 1867 est la date du livre premier ; les deux suivants sont posthumes. Édition et traduction à choisir.",
+  "added": "2026-08-30",
+  "concepts": [
+    "societe",
+    "liberte"
+  ]
+}
