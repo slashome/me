@@ -1,8 +1,7 @@
 ---
 import { getLangFromUrl } from '../../../shared/lib/i18n';
-import { SourceLanguage } from '../../../shared/ui/source-language';
 import { attributionLabel } from '../lib/attribution';
-import { localizedQuote } from '../lib/localized';
+import { displayedQuote } from '../lib/localized';
 import type { Quote } from '../model/quote';
 
 interface Props {
@@ -12,13 +11,24 @@ interface Props {
 
 const { quote, size = 'default' } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
-const shown = localizedQuote(quote, lang);
+const { original, translation, source } = displayedQuote(quote, lang);
 ---
 
 <figure class:list={['quote-card', `quote-card--${size}`]}>
   <span class="quote-card__mark" aria-hidden="true">“</span>
-  <blockquote class="quote-card__text" lang={shown.lang}>{shown.text}</blockquote>
-  <SourceLanguage localized={shown} class="quote-card__source" />
+  <blockquote class="quote-card__text" lang={original.lang}>{original.text}</blockquote>
+  {
+    (translation || source) && (
+      <div class="quote-card__note">
+        {translation && (
+          <p class="quote-card__translation" lang={translation.lang}>
+            {translation.text}
+          </p>
+        )}
+        {source && <p class="quote-card__source">{source}</p>}
+      </div>
+    )
+  }
   {
     (Astro.slots.has('author') || quote.attribution) && (
       <figcaption class="quote-card__caption">
@@ -70,6 +80,33 @@ const shown = localizedQuote(quote, lang);
     text-wrap: pretty;
   }
 
+  .quote-card__note {
+    display: flex;
+    flex-direction: column;
+    gap: var(--lu-space-1);
+  }
+
+  .quote-card__translation {
+    margin: 0;
+    padding-inline-start: var(--lu-space-3);
+    border-inline-start: 2px solid color-mix(in oklab, var(--lu-color-primary) 35%, var(--lu-color-border));
+    color: var(--lu-color-muted-foreground);
+    font-size: var(--lu-font-size-sm);
+    line-height: 1.55;
+    text-wrap: pretty;
+
+    & + .quote-card__source {
+      padding-inline-start: calc(var(--lu-space-3) + 2px);
+    }
+  }
+
+  .quote-card__source {
+    margin: 0;
+    color: var(--lu-color-muted-foreground);
+    font-size: var(--lu-font-size-xs);
+    font-style: italic;
+  }
+
   .quote-card__caption {
     display: flex;
     flex-wrap: wrap;
@@ -110,6 +147,10 @@ const shown = localizedQuote(quote, lang);
       line-height: 1.35;
       letter-spacing: -0.02em;
       text-wrap: balance;
+    }
+
+    & .quote-card__translation {
+      font-size: var(--lu-font-size-base);
     }
   }
 
