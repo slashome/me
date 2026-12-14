@@ -1,0 +1,14 @@
+{
+  "name": "Ecologie",
+  "lang": "fr",
+  "translations": {
+    "en": {
+      "name": "Ecology",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "name": "Ecología",
+      "translatedBy": "claude"
+    }
+  }
+}

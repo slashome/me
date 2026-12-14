@@ -1,0 +1,35 @@
+{
+  "title": "All those moments will be lost in time…",
+  "lang": "en",
+  "text": "All those moments will be lost in time, like tears in rain. Time to die.",
+  "translations": {
+    "fr": {
+      "title": "Tous ces moments se perdront dans l’oubli…",
+      "text": "Tous ces moments se perdront dans l’oubli, comme les larmes dans la pluie. Il est temps de mourir.",
+      "translatorNote": "Traduction de travail, proche de la version française du film. L'original de référence est l'anglais : c'est la langue du film."
+    },
+    "es": {
+      "title": "Todos esos momentos se perderán en el tiempo…",
+      "text": "Todos esos momentos se perderán en el tiempo, como lágrimas en la lluvia. Es hora de morir.",
+      "translatorNote": "Réplique du doublage espagnol de Blade Runner.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "rutger-hauer",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Fin du monologue de Roy Batty (Rutger Hauer) dans Blade Runner (Ridley Scott, 1982). Le script de David Peoples prévoyait un discours plus long ; Hauer l’a coupé la veille du tournage et a ajouté lui-même la phrase « All those moments will be lost in time, like tears in rain » (autobiographie All Those Moments, 2007 ; documentaire Dangerous Days).",
+  "sources": [
+    {
+      "label": "Wikipedia — Tears in rain monologue",
+      "url": "https://en.wikipedia.org/wiki/Tears_in_rain_monologue"
+    }
+  ],
+  "published": "1982",
+  "added": "2026-08-29"
+}

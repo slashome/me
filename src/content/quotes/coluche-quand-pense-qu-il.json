@@ -1,0 +1,26 @@
+{
+  "title": "Quand on pense... Qu'il suffirait que les gens…",
+  "lang": "fr",
+  "text": "Quand on pense... Qu'il suffirait que les gens ne les achètent plus pour que ça se vende pas !",
+  "translations": {
+    "en": {
+      "title": "And to think... all it would take is for…",
+      "text": "And to think... all it would take is for people to stop buying them, and they wouldn't sell!",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Y pensar... ¡que bastaría con que la gente…",
+      "text": "Y pensar... ¡que bastaría con que la gente dejara de comprarlas para que no se vendieran!",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "coluche",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "added": "2026-08-29"
+}

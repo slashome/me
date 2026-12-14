@@ -1,0 +1,26 @@
+{
+  "title": "L'homme sait assez souvent ce qu'il fait, il…",
+  "lang": "fr",
+  "text": "L'homme sait assez souvent ce qu'il fait, il ne sait jamais ce que fait ce qu'il fait.",
+  "translations": {
+    "en": {
+      "title": "Man knows fairly often what he is doing; he…",
+      "text": "Man knows fairly often what he is doing; he never knows what what he does is doing.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "El hombre sabe con bastante frecuencia lo que…",
+      "text": "El hombre sabe con bastante frecuencia lo que hace; nunca sabe lo que hace lo que hace.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "paul-valery",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "added": "2026-08-29"
+}

@@ -17,5 +17,5 @@ const lang = getLangFromUrl(Astro.url);
   <PageHeader eyebrow={t(lang, 'nav.culture')} title={t(lang, 'nav.quotes')}>
     <CultureNav slot="actions" />
   </PageHeader>
-  <QuoteBrowser quotes={await quotes()} people={await people()} concepts={await concepts()} />
+  <QuoteBrowser quotes={await quotes(lang)} people={await people()} concepts={await concepts()} />
 </Base>

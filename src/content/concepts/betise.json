@@ -1,0 +1,14 @@
+{
+  "name": "Bêtise",
+  "lang": "fr",
+  "translations": {
+    "en": {
+      "name": "Stupidity",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "name": "Estupidez",
+      "translatedBy": "claude"
+    }
+  }
+}

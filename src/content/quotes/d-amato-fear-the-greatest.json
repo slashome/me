@@ -1,0 +1,41 @@
+{
+  "title": "Fear is the greatest obstacle to learning. But…",
+  "lang": "en",
+  "text": "Fear is the greatest obstacle to learning. But fear is your best friend. Fear is like fire. If you learn to control it, you let it work for you. If you don’t learn to control it, it’ll destroy you and everything around you.",
+  "translations": {
+    "fr": {
+      "title": "La peur est le plus grand obstacle à…",
+      "text": "La peur est le plus grand obstacle à l’apprentissage. Mais la peur est ta meilleure amie. La peur, c’est comme le feu. Si tu apprends à la maîtriser, tu la fais travailler pour toi. Si tu n’apprends pas à la maîtriser, elle te détruira, toi et tout ce qui t’entoure.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "El miedo es el mayor obstáculo para aprender…",
+      "text": "El miedo es el mayor obstáculo para aprender. Pero el miedo es tu mejor amigo. El miedo es como el fuego. Si aprendes a controlarlo, haces que trabaje para ti. Si no aprendes a controlarlo, te destruirá a ti y a todo lo que te rodea.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "cus-d-amato",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "concepts": [
+    "peur"
+  ],
+  "context": "Source primaire non consultée. Goodreads et un article du Sarawak Tribune rattachent ce passage (dans une version plus longue) à l’autobiographie de Mike Tyson, Undisputed Truth (2013), où il est présenté comme les mots de Tyson, pas explicitement comme une citation de D’Amato. L’idée « la peur est comme le feu » est en revanche bien la doctrine de Cus D’Amato, que Tyson et Teddy Atlas rapportent souvent. Il faudrait vérifier dans le livre qui parle (Tyson qui cite Cus, ou Tyson seul).",
+  "attribution": "disputed",
+  "sources": [
+    {
+      "label": "Goodreads — citation rattachée à Undisputed Truth (Mike Tyson)",
+      "url": "https://www.goodreads.com/quotes/1195080-fear-is-the-greatest-obstacle-to-learning-but-fear-is"
+    },
+    {
+      "label": "Sarawak Tribune — recension de Undisputed Truth",
+      "url": "https://www.sarawaktribune.com/?p=335548"
+    }
+  ],
+  "added": "2026-08-29"
+}

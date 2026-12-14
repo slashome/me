@@ -1,0 +1,29 @@
+{
+  "title": "Le mal qui est dans le monde vient…",
+  "lang": "fr",
+  "text": "Le mal qui est dans le monde vient presque toujours de l’ignorance, et la bonne volonté peut faire autant de dégâts que la méchanceté si elle n’est pas éclairée.",
+  "translations": {
+    "en": {
+      "title": "The evil that is in the world almost always…",
+      "text": "The evil that is in the world almost always comes of ignorance, and good intentions may do as much harm as malevolence if they lack understanding.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "El mal que existe en el mundo proviene casi…",
+      "text": "El mal que existe en el mundo proviene casi siempre de la ignorancia, y la buena voluntad, si no es esclarecida, puede causar tantos estragos como la maldad.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "albert-camus",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "concepts": [
+    "mal"
+  ],
+  "added": "2026-08-29"
+}

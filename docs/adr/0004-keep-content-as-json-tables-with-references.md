@@ -1,6 +1,6 @@
 # 0004 — Keep content as plain JSON tables with id references inside the site repo
 
-- **Status**: Accepted
+- **Status**: Accepted; storage layout superseded by [0006](./0006-store-content-as-one-file-per-item.md)
 - **Date**: 2026-12-14
 
 ## Context
@@ -30,6 +30,10 @@ tool. A database such as SQLite would give real constraints but turn every edit
 into a query and every review into a binary diff.
 
 ## Decision
+
+> The layout below (one table per type, file order) is superseded by ADR 0006:
+> each item is now its own file. The data shape, the references and the
+> integrity check still hold.
 
 **Content lives in this repository, in `src/content/data/`, as one JSON file per
 entity type, read through Astro content collections.**

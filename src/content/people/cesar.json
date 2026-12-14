@@ -1,0 +1,16 @@
+{
+  "kind": "character",
+  "name": "César",
+  "lang": "fr",
+  "bio": "Personnage de Kaamelott, écrit par Alexandre Astier.",
+  "translations": {
+    "en": {
+      "bio": "Character from Kaamelott, written by Alexandre Astier.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "bio": "Personaje de Kaamelott, escrito por Alexandre Astier.",
+      "translatedBy": "claude"
+    }
+  }
+}

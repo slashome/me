@@ -1,0 +1,39 @@
+{
+  "title": "If you're a lover, you've got to be…",
+  "lang": "en",
+  "text": "If you're a lover, you've got to be a fighter, 'cause if you don't fight for your love, what kind of love do you have?",
+  "translations": {
+    "fr": {
+      "title": "Si tu es amoureux, il faut être un battant…",
+      "text": "Si tu es amoureux, il faut être un battant, parce que si tu ne te bats pas pour ton amour, c’est quoi, ton amour ?",
+      "translatorNote": "Keanu Reeves retourne l’expression anglaise « I’m a lover, not a fighter » que venait d’employer Drew Barrymore.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Si eres un enamorado, tienes que ser un…",
+      "text": "Si eres un enamorado, tienes que ser un luchador, porque si no luchas por tu amor, ¿qué clase de amor tienes?",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "keanu-reeves",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Keanu Reeves sur le plateau du Drew Barrymore Show, en décembre 2021. Drew Barrymore venait de se décrire comme « a lover, not a fighter » ; il lui répond par cette phrase.",
+  "sources": [
+    {
+      "label": "Wikiquote — Keanu Reeves (interview avec Drew Barrymore, décembre 2021)",
+      "url": "https://en.wikiquote.org/wiki/Keanu_Reeves"
+    },
+    {
+      "label": "CinemaBlend — l’extrait avec Drew Barrymore",
+      "url": "https://cinemablend.com/movies/insanely-cute-clip-of-keanu-reeves-telling-drew-barrymore-she-can-be-a-lover-and-a-fighter-is-running-around-on-the-internet-again"
+    }
+  ],
+  "published": "2021",
+  "added": "2026-08-29"
+}

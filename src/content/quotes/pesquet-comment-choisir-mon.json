@@ -1,0 +1,26 @@
+{
+  "title": "comment choisir mon domaine en fonction des besoins…",
+  "lang": "fr",
+  "text": "comment choisir mon domaine en fonction des besoins du monde, non, choisissons sa passion et dans cette passion, faisons infuser les besoins du monde",
+  "translations": {
+    "en": {
+      "title": "How do I choose my field according to the…",
+      "text": "How do I choose my field according to the world's needs? No: let us choose our passion, and let the world's needs steep in that passion.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "¿Cómo elegir mi campo según las necesidades…",
+      "text": "¿Cómo elegir mi campo según las necesidades del mundo? No: elijamos nuestra pasión y dejemos que en esa pasión se infusionen las necesidades del mundo.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "thomas-pesquet",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "added": "2026-08-29"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "The only thing necessary for the triumph…",
+  "lang": "en",
+  "text": "The only thing necessary for the triumph of evil is that good men should do nothing.",
+  "translations": {
+    "fr": {
+      "title": "Pour triompher, le mal n’a besoin que de…",
+      "text": "Pour triompher, le mal n’a besoin que de l’inaction des gens de bien",
+      "translatorNote": "Version française usuelle, déjà présente dans la collection (traducteur inconnu) ; fidèle au sens, plus ramassée que l’anglais."
+    },
+    "es": {
+      "title": "Lo único necesario para el triunfo del mal es…",
+      "text": "Lo único necesario para el triunfo del mal es que los hombres buenos no hagan nada.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "edmund-burke",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "concepts": [
+    "inaction"
+  ],
+  "context": "Maxime anglaise attribuée à Edmund Burke, mais introuvable dans ses écrits : Quote Investigator note que la lettre de 1795 citée par le Bartlett ne la contient pas et que le Bartlett lui-même (16e éd.) reconnaît ne pas l’avoir retrouvée. Première attribution connue à Burke : discours de Sir R. Murray Hyslop du 5 juillet 1920 (Proceedings of the Fourth International Congregational Council, 1921), dont le texte ci-dessus reprend la formulation. Idée proche chez John Stuart Mill (discours inaugural de St Andrews, 1867) : « Bad men need nothing more to compass their ends, than that good men should look on and do nothing. » Version anonyme dès 1916 (Rev. Charles F. Aked, introduite par « it has been said »).",
+  "attribution": "misattributed",
+  "sources": [
+    {
+      "label": "Quote Investigator — « The Only Thing Necessary for the Triumph of Evil Is That Good Men Do Nothing »",
+      "url": "https://quoteinvestigator.com/2010/12/04/good-men-do/"
+    }
+  ],
+  "published": "1920",
+  "added": "2026-08-29"
+}

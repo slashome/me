@@ -1,0 +1,41 @@
+{
+  "title": "L’échec c’est pas de ne pas réussir, l’échec…",
+  "lang": "fr",
+  "text": "L’échec c’est pas de ne pas réussir, l’échec c’est de ne pas entreprendre.",
+  "translations": {
+    "en": {
+      "title": "Failure is not failing to succeed; failure is…",
+      "text": "Failure is not failing to succeed; failure is not trying at all.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "El fracaso no es no lograrlo; el fracaso es…",
+      "text": "El fracaso no es no lograrlo; el fracaso es no intentarlo.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "francis-ngannou",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "concepts": [
+    "reussite"
+  ],
+  "context": "Propos tenus en français par Francis Ngannou en 2023, avant son combat de boxe contre Tyson Fury (Riyad, 28 octobre 2023). La presse camerounaise les rapporte sous une forme plus longue : « L’échec, ce n’est pas de ne pas réussir, l’échec c’est de ne pas entreprendre, c’est de ne pas aller poursuivre son rêve » (237online, 13 juillet 2023 ; Cameroon Tribune, 27 octobre 2023, qui parle d’un « média international » sans le nommer ; Cameroun24 parle de sa « page officielle »). L’interview ou la publication d’origine n’a pas été identifiée.",
+  "sources": [
+    {
+      "label": "237online — « Je n’ai pas peur d’échouer, j’ai peur de ne pas essayer » (13 juillet 2023)",
+      "url": "https://www.237online.com/je-nai-pas-peur-dechouer-jai-peur-de-ne-pas-essayer-francis-ngannou/"
+    },
+    {
+      "label": "Cameroon Tribune — Francis Ngannou : qui ne risque rien… (27 octobre 2023)",
+      "url": "https://cameroon-tribune.cm/article.html/61121/fr.html/details_2"
+    }
+  ],
+  "published": "2023",
+  "added": "2026-08-29"
+}

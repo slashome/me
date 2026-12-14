@@ -1,0 +1,51 @@
+{
+  "title": "Homo liber de nulla re minus…",
+  "lang": "la",
+  "text": "Homo liber de nulla re minus quam de morte cogitat; et ejus sapientia non mortis, sed vitæ meditatio est.",
+  "translations": {
+    "fr": {
+      "title": "L'homme libre pense à la mort moins qu'à…",
+      "text": "L'homme libre pense à la mort moins qu'à toute autre chose ; sa sagesse est une méditation non pas sur la mort mais sur la vie.",
+      "translatorNote": "Traduction déjà présente dans la collection, d'origine non identifiée, fidèle au latin. Traduction publiée d'Appuhn (1913) : « Un homme libre ne pense à aucune chose moins qu'à la mort ; et sa sagesse est une méditation non de la mort mais de la vie. »",
+      "source": {
+        "label": "Comparer : Éthique, trad. Appuhn (1913), IVe partie, prop. 67 — Wikisource",
+        "url": "https://fr.wikisource.org/wiki/%C3%89thique_(Appuhn,_1913)/Quatri%C3%A8me_partie_:_De_la_servitude_de_l%E2%80%99homme"
+      }
+    },
+    "en": {
+      "title": "A free man thinks of nothing less than of…",
+      "text": "A free man thinks of nothing less than of death, and his wisdom is a meditation not of death but of life.",
+      "translatorNote": "Traduction de R. H. M. Elwes (1883), Éthique IV, proposition 67.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "El hombre libre en nada piensa menos que en…",
+      "text": "El hombre libre en nada piensa menos que en la muerte, y su sabiduría no es una meditación de la muerte, sino de la vida.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "baruch-spinoza",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "concepts": [
+    "vie"
+  ],
+  "context": "Spinoza, Éthique, IVe partie (De la servitude de l'homme), proposition 67, publiée dans les Opera posthuma (1677).",
+  "sources": [
+    {
+      "label": "Ethica, Pars quarta, prop. LXVII — Wikisource latin",
+      "url": "https://la.wikisource.org/wiki/Ethica/Pars_quarta_-_De_servitute_humana_seu_de_affectuum_viribus"
+    },
+    {
+      "label": "Éthique, trad. Appuhn (1913), IVe partie — Wikisource",
+      "url": "https://fr.wikisource.org/wiki/%C3%89thique_(Appuhn,_1913)/Quatri%C3%A8me_partie_:_De_la_servitude_de_l%E2%80%99homme"
+    }
+  ],
+  "published": "1677",
+  "added": "2026-08-29"
+}

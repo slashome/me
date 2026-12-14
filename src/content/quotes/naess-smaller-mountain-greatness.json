@@ -1,0 +1,46 @@
+{
+  "title": "The smaller we come to feel ourselves…",
+  "lang": "en",
+  "text": "The smaller we come to feel ourselves compared with the mountain, the nearer we come to participating in its greatness.",
+  "translations": {
+    "fr": {
+      "title": "Plus nous nous sentons petits face à la…",
+      "text": "Plus nous nous sentons petits face à la montagne, plus nous sommes près de participer à sa grandeur.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Cuanto más pequeños llegamos a sentirnos ante…",
+      "text": "Cuanto más pequeños llegamos a sentirnos ante la montaña, más cerca estamos de participar en su grandeza.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "arne-naess",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "concepts": [
+    "ecologie",
+    "spiritualite"
+  ],
+  "context": "Fin de l'essai « Modesty and the Conquest of Mountains », paru dans The Mountain Spirit (dir. Michael Charles Tobias et Harold Drasdo, Overlook Press, 1979) — l'essai qui ouvre sur « Mountains are big. Very big. But they are also great. Very great. » ⚠️ L'édition originale n'a pas été consultée : la phrase circule aussi sous la forme « compared to the mountain », et introduite par « This way is such that… ». À vérifier sur le texte imprimé.\n\nRichard Langlais (The Trumpeter, 1992) cite le passage en bloc d’après The Mountain Spirit : « As I see it, modesty is of little value if it is not a natural consequence of much deeper feelings […]. This way is such that the smaller we come to feel ourselves compared to the mountain, the nearer we come to participating in its greatness. I do not know why this is so. » Il donne « compared to », retenu ici ; « compared with » vient de reprises sans référence. L’édition de 1979 reste à vérifier.",
+  "sources": [
+    {
+      "label": "American Alpine Journal — recension de The Mountain Spirit (atteste l'essai de Næss dans le recueil)",
+      "url": "http://publications.americanalpineclub.org/articles/12198067100/The-Mountain-Spirit"
+    },
+    {
+      "label": "Springer — « Modesty and the Conquest of Mountains », repris dans The Selected Works of Arne Naess",
+      "url": "https://link.springer.com/chapter/10.1007/978-1-4020-4519-6_118"
+    },
+    {
+      "label": "R. Langlais, « Living in the World: Mountain Humility, Great Humility », The Trumpeter, 1992 (cite le passage d’après The Mountain Spirit)",
+      "url": "https://trumpeter.athabascau.ca/index.php/trumpet/article/download/429/703/1528"
+    }
+  ],
+  "published": "1979",
+  "added": "2026-09-09"
+}

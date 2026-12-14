@@ -1,0 +1,14 @@
+{
+  "name": "Guerre",
+  "lang": "fr",
+  "translations": {
+    "en": {
+      "name": "War",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "name": "Guerra",
+      "translatedBy": "claude"
+    }
+  }
+}

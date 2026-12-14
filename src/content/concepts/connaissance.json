@@ -1,0 +1,14 @@
+{
+  "name": "Connaissance",
+  "lang": "fr",
+  "translations": {
+    "en": {
+      "name": "Knowledge",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "name": "Conocimiento",
+      "translatedBy": "claude"
+    }
+  }
+}

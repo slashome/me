@@ -1,0 +1,34 @@
+{
+  "title": "Everybody has plans until they get hit…",
+  "lang": "en",
+  "text": "Everybody has plans until they get hit for the first time.",
+  "translations": {
+    "fr": {
+      "title": "Tout le monde a des plans, jusqu’à ce qu’il…",
+      "text": "Tout le monde a des plans, jusqu’à ce qu’il prenne le premier coup.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Todo el mundo tiene un plan hasta que recibe…",
+      "text": "Todo el mundo tiene un plan hasta que recibe el primer golpe.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "mike-tyson",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Mike Tyson en août 1987, avant son combat contre Tyrell Biggs, qui avait annoncé avoir un plan pour le battre (dépêche Associated Press, reprise le 19 août 1987 dans l’Oroville Mercury-Register). Tyson l’a redite sous plusieurs formes (« Everybody has a plan until they get hit », 1987, 2012). La version « punched in the mouth » n’apparaît qu’en 2004 ; aucune version « hit in the head » n’a été trouvée : le texte stocké auparavant (« They all have a plan until they get hit in the head ») était une variante de mémoire.",
+  "sources": [
+    {
+      "label": "Quote Investigator — « Everybody Has Plans Until They Get Hit for the First Time » (2021)",
+      "url": "https://quoteinvestigator.com/2021/08/25/plans-hit/"
+    }
+  ],
+  "published": "1987",
+  "added": "2026-08-29"
+}

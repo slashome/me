@@ -1,0 +1,48 @@
+{
+  "title": "Omnia praeclara tam difficilia…",
+  "lang": "la",
+  "text": "Omnia praeclara tam difficilia quam rara sunt",
+  "translations": {
+    "fr": {
+      "title": "Tout ce qui est beau est difficile autant que…",
+      "text": "Tout ce qui est beau est difficile autant que rare.",
+      "translatorNote": "Traduction de Charles Appuhn (1913). La phrase complète commence par « Sed » (« Mais tout ce qui est beau… »), omis ici comme dans le texte stocké.",
+      "source": {
+        "label": "Spinoza, Éthique, trad. Charles Appuhn (1913), Ve partie, scolie de la prop. 42 — Wikisource",
+        "url": "https://fr.wikisource.org/wiki/%C3%89thique_(Appuhn,_1913)/Cinqui%C3%A8me_partie_:_De_la_libert%C3%A9_de_l%E2%80%99homme"
+      }
+    },
+    "en": {
+      "title": "But all things excellent are as difficult as…",
+      "text": "But all things excellent are as difficult as they are rare.",
+      "translatorNote": "Traduction de R. H. M. Elwes (1883), dernière phrase de l’Éthique.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Todo lo excelso es tan difícil como raro",
+      "text": "Todo lo excelso es tan difícil como raro.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "baruch-spinoza",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Dernière phrase de l'Éthique (Ethica ordine geometrico demonstrata), Ve partie, scolie de la proposition 42, publiée dans les Opera posthuma (1677). Texte complet : « Sed omnia præclara tam difficilia quam rara sunt. »",
+  "sources": [
+    {
+      "label": "Ethica, Pars quinta, prop. XLII, scholium — Wikisource latin",
+      "url": "https://la.wikisource.org/wiki/Ethica/Pars_quinta_-_De_potentia_intellectus_seu_de_libertate_humana"
+    },
+    {
+      "label": "Éthique, trad. Appuhn (1913), Ve partie — Wikisource",
+      "url": "https://fr.wikisource.org/wiki/%C3%89thique_(Appuhn,_1913)/Cinqui%C3%A8me_partie_:_De_la_libert%C3%A9_de_l%E2%80%99homme"
+    }
+  ],
+  "published": "1677",
+  "added": "2026-08-29"
+}

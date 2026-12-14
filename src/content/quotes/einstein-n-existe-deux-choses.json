@@ -1,0 +1,37 @@
+{
+  "title": "Il n'existe que deux choses infinies, l'univers et…",
+  "lang": "fr",
+  "text": "Il n'existe que deux choses infinies, l'univers et la bêtise humaine... mais pour l'univers, je n'ai pas de certitude absolue.",
+  "translations": {
+    "en": {
+      "title": "Only two things are infinite, the universe…",
+      "text": "Only two things are infinite, the universe and human stupidity... and I am not absolutely sure about the universe.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Solo hay dos cosas infinitas, el universo y…",
+      "text": "Solo hay dos cosas infinitas, el universo y la estupidez humana... y del universo no tengo una certeza absoluta.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "albert-einstein",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "concepts": [
+    "betise"
+  ],
+  "context": "Aucun texte d'Einstein ne contient cette phrase. Quote Investigator a cherché son origine : la plus ancienne trace est le psychiatre Frederick (Fritz) Perls, qui l'attribue en 1947 (Ego, Hunger, and Aggression, édition de Londres) à « un grand astronome », sous la forme « Two things are infinite, as far as we know – the universe and human stupidity ». Perls ne nomme Einstein qu'en 1969 (Gestalt Therapy Verbatim), en affirmant la tenir de lui oralement. La seconde moitié (« mais pour l'univers… ») n'apparaît pas dans ces versions. Quote Investigator conclut que l'attribution à Einstein est probablement fausse.",
+  "attribution": "misattributed",
+  "sources": [
+    {
+      "label": "Quote Investigator, « Two Things Are Infinite: the Universe and Human Stupidity » (2010)",
+      "url": "https://quoteinvestigator.com/2010/05/04/universe-einstein/"
+    }
+  ],
+  "added": "2026-08-29"
+}

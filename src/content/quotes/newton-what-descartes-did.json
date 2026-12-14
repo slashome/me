@@ -1,0 +1,39 @@
+{
+  "title": "What Des-Cartes did was a good step. You…",
+  "lang": "en",
+  "text": "What Des-Cartes did was a good step. You have added much several ways, & especially in taking the colours of thin plates into philosophical consideration. If I have seen further it is by standing on the sholders of Giants.",
+  "translations": {
+    "fr": {
+      "title": "Ce qu’a fait Descartes était un pas…",
+      "text": "Ce qu’a fait Descartes était un pas important. Vous y avez beaucoup ajouté, de plusieurs façons, et en particulier en soumettant à l’examen philosophique les couleurs des lames minces. Si j’ai vu plus loin, c’est en me tenant sur les épaules de géants.",
+      "translatorNote": "« philosophical » renvoie à la philosophie naturelle, c’est-à-dire à la science ; « thin plates » désigne les lames minces (films transparents) étudiées par Hooke.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Lo que hizo Descartes fue un buen paso. Vos…",
+      "text": "Lo que hizo Descartes fue un buen paso. Vos habéis añadido mucho de varias maneras, y en especial al someter a consideración filosófica los colores de las láminas delgadas. Si he visto más lejos, es por estar subido a hombros de gigantes.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "isaac-newton",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Lettre d’Isaac Newton à Robert Hooke, datée du 5 février 1675 (calendrier julien, soit le 15 février 1676 dans notre calendrier). Réponse conciliante à une lettre de Hooke dans leur querelle sur l’optique. L’original est conservé à la Historical Society of Pennsylvania ; le texte garde l’orthographe de Newton (« Des-Cartes », « sholders »).",
+  "sources": [
+    {
+      "label": "Historical Society of Pennsylvania — lettre de Newton à Hooke, 1675 (fac-similé)",
+      "url": "https://digitallibrary.hsp.org/Detail/objects/9792"
+    },
+    {
+      "label": "The Marginalian — « Standing on the Shoulders of Giants » (transcription)",
+      "url": "https://www.themarginalian.org/2016/02/16/newton-standing-on-the-shoulders-of-giants/"
+    }
+  ],
+  "published": "1676",
+  "added": "2026-08-29"
+}

@@ -1,0 +1,27 @@
+{
+  "title": "A goal without a plan is just…",
+  "lang": "en",
+  "text": "A goal without a plan is just a wish.",
+  "translations": {
+    "fr": {
+      "title": "Un objectif sans plan n'est qu'un vœu",
+      "text": "Un objectif sans plan n'est qu'un vœu",
+      "translatorNote": "Version française déjà présente dans la collection ; seule correction : « vœux » → « vœu »."
+    },
+    "es": {
+      "title": "Un objetivo sin un plan es solo un deseo",
+      "text": "Un objetivo sin un plan es solo un deseo.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [],
+  "context": "Proverbe anglais anonyme. Forme voisine dès 1984 (« A goal without a plan is only a wish », Mobile Press Register, 19 août 1984), précédée de « a goal without a plan is a dream » (publicité Dale Carnegie, 1976) ; la forme « just a wish » apparaît en 1995 (Joan Horbiak, 50 Ways to Lose Ten Pounds), comme proverbe anonyme. Attribuée à Antoine de Saint-Exupéry depuis 2006 environ, sans aucune trace dans son œuvre.",
+  "sources": [
+    {
+      "label": "Barry Popik — « A goal without a plan is just a wish »",
+      "url": "https://barrypopik.com/blog/a_goa_without_a_plan_is_just_a_wish"
+    }
+  ],
+  "published": "1995",
+  "added": "2026-08-29"
+}

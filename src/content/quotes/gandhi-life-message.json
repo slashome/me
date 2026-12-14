@@ -1,0 +1,38 @@
+{
+  "title": "My life is my message",
+  "lang": "en",
+  "text": "My life is my message",
+  "translations": {
+    "fr": {
+      "title": "Ma vie est mon message",
+      "text": "Ma vie est mon message.",
+      "translatorNote": "« vani » (bengali) signifie aussi « parole » : « Ma vie est ma parole » serait une autre lecture.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Mi vida es mi mensaje",
+      "text": "Mi vida es mi mensaje.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "gandhi",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Original non retrouvé sous forme vérifiable. D'après le témoignage de Kshitish Chandra Das Gupta (Mainstream, 1968, republié en 2017), Gandhi, sollicité pour un message à la veille de quitter Calcutta pour Delhi (il part le 7 septembre 1947), l'écrivit en bengali — « Amar Jeevan-i Amar Vani » (translittération) — et signa « Mo Ka Gandhi » en bengali. La phrase anglaise serait donc une traduction ; le texte en écriture bengalie et sa référence dans les Collected Works of Mahatma Gandhi n'ont pas été retrouvés.",
+  "sources": [
+    {
+      "label": "K. C. Das Gupta, « Gandhiji at the Dawn of Freedom », Mainstream (1968, republié en 2017)",
+      "url": "https://www.mainstreamweekly.net/article7497.html"
+    },
+    {
+      "label": "Wikiquote (en), Mahatma Gandhi",
+      "url": "https://en.wikiquote.org/wiki/Mahatma_Gandhi"
+    }
+  ],
+  "added": "2026-08-29"
+}

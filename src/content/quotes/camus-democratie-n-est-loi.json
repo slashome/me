@@ -1,0 +1,26 @@
+{
+  "title": "La démocratie ce n’est pas la loi de…",
+  "lang": "fr",
+  "text": "La démocratie ce n’est pas la loi de la majorité mais la protection de la minorité.",
+  "translations": {
+    "en": {
+      "title": "Democracy is not the law of the majority but…",
+      "text": "Democracy is not the law of the majority but the protection of the minority.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "La democracia no es la ley de la mayoría…",
+      "text": "La democracia no es la ley de la mayoría, sino la protección de la minoría.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "albert-camus",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "added": "2026-08-29"
+}

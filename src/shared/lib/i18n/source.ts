@@ -1,10 +1,8 @@
 import type { Lang } from './locales';
-import type { Localized } from './localize';
+import type { Sourced } from './localize';
 import { t } from './translate';
 
-export function sourceLanguageLabel(localized: Localized<unknown>, siteLang: Lang): string | undefined {
-  if (!localized.sourceLang) return undefined;
-  return localized.translated
-    ? t(siteLang, 'content.translatedFrom')(localized.sourceLang)
-    : t(siteLang, 'content.originalIn')(localized.sourceLang);
+export function sourceLanguageLabel(sourced: Sourced<unknown>, siteLang: Lang): string | undefined {
+  if (sourced.translated) return t(siteLang, 'content.translatedFrom')(sourced.original.lang);
+  return sourced.lang === siteLang ? undefined : t(siteLang, 'content.originalIn')(sourced.lang);
 }

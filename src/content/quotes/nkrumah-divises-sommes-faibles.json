@@ -1,0 +1,38 @@
+{
+  "title": "Divided we are weak; united, Africa could…",
+  "lang": "en",
+  "text": "Divided we are weak; united, Africa could become one of the greatest forces for good in the world.",
+  "translations": {
+    "fr": {
+      "title": "Divisés nous sommes faibles. Unie, l’Afrique…",
+      "text": "Divisés nous sommes faibles. Unie, l’Afrique pourrait devenir, et pour de bon, l’une des plus grandes forces de monde. Dirigée pour le bien de toute l’Humanité.",
+      "translatorNote": "Version française déjà présente dans la collection ; elle s’écarte de l’original : « forces for good in the world » (« forces du bien dans le monde ») y est éclaté en « et pour de bon » et en une phrase ajoutée (« Dirigée pour le bien de toute l’Humanité »), absente de l’anglais. Traduction fidèle : « Divisés, nous sommes faibles ; unie, l’Afrique pourrait devenir l’une des plus grandes forces du bien dans le monde. »"
+    },
+    "es": {
+      "title": "Divididos somos débiles; unida, África podría…",
+      "text": "Divididos somos débiles; unida, África podría convertirse en una de las mayores fuerzas del bien en el mundo.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "kwame-nkrumah",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Kwame Nkrumah, préface (« Introduction ») de I Speak of Freedom: A Statement of African Ideology, Londres, William Heinemann, 1961, p. xi-xiv ; la phrase précédente est « It is clear that we must find an African solution to our problems, and that this can only be found in African unity. »",
+  "sources": [
+    {
+      "label": "Kwame Nkrumah, I Speak of Freedom (1961) — marxists.org",
+      "url": "https://www.marxists.org/subject/africa/nkrumah/1961/speak-freedom.htm"
+    },
+    {
+      "label": "Internet Modern History Sourcebook (Fordham) — Kwame Nkrumah: I Speak of Freedom, 1961",
+      "url": "https://sourcebooks.web.fordham.edu/mod/1961nkrumah.asp"
+    }
+  ],
+  "published": "1961",
+  "added": "2026-08-29"
+}

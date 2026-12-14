@@ -1,0 +1,14 @@
+{
+  "name": "Éducation",
+  "lang": "fr",
+  "translations": {
+    "en": {
+      "name": "Education",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "name": "Educación",
+      "translatedBy": "claude"
+    }
+  }
+}

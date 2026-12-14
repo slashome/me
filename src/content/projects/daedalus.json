@@ -1,0 +1,30 @@
+{
+  "name": "daedalus",
+  "lang": "fr",
+  "description": "Mon terrain de jeu pour l'architecture front-end.",
+  "translations": {
+    "en": {
+      "description": "My playground for front-end architecture.",
+      "tags": [
+        "architecture",
+        "front-end"
+      ],
+      "translatedBy": "claude"
+    },
+    "es": {
+      "description": "Mi campo de pruebas para la arquitectura front-end.",
+      "tags": [
+        "arquitectura",
+        "front-end"
+      ],
+      "translatedBy": "claude"
+    }
+  },
+  "status": "dormant",
+  "repo": "https://github.com/slashome/daedalus",
+  "tags": [
+    "architecture",
+    "front-end"
+  ],
+  "language": "Vue"
+}

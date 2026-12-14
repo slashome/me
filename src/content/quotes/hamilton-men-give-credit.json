@@ -1,0 +1,38 @@
+{
+  "title": "Men give me credit for some genius. All…",
+  "lang": "en",
+  "text": "Men give me credit for some genius. All the genius I have lies in this; when I have a subject in hand, I study it profoundly. Day and night it is before me. My mind becomes pervaded with it. Then the effort that I have made is what people are pleased to call the fruit of genius. It is the fruit of labor and thought.",
+  "translations": {
+    "fr": {
+      "title": "On me prête un certain génie. Tout mon génie…",
+      "text": "On me prête un certain génie. Tout mon génie tient en ceci : quand j’ai un sujet en main, je l’étudie à fond. Jour et nuit, il est devant moi. Mon esprit s’en imprègne. Et l’effort que j’ai fourni, les gens se plaisent à l’appeler le fruit du génie. C’est le fruit du travail et de la réflexion.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "La gente me atribuye cierto genio. Todo el…",
+      "text": "La gente me atribuye cierto genio. Todo el genio que tengo está en esto: cuando tengo un asunto entre manos, lo estudio a fondo. Día y noche lo tengo delante. Mi mente se impregna de él. Y el esfuerzo que he hecho es lo que la gente tiene a bien llamar fruto del genio. Es fruto del trabajo y de la reflexión.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "alexander-hamilton",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Source primaire non retrouvée dans les écrits de Hamilton. Les sites qui la citent (Hannah Arendt Center, Mental Floss) ne donnent aucune référence ; Mental Floss précise que Hamilton l’aurait dit à un ami « selon des récits ultérieurs ». Le libellé varie (« Men give me some credit for genius »).",
+  "attribution": "disputed",
+  "sources": [
+    {
+      "label": "Hannah Arendt Center (Bard) — « Alexander Hamilton on the Fruit of Labor and Thought » (2015)",
+      "url": "https://hac.bard.edu/amor-mundi/alexander-hamilton-on-the-fruit-of-labor-and-thought-2015-08-04"
+    },
+    {
+      "label": "Mental Floss — 11 Life Lessons from Alexander Hamilton",
+      "url": "https://www.mentalfloss.com/article/93857/11-life-lessons-alexander-hamilton"
+    }
+  ],
+  "added": "2026-08-29"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Direction (au sens leadership)",
+  "lang": "fr",
+  "translations": {
+    "en": {
+      "name": "Leadership",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "name": "Liderazgo",
+      "translatedBy": "claude"
+    }
+  }
+}

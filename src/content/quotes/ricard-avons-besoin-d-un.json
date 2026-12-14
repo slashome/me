@@ -1,0 +1,26 @@
+{
+  "title": "Nous avons besoin d'un fil d’Ariane qui nous…",
+  "lang": "fr",
+  "text": "Nous avons besoin d'un fil d’Ariane qui nous permette de retrouver notre chemin dans ce dédale de préoccupations graves et complexes.",
+  "translations": {
+    "en": {
+      "title": "We need an Ariadne's thread to find our way…",
+      "text": "We need an Ariadne's thread to find our way through this maze of grave and complex concerns.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Necesitamos un hilo de Ariadna que nos…",
+      "text": "Necesitamos un hilo de Ariadna que nos permita encontrar el camino en este laberinto de preocupaciones graves y complejas.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "matthieu-ricard",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "added": "2026-08-29"
+}

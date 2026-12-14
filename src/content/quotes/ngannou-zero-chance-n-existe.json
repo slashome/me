@@ -1,0 +1,38 @@
+{
+  "title": "There’s not a fight on Earth that…",
+  "lang": "en",
+  "text": "There’s not a fight on Earth that I have zero chance. That element of zero chance doesn’t exist.",
+  "translations": {
+    "fr": {
+      "title": "Zéro chance, ça n’existe pas",
+      "text": "Zéro chance, ça n’existe pas",
+      "translatorNote": "Version française condensée déjà présente dans la collection (« ca » corrigé en « ça ») ; elle ne garde que la seconde phrase. Traduction complète : « Il n’existe pas un combat sur Terre où j’aurais zéro chance. Cette notion de zéro chance n’existe pas. »"
+    },
+    "es": {
+      "title": "No hay una pelea en la Tierra en la que yo…",
+      "text": "No hay una pelea en la Tierra en la que yo tenga cero posibilidades. Eso de cero posibilidades no existe.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "francis-ngannou",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Dit en anglais par Francis Ngannou dans le JRE MMA Show #160 (podcast de Joe Rogan, 23 juillet 2024), en réponse à ceux qui lui donnaient « zéro chance » contre Tyson Fury parce qu’il n’était pas boxeur.",
+  "sources": [
+    {
+      "label": "JRE MMA Show #160 with Francis Ngannou — transcription (rosetta.to)",
+      "url": "https://rosetta.to/u/joerogan/jre-mma-show-160-with-francis-ngannou"
+    },
+    {
+      "label": "BJPenn.com — Former UFC star Francis Ngannou defends his professional boxing career",
+      "url": "https://bjpenn.com/mma-news/francis-ngannou/former-ufc-star-francis-ngannou-defends-his-professional-boxing-career"
+    }
+  ],
+  "published": "2024",
+  "added": "2026-08-29"
+}

@@ -1,7 +1,6 @@
 import { getCollection } from 'astro:content';
 import { PEN_NAME } from '../../../shared/config';
-import { inFileOrder } from '../../../shared/lib/content';
-import { translatable, type Translatable } from '../../../shared/lib/i18n';
+import { DEFAULT_LANG, translatable, type Lang, type Translatable } from '../../../shared/lib/i18n';
 
 export type QuoteKind = 'citation' | 'aphorisme';
 
@@ -47,8 +46,9 @@ function mainAuthor(credits: { agent: IdRef; roles: string[] }[]): string | unde
 
 const ids = (refs: IdRef[] = []): string[] => refs.map((ref) => ref.id);
 
+
 async function citations(): Promise<Quote[]> {
-  return inFileOrder(await getCollection('quotes', ({ data }) => isPublic(data))).map(
+  return (await getCollection('quotes', ({ data }) => isPublic(data))).map(
     ({ id, data }): Quote => ({
       slug: id,
       kind: 'citation',
@@ -62,7 +62,7 @@ async function citations(): Promise<Quote[]> {
 }
 
 async function aphorisms(): Promise<Quote[]> {
-  return inFileOrder(await getCollection('aphorisms', ({ data }) => isPublic(data))).map(
+  return (await getCollection('aphorisms', ({ data }) => isPublic(data))).map(
     ({ id, data }): Quote => ({
       slug: id,
       kind: 'aphorisme',
@@ -74,6 +74,19 @@ async function aphorisms(): Promise<Quote[]> {
   );
 }
 
-export async function quotes(): Promise<Quote[]> {
-  return [...(await citations()), ...(await aphorisms())];
+async function authorSortNames(): Promise<Map<string, string>> {
+  const people = (await getCollection('people')).map(({ id, data }): [string, string] => [id, data.sortName ?? data.name]);
+  return new Map([...people, [PEN_NAME.slug, PEN_NAME.sortName]]);
+}
+
+export async function quotes(lang: Lang = DEFAULT_LANG): Promise<Quote[]> {
+  const sortNames = await authorSortNames();
+  const collator = new Intl.Collator(lang);
+  const authorOf = (quote: Quote): string | undefined => (quote.author ? (sortNames.get(quote.author) ?? quote.author) : undefined);
+  const byAuthor = (a: Quote, b: Quote): number => {
+    const [left, right] = [authorOf(a), authorOf(b)];
+    if (left === undefined || right === undefined) return Number(left === undefined) - Number(right === undefined) || a.slug.localeCompare(b.slug);
+    return collator.compare(left, right) || a.slug.localeCompare(b.slug);
+  };
+  return [...(await citations()), ...(await aphorisms())].sort(byAuthor);
 }

@@ -1,0 +1,38 @@
+{
+  "title": "La douleur est obligatoire, la souffrance est optionnelle",
+  "lang": "fr",
+  "text": "La douleur est obligatoire, la souffrance est optionnelle",
+  "translations": {
+    "en": {
+      "title": "Pain is inevitable. Suffering is optional",
+      "text": "Pain is inevitable. Suffering is optional.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "El dolor es inevitable; el sufrimiento es…",
+      "text": "El dolor es inevitable; el sufrimiento es opcional.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "haruki-murakami",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "concepts": [
+    "douleur",
+    "souffrance"
+  ],
+  "context": "Original japonais non vérifié dans une source primaire. La phrase figure dans l'avant-propos de 走ることについて語るときに僕の語ること (Autoportrait de l'auteur en coureur de fond, 2007), mais Murakami la présente comme le mantra d'un autre coureur, pas comme la sienne. Dans la traduction anglaise (What I Talk About When I Talk About Running, Vintage, 2009, p. vii) : « Pain is inevitable. Suffering is optional. ». La formule est plus ancienne : elle circule dans les milieux des Alcooliques anonymes dès 1980 (« My sponsor says pain is inevitable, but suffering is optional », Step Two, Hazelden). « Obligatoire » traduit mal « inevitable » (inévitable). La forme japonaise donnée par des sites de fans, 「痛みは避けがたいが、苦しみはオプショナル（こちら次第）」, n'a pas pu être vérifiée dans le livre.",
+  "attribution": "misattributed",
+  "sources": [
+    {
+      "label": "Barry Popik, « Pain is inevitable, suffering is optional »",
+      "url": "https://barrypopik.com/blog/pain_is_inevitable"
+    }
+  ],
+  "added": "2026-08-29"
+}

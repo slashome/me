@@ -1,0 +1,34 @@
+{
+  "title": "The master has failed more times than the…",
+  "lang": "en",
+  "text": "The master has failed more times than the beginner has even tried",
+  "translations": {
+    "fr": {
+      "title": "Le maître a échoué plus de fois que le…",
+      "text": "Le maître a échoué plus de fois que le débutant n’a même essayé.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "El maestro ha fracasado más veces de las que…",
+      "text": "El maestro ha fracasado más veces de las que el principiante siquiera lo ha intentado.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "stephen-mccranie",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Source primaire non retrouvée. Largement attribuée à Stephen McCranie, auteur de bandes dessinées (Mal and Chad, Space Boy), sur Goodreads et des blogs, mais sans case, planche ni publication identifiée. D’autres la présentent comme un « vieux proverbe oriental » avec « student » au lieu de « beginner ».",
+  "attribution": "disputed",
+  "sources": [
+    {
+      "label": "Goodreads — liste de citations (attribuée à Stephen McCranie, sans source)",
+      "url": "https://www.goodreads.com/quotes/list/83280358"
+    }
+  ],
+  "added": "2026-08-29"
+}

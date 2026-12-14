@@ -1,0 +1,33 @@
+{
+  "title": "L'Enracinement",
+  "lang": "fr",
+  "translations": {
+    "en": {
+      "title": "The Need for Roots",
+      "translatorNote": "Titre de la traduction anglaise publiée (Arthur Wills, 1952).",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Echar raíces",
+      "translatorNote": "Titre de la traduction espagnole publiée (Trotta).",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "simone-weil",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "published": "1949",
+  "shelf": "unread",
+  "context": "⚠️ posthume — écrit à Londres en 1943, publié en 1949. À recouper.",
+  "added": "2026-08-30",
+  "concepts": [
+    "societe",
+    "spiritualite",
+    "liberte"
+  ]
+}

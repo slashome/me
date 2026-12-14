@@ -1,0 +1,34 @@
+{
+  "title": "Ceux qui ont le privilège de savoir ont…",
+  "lang": "fr",
+  "text": "Ceux qui ont le privilège de savoir ont le devoir d'agir.",
+  "translations": {
+    "en": {
+      "title": "Those who have the privilege to know have the…",
+      "text": "Those who have the privilege to know have the duty to act.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Quienes tienen el privilegio de saber tienen…",
+      "text": "Quienes tienen el privilegio de saber tienen el deber de actuar.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "albert-einstein",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Original introuvable : aucun texte d'Einstein ne contient la phrase anglaise « Those who have the privilege to know have the duty to act » ni d'équivalent allemand. Barry Popik a trouvé comme plus ancienne trace le livre Rocky Mountain Futures: An Ecological Perspective (Island Press, 2002, p. XXVII), qui l'attribue à Einstein sans source, près de cinquante ans après sa mort.",
+  "attribution": "disputed",
+  "sources": [
+    {
+      "label": "Barry Popik, « Those who have the privilege to know, have the duty to act »",
+      "url": "https://barrypopik.com/blog/those_who_have_the_privilege_to_know"
+    }
+  ],
+  "added": "2026-08-29"
+}

@@ -1,0 +1,45 @@
+{
+  "title": "The only way is to understand the living",
+  "lang": "en",
+  "text": "The only way is to understand the living",
+  "translations": {
+    "fr": {
+      "title": "Le seul moyen, c’est de comprendre le vivant",
+      "text": "Le seul moyen, c’est de comprendre le vivant",
+      "translatorNote": "« the living » est rendu par « le vivant », dans le sens écologique cher à Gojira, plutôt que « les vivants ».",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "El único camino es comprender lo vivo",
+      "text": "El único camino es comprender lo vivo",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "joe-duplantier",
+      "roles": [
+        "author"
+      ]
+    },
+    {
+      "agent": "mario-duplantier",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Paroles de « From the Sky », sur l’album From Mars to Sirius de Gojira (2005), texte de Joe Duplantier. Le mot douteux noté entre parenthèses (« limits ? ») est bien « living » : la phrase est coupée en deux vers (« The only way is to / Understand the living »).",
+  "sources": [
+    {
+      "label": "Metal Kingdom — paroles de « From the Sky » (Gojira, From Mars to Sirius)",
+      "url": "https://www.metalkingdom.net/lyrics-song/gojira-from-the-sky-12630"
+    },
+    {
+      "label": "Vagalume — paroles de « From the Sky »",
+      "url": "https://www.vagalume.com.br/gojira/from-the-sky.html"
+    }
+  ],
+  "published": "2005",
+  "added": "2026-08-29"
+}

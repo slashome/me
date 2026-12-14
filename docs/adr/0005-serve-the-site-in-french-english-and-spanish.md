@@ -1,6 +1,6 @@
 # 0005 — Serve the site in French, English and Spanish with prefixed URLs
 
-- **Status**: Accepted
+- **Status**: Accepted; post storage superseded by [0006](./0006-store-content-as-one-file-per-item.md), display rule superseded by [0007](./0007-show-the-source-language-only-on-quotes-and-book-titles.md)
 - **Date**: 2026-12-14
 
 ## Context
@@ -43,7 +43,7 @@ the bare paths. Slugs stay in English (`/en/culture/quotes/`,
 - **RSS**: a single feed, `/rss.xml`, in French, linking to `/fr/blog/…`. The
   site's own feed language is French; three feeds would mostly repeat the same
   items under three channel titles.
-- **Posts**: a post keeps its original in `src/content/blog/<slug>.md`, with its
+- **Posts** (superseded by ADR 0006): a post keeps its original in `src/content/blog/<slug>.md`, with its
   language in `lang` (French when left out). Each translation is a file of the
   `postTranslations` collection, `src/content/blog-translations/<lang>/<slug>.md`,
   whose frontmatter names the original (`translationOf`), its `lang`, the
@@ -55,6 +55,8 @@ the bare paths. Slugs stay in English (`/en/culture/quotes/`,
   language or a second translation into the same language.
 
 ### Display rule for translated content
+
+> Superseded by ADR 0007: only quotes and book titles show their source.
 
 Each translatable text has its original language (`lang`) and translations keyed
 by language. `localize(field, siteLang)` in `shared/lib/i18n` returns the text to

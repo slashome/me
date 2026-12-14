@@ -1,0 +1,46 @@
+{
+  "title": "Di più, in questo universo metto…",
+  "lang": "it",
+  "text": "Di più, in questo universo metto una providenza universal, in virtù della quale ogni cosa vive, vegeta e si move e sta nella sua perfezione; e la intendo in due maniere, l'una nel modo con cui presente è l'anima nel corpo, tutta in tutto e tutta in qual si voglia parte, e questo chiamo natura, ombra e vestigio della divinità…",
+  "translations": {
+    "fr": {
+      "title": "De plus, dans cet univers, je place une…",
+      "text": "De plus, dans cet univers, je place une providence universelle, en vertu de laquelle toute chose vit, se développe, se meut et demeure dans sa perfection ; et j'entends [cette providence] en deux façons : l'une, à la façon dont l'âme est présente au corps, tout entière dans le corps tout entier, et tout entière en n'importe quelle partie [du corps], et je l'appelle nature, ombre et trace de la divinité…",
+      "translatorNote": "Traduction d'A.-Ph. Segonds, citée d'après Wikipédia (le volume n'a pas été consulté directement).",
+      "source": {
+        "label": "Giordano Bruno, Documents I. Le procès, texte de L. Firpo, trad. A.-Ph. Segonds, Les Belles Lettres, 2000, p. 64-66 (cité par Wikipédia)",
+        "url": "https://fr.wikipedia.org/wiki/Giordano_Bruno"
+      }
+    },
+    "en": {
+      "title": "Moreover, in this universe I place a…",
+      "text": "Moreover, in this universe I place a universal providence, by virtue of which everything lives, grows, moves and abides in its perfection; and I understand it in two ways: the one in the way the soul is present in the body, whole in the whole and whole in any part whatever, and this I call nature, shadow and trace of the divinity…",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Además, en este universo pongo una…",
+      "text": "Además, en este universo pongo una providencia universal, en virtud de la cual toda cosa vive, vegeta, se mueve y permanece en su perfección; y la entiendo de dos maneras: una, al modo en que el alma está presente en el cuerpo, toda en todo y toda en cualquier parte, y a esto lo llamo naturaleza, sombra y vestigio de la divinidad…",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "giordano-bruno",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Déposition de Giordano Bruno devant l'Inquisition de Venise, interrogatoire (costituto) du mardi 2 juin 1592, où il expose sa doctrine de l'univers infini et de la providence. Texte publié par Vincenzo Spampanato, Vita di Giordano Bruno, con documenti editi e inediti, vol. 2 (1921).",
+  "sources": [
+    {
+      "label": "Spampanato, Vita di Giordano Bruno, vol. 2 (1921), documents du procès vénitien — archive.org",
+      "url": "https://archive.org/details/vitadigiordanobr02spam"
+    },
+    {
+      "label": "Wikipédia (fr), Giordano Bruno — section Doctrine, note 21",
+      "url": "https://fr.wikipedia.org/wiki/Giordano_Bruno#cite_note-21"
+    }
+  ],
+  "added": "2026-08-29"
+}

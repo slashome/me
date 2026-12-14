@@ -1,0 +1,14 @@
+{
+  "name": "Douleur",
+  "lang": "fr",
+  "translations": {
+    "en": {
+      "name": "Pain",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "name": "Dolor",
+      "translatedBy": "claude"
+    }
+  }
+}

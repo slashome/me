@@ -1,0 +1,49 @@
+{
+  "title": "Superstitiosi, qui vitia exprobrare magis…",
+  "lang": "la",
+  "text": "Superstitiosi, qui vitia exprobrare magis quam virtutes docere norunt, et qui homines non Ratione ducere, sed Metu ita continere student, ut malum potius fugiant quam virtutes ament, nil aliud intendunt, quam ut reliqui æque ac ipsi fiant miseri; et ideo non mirum, si plerumque molesti et odiosi sint hominibus.",
+  "translations": {
+    "fr": {
+      "title": "Il vaut mieux enseigner les vertus que…",
+      "text": "Il vaut mieux enseigner les vertus que condamner les vices.",
+      "translatorNote": "Ce n'est pas une traduction mais une maxime tirée du passage : Spinoza ne formule pas de précepte, il décrit les superstitieux qui « savent flétrir les vices plutôt qu'enseigner les vertus ». Traduction publiée d'Appuhn (1913) : « Les superstitieux qui savent flétrir les vices plutôt qu'enseigner les vertus, et qui, cherchant non à conduire les hommes par la Raison mais à les contenir par la Crainte, leur font fuir le mal sans aimer les vertus, ne tendent à rien d'autre qu'à rendre les autres aussi misérables qu'eux-mêmes ; il n'est donc pas étonnant qu'ils soient le plus souvent insupportables et odieux aux hommes. »",
+      "source": {
+        "label": "Comparer : Éthique, trad. Appuhn (1913), IVe partie, scolie de la prop. 63 — Wikisource",
+        "url": "https://fr.wikisource.org/wiki/%C3%89thique_(Appuhn,_1913)/Quatri%C3%A8me_partie_:_De_la_servitude_de_l%E2%80%99homme"
+      }
+    },
+    "en": {
+      "title": "Superstitious persons, who know better how to…",
+      "text": "Superstitious persons, who know better how to rail at vice than how to teach virtue, and who strive not to guide men by reason, but so to restrain them by fear that they may rather escape evil than love virtue, have no other aim but to make others as wretched as themselves; wherefore it is nothing wonderful if they be generally troublesome and odious to their fellow-men.",
+      "translatorNote": "Traduction de R. H. M. Elwes (1883), Éthique IV, scolie de la proposition 63, légèrement modernisée.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Los supersticiosos, que saben reprochar los…",
+      "text": "Los supersticiosos, que saben reprochar los vicios mejor que enseñar las virtudes, y que no procuran guiar a los hombres por la razón, sino contenerlos por el miedo de manera que huyan del mal antes que amar las virtudes, no pretenden otra cosa que hacer a los demás tan desgraciados como ellos mismos; por eso no es de extrañar que sean, por lo general, molestos y odiosos para los hombres.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "baruch-spinoza",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Maxime condensée d'un passage de l'Éthique de Spinoza, IVe partie, scolie de la proposition 63 (Opera posthuma, 1677). La même opposition revient dans l'Appendice de la IVe partie, chapitre 13 : « vitia potius exprobrare quam virtutes docere ».",
+  "attribution": "altered",
+  "sources": [
+    {
+      "label": "Ethica, Pars quarta, prop. LXIII, scholium — Wikisource latin",
+      "url": "https://la.wikisource.org/wiki/Ethica/Pars_quarta_-_De_servitute_humana_seu_de_affectuum_viribus"
+    },
+    {
+      "label": "Éthique, trad. Appuhn (1913), IVe partie — Wikisource",
+      "url": "https://fr.wikisource.org/wiki/%C3%89thique_(Appuhn,_1913)/Quatri%C3%A8me_partie_:_De_la_servitude_de_l%E2%80%99homme"
+    }
+  ],
+  "published": "1677",
+  "added": "2026-08-29"
+}

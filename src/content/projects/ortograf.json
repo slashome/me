@@ -1,0 +1,29 @@
+{
+  "name": "ortograf",
+  "lang": "fr",
+  "description": "Un algorithme orthographique simple, écrit pour apprendre Rust et comprendre la distance de Levenshtein.",
+  "translations": {
+    "en": {
+      "description": "A simple spelling algorithm, written to learn Rust and understand the Levenshtein distance.",
+      "tags": [
+        "algorithm",
+        "learning"
+      ],
+      "translatedBy": "claude"
+    },
+    "es": {
+      "description": "Un algoritmo ortográfico sencillo, escrito para aprender Rust y entender la distancia de Levenshtein.",
+      "tags": [
+        "algoritmo",
+        "aprendizaje"
+      ],
+      "translatedBy": "claude"
+    }
+  },
+  "status": "dormant",
+  "repo": "https://github.com/slashome/ortograf",
+  "tags": [
+    "algorithme",
+    "apprentissage"
+  ]
+}

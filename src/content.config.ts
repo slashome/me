@@ -1,5 +1,5 @@
-import { defineCollection, reference } from 'astro:content';
-import { file, glob } from 'astro/loaders';
+import { defineCollection } from 'astro:content';
+import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import {
   conceptRefs,
@@ -15,36 +15,23 @@ import {
   visibility,
 } from './shared/lib/content/schema';
 
-const DATA = './src/content/data';
+const withoutExtension = ({ entry }: { entry: string }): string => entry.replace(/\.[^./]+$/, '');
 
-const table = (name: string) => file(`${DATA}/${name}.json`);
+const items = (name: string) => glob({ base: `./src/content/${name}`, pattern: '*.json', generateId: withoutExtension });
 
 const blog = defineCollection({
-  loader: glob({ base: './src/content/blog', pattern: '**/*.md' }),
-  schema: z.object({
-    title: z.string(),
-    date: z.coerce.date(),
-    description: z.string(),
-    lang: language.default('fr').describe('Language the post is written in.'),
-    tags: z.array(z.string()).default([]),
-    draft: z.boolean().default(false),
-  }),
-});
-
-const postTranslations = defineCollection({
-  loader: glob({ base: './src/content/blog-translations', pattern: '**/*.md' }),
+  loader: glob({ base: './src/content/blog', pattern: '*/*.md', generateId: withoutExtension }),
   schema: z.strictObject({
-    translationOf: reference('blog').describe('The post this file translates.'),
-    lang: language.describe('Language of this translation. Never the language of the original post.'),
     title: z.string().min(1),
     description: z.string().min(1),
     tags: z.array(z.string().min(1)).default([]),
+    draft: z.boolean().default(false).describe('Kept in the repository, never built.'),
     ...editorialTranslation,
   }),
 });
 
 const people = defineCollection({
-  loader: table('people'),
+  loader: items('people'),
   schema: z
     .strictObject({
       kind: z
@@ -83,7 +70,7 @@ const people = defineCollection({
 });
 
 const concepts = defineCollection({
-  loader: table('concepts'),
+  loader: items('concepts'),
   schema: z
     .strictObject({
       name: z.string().min(1),
@@ -94,7 +81,7 @@ const concepts = defineCollection({
 });
 
 const quotes = defineCollection({
-  loader: table('quotes'),
+  loader: items('quotes'),
   schema: z
     .strictObject({
       title: z.string().min(1).describe('Incipit of the text. Not rendered today.'),
@@ -118,7 +105,7 @@ const quotes = defineCollection({
 });
 
 const aphorisms = defineCollection({
-  loader: table('aphorisms'),
+  loader: items('aphorisms'),
   schema: z
     .strictObject({
       title: z.string().min(1),
@@ -135,7 +122,7 @@ const aphorisms = defineCollection({
 });
 
 const books = defineCollection({
-  loader: table('books'),
+  loader: items('books'),
   schema: z
     .strictObject({
       title: z.string().min(1),
@@ -154,7 +141,7 @@ const books = defineCollection({
 });
 
 const projects = defineCollection({
-  loader: table('projects'),
+  loader: items('projects'),
   schema: z
     .strictObject({
       name: z.string().min(1),
@@ -181,12 +168,12 @@ const profileEntry = z.strictObject({
 });
 
 const skills = defineCollection({
-  loader: table('skills'),
+  loader: items('skills'),
   schema: profileEntry.extend({ level: z.enum(SKILL_LEVELS) }).superRefine(noTranslationInOriginal),
 });
 
-const learning = defineCollection({ loader: table('learning'), schema: profileEntry.superRefine(noTranslationInOriginal) });
+const learning = defineCollection({ loader: items('learning'), schema: profileEntry.superRefine(noTranslationInOriginal) });
 
-const goals = defineCollection({ loader: table('goals'), schema: profileEntry.superRefine(noTranslationInOriginal) });
+const goals = defineCollection({ loader: items('goals'), schema: profileEntry.superRefine(noTranslationInOriginal) });
 
-export const collections = { blog, postTranslations, people, concepts, quotes, aphorisms, books, projects, skills, learning, goals };
+export const collections = { blog, people, concepts, quotes, aphorisms, books, projects, skills, learning, goals };

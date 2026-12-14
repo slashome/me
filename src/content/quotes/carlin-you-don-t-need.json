@@ -1,0 +1,41 @@
+{
+  "title": "You don’t need a formal conspiracy when interests…",
+  "lang": "en",
+  "text": "You don’t need a formal conspiracy when interests converge. These people went to the same universities and fraternities, they’re on the same boards of directors, they’re on the same country clubs, they have like-interests. They don’t need to call a meeting; they know what is good for THEM, and they are getting it. And there used to be seven oil companies. There are now three. It will soon be two. The things that matter in this country have been reduced in choice: there are two political parties, there are a handful of insurance companies, there are six or seven information centers. But if you want a bagel there are 23 flavors because you have the ILLUSION, you have the ILLUSION of choice. You don’t get the real important choices. No freedom of choice.",
+  "translations": {
+    "fr": {
+      "title": "Pas besoin d’une conspiration en bonne et due…",
+      "text": "Pas besoin d’une conspiration en bonne et due forme quand les intérêts convergent. Ces gens-là sont passés par les mêmes universités et les mêmes fraternités, ils siègent dans les mêmes conseils d’administration, ils fréquentent les mêmes country clubs, ils ont les mêmes intérêts. Ils n’ont pas besoin de se réunir : ils savent ce qui est bon pour EUX, et ils l’obtiennent. Avant, il y avait sept compagnies pétrolières. Il n’en reste que trois. Bientôt, il n’en restera que deux. Sur tout ce qui compte dans ce pays, le choix s’est réduit : il y a deux partis politiques, une poignée de compagnies d’assurance, six ou sept sources d’information. Mais si vous voulez un bagel, vous avez 23 parfums, parce qu’on vous donne l’ILLUSION, l’ILLUSION du choix. Les choix vraiment importants, vous ne les avez pas. Aucune liberté de choix.",
+      "translatorNote": "« information centers » est rendu par « sources d’information » (Carlin parle des grands groupes de médias).",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "No hace falta una conspiración formal cuando…",
+      "text": "No hace falta una conspiración formal cuando los intereses convergen. Esta gente fue a las mismas universidades y a las mismas fraternidades, está en los mismos consejos de administración, en los mismos clubes de campo, tiene intereses parecidos. No necesitan convocar una reunión: saben lo que es bueno para ELLOS, y lo están consiguiendo. Antes había siete compañías petroleras. Ahora hay tres. Pronto habrá dos. Las cosas que importan en este país se han reducido en opciones: hay dos partidos políticos, un puñado de compañías de seguros, seis o siete centros de información. Pero si quieres un bagel, hay 23 sabores, porque tienes la ILUSIÓN, tienes la ILUSIÓN de elegir. Las elecciones de verdad importantes no las tienes. No hay libertad de elección.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "george-carlin",
+      "roles": [
+        "interviewee"
+      ]
+    },
+    {
+      "agent": "politically-incorrect-with-bill-maher",
+      "roles": [
+        "publisher"
+      ]
+    }
+  ],
+  "context": "• “Politically Incorrect with Bill Maher”. Episode aired May 16, 2001. Guest panel: George Carlin, Horace Cooper (to whom Carlin was responding), Julie Warner, Robert Shapiro.\n\nRéplique improvisée de Carlin sur le plateau de l’émission de Bill Maher, diffusée le 16 mai 2001, en réponse à Horace Cooper. Selon georgecarlin.net, c’est une variation d’un passage de son album Toledo Window Box (1974) ; le mot « formal » est essentiel : Carlin ne parle pas d’un complot secret, mais d’intérêts qui convergent. Aucune transcription officielle de l’émission n’a été trouvée : le texte suit le relevé de georgecarlin.net.",
+  "sources": [
+    {
+      "label": "georgecarlin.net — citations tirées d’interviews et d’apparitions TV (Politically Incorrect, 16 mai 2001)",
+      "url": "https://georgecarlin.net/quotes/tvandinterviewquotes.html"
+    }
+  ],
+  "published": "2001",
+  "added": "2026-08-29"
+}

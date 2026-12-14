@@ -1,0 +1,14 @@
+{
+  "name": "Spiritualité",
+  "lang": "fr",
+  "translations": {
+    "en": {
+      "name": "Spirituality",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "name": "Espiritualidad",
+      "translatedBy": "claude"
+    }
+  }
+}

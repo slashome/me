@@ -1,0 +1,35 @@
+{
+  "title": "The function of Reason is to promote…",
+  "lang": "en",
+  "text": "The function of Reason is to promote the art of life.",
+  "translations": {
+    "fr": {
+      "title": "La fonction de la Raison est de promouvoir…",
+      "text": "La fonction de la Raison est de promouvoir l’art de vivre.",
+      "translatorNote": "Le texte stocké (« La fonction de la raison ») n’était que le début de la phrase, qui est aussi le titre du livre. Une traduction française publiée existe (La Fonction de la raison, trad. Philippe Devaux, Payot), non consultée.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "La función de la Razón es promover el arte de…",
+      "text": "La función de la Razón es promover el arte de vivir.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "alfred-north-whitehead",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Alfred North Whitehead, The Function of Reason, chapitre I : Louis Clark Vanuxem Foundation Lectures données à Princeton en mars 1929, publiées la même année (Princeton University Press). Whitehead la présente comme une « définition préliminaire » de la fonction de la Raison, avant d’attaquer l’« evolutionist fallacy » de la survie du plus apte.",
+  "sources": [
+    {
+      "label": "A. N. Whitehead, The Function of Reason (1929), chapitre I — texte en ligne (Université d’Utrecht)",
+      "url": "https://staticweb.hum.uu.nl/susanne.k.langer/whiteheadreason.html"
+    }
+  ],
+  "published": "1929",
+  "added": "2026-08-29"
+}

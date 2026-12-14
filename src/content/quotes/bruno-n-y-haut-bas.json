@@ -1,0 +1,28 @@
+{
+  "title": "Il n'y a pas de haut ni de…",
+  "lang": "fr",
+  "text": "Il n'y a pas de haut ni de bas, pas de disposition absolue dans l'espace. Il n'y a que des positions relatives aux autres. Partout il y a un incessant changement de positions relatives à travers l'Univers et l'observateur est toujours au centre des choses",
+  "translations": {
+    "en": {
+      "title": "There is no up or down, no absolute position…",
+      "text": "There is no up or down, no absolute position in space. There are only positions relative to others. Everywhere there is an incessant change of relative positions throughout the Universe, and the observer is always at the centre of things.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "No hay arriba ni abajo, ninguna posición…",
+      "text": "No hay arriba ni abajo, ninguna posición absoluta en el espacio. Solo hay posiciones relativas a otras. En todas partes hay un incesante cambio de posiciones relativas a través del Universo, y el observador está siempre en el centro de las cosas.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "giordano-bruno",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Original non retrouvé. La formule circule en anglais (« There is no absolute up or down, as Aristotle taught; no absolute position in space… the observer is always at the center of things ») sur des sites de citations qui la rattachent tantôt à De la causa, principio et uno, tantôt à aucune œuvre ; elle n'a été retrouvée ni dans l'italien de Bruno ni dans une traduction référencée (Wikiquote anglais ne la donne pas). Le ton de résumé laisse penser à une paraphrase moderne des idées de Bruno (dialogues De l'infinito, universo e mondi, 1584) plutôt qu'à une citation.",
+  "attribution": "disputed",
+  "added": "2026-08-29"
+}

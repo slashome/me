@@ -1,0 +1,26 @@
+{
+  "title": "Un homme qui serait seul dans l'univers n'aurait…",
+  "lang": "fr",
+  "text": "Un homme qui serait seul dans l'univers n'aurait aucun droit, mais seulement des obligations.",
+  "translations": {
+    "en": {
+      "title": "A man who was alone in the universe would…",
+      "text": "A man who was alone in the universe would have no rights, but only obligations.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Un hombre que estuviera solo en el universo…",
+      "text": "Un hombre que estuviera solo en el universo no tendría ningún derecho, sino solo obligaciones.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "simone-weil",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "added": "2026-08-29"
+}

@@ -1,5 +1,5 @@
 ---
-import { getLangFromUrl, localize } from '../../../shared/lib/i18n';
+import { getLangFromUrl, localizeWithSource } from '../../../shared/lib/i18n';
 import { shelfLabel } from '../lib/shelf';
 import { bookTint } from '../lib/tint';
 import type { Book } from '../model/book';
@@ -13,13 +13,15 @@ interface Props {
 
 const { book, authorNames, headingLevel: Heading = 'h3', showShelf = true } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
-const title = localize(book.title, lang);
+const title = localizeWithSource(book.title, lang);
+const originalTitle = title.translated && title.original.text !== title.text ? title.original : undefined;
 ---
 
 <article class:list={['book', { 'book--reading': book.shelf === 'reading' }]} style={`--book-tint: ${bookTint(book.slug)}%`}>
   <div class="book__cover">
     {authorNames.length > 0 && <p class="book__authors">{authorNames.join(', ')}</p>}
     <Heading class="book__title" lang={title.lang}>{title.text}</Heading>
+    {originalTitle && <p class="book__original" lang={originalTitle.lang}>{originalTitle.text}</p>}
     {book.published && <p class="book__year">{book.published}</p>}
   </div>
   {
@@ -96,6 +98,16 @@ const title = localize(book.title, lang);
     line-height: 1.15;
     letter-spacing: -0.02em;
     hyphens: auto;
+    overflow-wrap: break-word;
+  }
+
+  .book__original {
+    margin: calc(-1 * var(--lu-space-1)) 0 0;
+    color: var(--lu-color-foreground);
+    font-size: var(--lu-font-size-xs);
+    font-style: italic;
+    line-height: 1.3;
+    opacity: 0.75;
     overflow-wrap: break-word;
   }
 

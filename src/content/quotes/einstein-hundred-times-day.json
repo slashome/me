@@ -1,0 +1,34 @@
+{
+  "title": "A hundred times every day I remind myself…",
+  "lang": "en",
+  "text": "A hundred times every day I remind myself that my inner and outer life are based on the labors of other men, living and dead, and that I must exert myself in order to give in the same measure as I have received and am still receiving.",
+  "translations": {
+    "fr": {
+      "title": "Cent fois par jour, je me rappelle que ma vie…",
+      "text": "Cent fois par jour, je me rappelle que ma vie intérieure et extérieure repose sur le travail d'autres hommes, vivants et morts, et que je dois m'efforcer de donner dans la même mesure que j'ai reçu et que je reçois encore.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Cien veces al día me recuerdo que mi vida…",
+      "text": "Cien veces al día me recuerdo que mi vida interior y exterior se basa en el trabajo de otros hombres, vivos y muertos, y que debo esforzarme para dar en la misma medida en que he recibido y sigo recibiendo.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "albert-einstein",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Albert Einstein, « The World As I See It » (aussi « What I Believe »), d'abord publié en anglais dans Forum and Century, vol. 84, p. 193-194, puis dans Living Philosophies (Simon & Schuster, 1931) ; version allemande « Wie ich die Welt sehe » dans Mein Weltbild (1934). Le texte stocké avait dérivé (« a day », « other people », « lives », fin tronquée) ; il est remplacé par la version publiée. La version allemande, probablement rédigée par Einstein, n'a pas pu être consultée.",
+  "attribution": "altered",
+  "sources": [
+    {
+      "label": "American Institute of Physics, « The World As I See It » by Einstein",
+      "url": "https://history.aip.org/exhibits/einstein/essay.htm"
+    }
+  ],
+  "added": "2026-08-29"
+}

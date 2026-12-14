@@ -1,5 +1,4 @@
 import { getCollection } from 'astro:content';
-import { inFileOrder } from '../../../shared/lib/content';
 import { translatable, type Translatable } from '../../../shared/lib/i18n';
 
 export interface Concept {
@@ -9,7 +8,9 @@ export interface Concept {
 
 export async function concepts(): Promise<Map<string, Concept>> {
   return new Map(
-    inFileOrder(await getCollection('concepts')).map(({ id, data }) => [
+    (await getCollection('concepts'))
+      .sort((a, b) => a.id.localeCompare(b.id))
+      .map(({ id, data }) => [
       id,
       { slug: id, name: translatable(data.name, data.lang, data.translations, (translation) => translation.name) },
     ]),

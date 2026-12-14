@@ -1,0 +1,41 @@
+{
+  "title": "Dans la vie rien est à craindre, tout…",
+  "lang": "fr",
+  "text": "Dans la vie rien est à craindre, tout est à comprendre",
+  "translations": {
+    "en": {
+      "title": "Nothing in life is to be feared, it is only…",
+      "text": "Nothing in life is to be feared, it is only to be understood.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "En la vida no hay nada que temer, solo hay…",
+      "text": "En la vida no hay nada que temer, solo hay que comprender.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "marie-curie",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "concepts": [
+    "connaissance"
+  ],
+  "context": "Original non retrouvé : aucun écrit de Marie Curie ne contient cette phrase. La plus ancienne trace signalée est française, dans Laval médical (1951, vol. 16, p. 569), sous la forme « On ne doit rien craindre dans la vie — il suffit de comprendre », rapportée à l’époque où Marie Curie apprit sa maladie (source citée par Today in Science History, non consultée directement). Glenn T. Seaborg la cite en anglais en 1968 (« Nothing in life is to be feared, it is only to be understood », Bulletin of the Atomic Scientists, janv. 1968, p. 42) ; la phrase qui suit souvent (« Now is the time to understand more, so that we may fear less ») serait de Seaborg. Recherches : Wikiquote anglais (citée seulement d’après un livre de 2006), Today in Science History, sites de citations français sans référence. La forme stockée (« rien est à craindre ») n’est attestée dans aucune source ancienne.",
+  "attribution": "disputed",
+  "sources": [
+    {
+      "label": "Today in Science History — Marie Curie Quotes",
+      "url": "https://todayinsci.com/C/Curie_Marie/CurieMarie-Quotations.htm"
+    },
+    {
+      "label": "Wikiquote (en) — Marie Curie",
+      "url": "https://en.wikiquote.org/wiki/Marie_Curie"
+    }
+  ],
+  "added": "2026-08-29"
+}
