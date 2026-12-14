@@ -1,0 +1,14 @@
+{
+  "name": "Barbarie",
+  "lang": "fr",
+  "translations": {
+    "en": {
+      "name": "Barbarism",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "name": "Barbarie",
+      "translatedBy": "claude"
+    }
+  }
+}

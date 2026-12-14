@@ -1,0 +1,18 @@
+{
+  "title": "Le hasard est l’émergence chaotique du destin",
+  "lang": "fr",
+  "text": "Le hasard est l’émergence chaotique du destin",
+  "translations": {
+    "en": {
+      "title": "Chance is the chaotic emergence of destiny",
+      "text": "Chance is the chaotic emergence of destiny",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "El azar es la emergencia caótica del destino",
+      "text": "El azar es la emergencia caótica del destino",
+      "translatedBy": "claude"
+    }
+  },
+  "published": "2026-08-29"
+}

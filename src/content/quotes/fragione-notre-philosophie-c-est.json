@@ -1,0 +1,31 @@
+{
+  "title": "Notre philosophie c’est une philosophie",
+  "lang": "fr",
+  "text": "Notre philosophie c’est une philosophie.",
+  "translations": {
+    "en": {
+      "title": "Our philosophy is a philosophy",
+      "text": "Our philosophy is a philosophy.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Nuestra filosofía es una filosofía",
+      "text": "Nuestra filosofía es una filosofía.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "philippe-fragione",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "concepts": [
+    "democratie",
+    "universalite"
+  ],
+  "context": "Video “”",
+  "added": "2026-08-29"
+}

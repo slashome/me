@@ -1,0 +1,21 @@
+{
+  "title": "Disperser pour comprendre. Rassembler pour agir",
+  "lang": "fr",
+  "text": "Disperser pour comprendre. Rassembler pour agir.",
+  "translations": {
+    "en": {
+      "title": "Scatter to understand. Gather to act",
+      "text": "Scatter to understand. Gather to act.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Dispersar para comprender. Reunir para actuar",
+      "text": "Dispersar para comprender. Reunir para actuar.",
+      "translatedBy": "claude"
+    }
+  },
+  "published": "2026-08-29",
+  "concepts": [
+    "connaissance"
+  ]
+}

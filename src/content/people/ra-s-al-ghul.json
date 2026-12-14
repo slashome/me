@@ -1,0 +1,16 @@
+{
+  "kind": "character",
+  "name": "Ra's al Ghul",
+  "lang": "fr",
+  "bio": "Personnage de Batman Begins.",
+  "translations": {
+    "en": {
+      "bio": "Character from Batman Begins.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "bio": "Personaje de Batman Begins.",
+      "translatedBy": "claude"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "title": "Arguing that you don't care about the right…",
+  "lang": "en",
+  "text": "Arguing that you don't care about the right to privacy because you have nothing to hide is no different than saying you don't care about free speech because you have nothing to say.",
+  "translations": {
+    "fr": {
+      "title": "Dire que le droit à la vie privée vous…",
+      "text": "Dire que le droit à la vie privée vous importe peu parce que vous n’avez rien à cacher, ce n’est pas différent de dire que la liberté d’expression vous importe peu parce que vous n’avez rien à dire.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Decir que no te importa el derecho a la…",
+      "text": "Decir que no te importa el derecho a la privacidad porque no tienes nada que ocultar no es distinto de decir que no te importa la libertad de expresión porque no tienes nada que decir.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "edward-snowden",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Réponse d’Edward Snowden lors d’un AMA (« Ask Me Anything ») sur Reddit le 21 mai 2015, mené avec Jameel Jaffer de l’ACLU. Snowden avait déjà formulé l’idée le 2 mai 2015 (#SnowdenLive). La comparaison circulait avant lui sur Twitter (2011, 2013), mais cette formulation est la sienne.",
+  "sources": [
+    {
+      "label": "Barry Popik — « Giving up on privacy because you’ve got nothing to hide… » (historique des formulations)",
+      "url": "https://barrypopik.com/blog/giving_up_on_privacy_because_youve_got"
+    }
+  ],
+  "published": "2015",
+  "added": "2026-08-29"
+}

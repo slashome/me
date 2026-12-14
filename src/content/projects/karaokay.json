@@ -1,0 +1,30 @@
+{
+  "name": "karaokay",
+  "lang": "fr",
+  "description": "Les paroles synchronisées dans le terminal, branchées sur MPD.",
+  "translations": {
+    "en": {
+      "description": "Synced lyrics in the terminal, plugged into MPD.",
+      "tags": [
+        "terminal",
+        "music"
+      ],
+      "translatedBy": "claude"
+    },
+    "es": {
+      "description": "Letras sincronizadas en la terminal, conectadas a MPD.",
+      "tags": [
+        "terminal",
+        "música"
+      ],
+      "translatedBy": "claude"
+    }
+  },
+  "status": "dormant",
+  "repo": "https://github.com/slashome/karaokay",
+  "tags": [
+    "terminal",
+    "musique"
+  ],
+  "language": "Python"
+}

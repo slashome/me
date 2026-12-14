@@ -1,0 +1,37 @@
+{
+  "title": "Criminals thrive on the indulgence of…",
+  "lang": "en",
+  "text": "Criminals thrive on the indulgence of society’s understanding.",
+  "translations": {
+    "fr": {
+      "title": "C'est la permissivité de la société qui…",
+      "text": "C'est la permissivité de la société qui incite les criminels à s'épanouir.",
+      "translatorNote": "Version française déjà présente dans la collection ; origine (doublage ou sous-titres) non vérifiée. Plus libre que l’anglais, qui dit littéralement : « Les criminels prospèrent grâce à l’indulgence de la “compréhension” de la société »."
+    },
+    "es": {
+      "title": "Los criminales prosperan gracias a la…",
+      "text": "Los criminales prosperan gracias a la indulgencia de la comprensión de la sociedad.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "ra-s-al-ghul",
+      "roles": [
+        "speaker"
+      ]
+    }
+  ],
+  "concepts": [
+    "societe"
+  ],
+  "context": "Ras Al Gul dans Batman Begins. Réplique d’Henri Ducard (Liam Neeson), qui se révèle être Ra’s al Ghul, dans Batman Begins (Christopher Nolan, 2005, scénario de Christopher Nolan et David S. Goyer), juste après « Justice. Crime cannot be tolerated. », en réponse à Bruce Wayne qui demande ce qu’il adviendra du prisonnier.",
+  "sources": [
+    {
+      "label": "Batman Begins (2005) — transcription, Scraps from the Loft",
+      "url": "https://scrapsfromtheloft.com/movies/batman-begins-transcript/"
+    }
+  ],
+  "published": "2005",
+  "added": "2026-08-29"
+}

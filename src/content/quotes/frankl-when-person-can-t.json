@@ -1,0 +1,28 @@
+{
+  "title": "When a person can’t find a deep sense…",
+  "lang": "en",
+  "text": "When a person can’t find a deep sense of meaning, they distract themselves with pleasure.",
+  "translations": {
+    "fr": {
+      "title": "Quand une personne ne trouve pas de sens…",
+      "text": "Quand une personne ne trouve pas de sens profond, elle se distrait par le plaisir.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Cuando una persona no encuentra un sentido…",
+      "text": "Cuando una persona no encuentra un sentido profundo, se distrae con el placer.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "viktor-e-frankl",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Original introuvable : la phrase ne figure ni dans Man's Search for Meaning (édition Beacon Press) ni dans aucune source datée ; elle ne circule que sur des sites de citations. Le passage le plus proche, dans le postscript de Man's Search for Meaning, dit : « In other cases, the place of frustrated will to meaning is taken by the will to pleasure. » Il s'agit probablement d'une paraphrase moderne de cette idée.",
+  "attribution": "disputed",
+  "added": "2026-08-29"
+}

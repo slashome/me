@@ -1,0 +1,29 @@
+{
+  "title": "Il faut mettre la société au service de…",
+  "lang": "fr",
+  "text": "Il faut mettre la société au service de l’école et pas l’école au service de la société",
+  "translations": {
+    "en": {
+      "title": "Society must be put at the service of the…",
+      "text": "Society must be put at the service of the school, not the school at the service of society.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Hay que poner la sociedad al servicio de la…",
+      "text": "Hay que poner la sociedad al servicio de la escuela, y no la escuela al servicio de la sociedad.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "albert-jacquard",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "concepts": [
+    "education"
+  ],
+  "added": "2026-08-29"
+}

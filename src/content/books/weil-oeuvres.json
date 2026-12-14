@@ -1,0 +1,32 @@
+{
+  "title": "Œuvres",
+  "lang": "fr",
+  "translations": {
+    "en": {
+      "title": "Works",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Obras",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "simone-weil",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "published": "1999",
+  "shelf": "reading",
+  "pinned": true,
+  "context": "⚠️ édition à confirmer — le volume Quarto de Gallimard, sauf erreur.",
+  "added": "2026-08-30",
+  "concepts": [
+    "spiritualite",
+    "societe",
+    "connaissance"
+  ]
+}

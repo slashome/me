@@ -1,0 +1,38 @@
+{
+  "title": "Imagination is the beginning of creation. You imagine…",
+  "lang": "en",
+  "text": "Imagination is the beginning of creation. You imagine what you desire; you will what you imagine; and at last you create what you will.",
+  "translations": {
+    "fr": {
+      "title": "L’imagination est le commencement de la…",
+      "text": "L’imagination est le commencement de la création. On imagine ce que l’on désire ; on veut ce que l’on imagine ; et à la fin, on crée ce que l’on veut.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "La imaginación es el principio de la…",
+      "text": "La imaginación es el principio de la creación. Uno imagina lo que desea, quiere lo que imagina y, al final, crea lo que quiere.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "george-bernard-shaw",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "concepts": [
+    "imagination",
+    "creation"
+  ],
+  "context": "Réplique du Serpent à Ève dans Back to Methuselah de George Bernard Shaw (1921), première partie, acte I. C’est une réplique de personnage, pas une maxime de Shaw en son nom propre.",
+  "sources": [
+    {
+      "label": "Wikiquote — Back to Methuselah, Pt. I, Act I (The Serpent)",
+      "url": "https://en.wikiquote.org/wiki/Back_to_Methuselah"
+    }
+  ],
+  "published": "1921",
+  "added": "2026-08-29"
+}

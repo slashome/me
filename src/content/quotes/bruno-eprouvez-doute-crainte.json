@@ -1,0 +1,46 @@
+{
+  "title": "Maiori forsan cum timore sententiam…",
+  "lang": "la",
+  "text": "Maiori forsan cum timore sententiam in me fertis quam ego accipiam.",
+  "translations": {
+    "fr": {
+      "title": "Vous éprouvez sans doute plus de crainte à…",
+      "text": "Vous éprouvez sans doute plus de crainte à rendre cette sentence que moi à la recevoir",
+      "translatorNote": "Traduction déjà présente dans la collection, d'origine non identifiée. « forsan » signifie « peut-être » : « sans doute » durcit un peu la nuance. Plus littéralement : « Peut-être prononcez-vous cette sentence contre moi avec plus de crainte que je n'en ai à la recevoir. »"
+    },
+    "en": {
+      "title": "Perhaps you pronounce this sentence against…",
+      "text": "Perhaps you pronounce this sentence against me with greater fear than I receive it.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Quizá pronunciáis esta sentencia contra mí…",
+      "text": "Quizá pronunciáis esta sentencia contra mí con más temor que yo la recibo.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "giordano-bruno",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Paroles adressées par Giordano Bruno à ses juges de l'Inquisition à Rome, le 8 février 1600, après la lecture de sa condamnation. Elles ne sont connues que par le témoignage de Kaspar Schoppe (Scioppius), dans une lettre en latin à Konrad Rittershausen datée du 17 février 1600 (reproduite notamment par Spampanato, Vita di Giordano Bruno). Les éditions varient légèrement (« forsan » ou « forsitan »).",
+  "sources": [
+    {
+      "label": "Wikipédia (it), Giordano Bruno — citation latine et renvoi à Schoppe / Spampanato",
+      "url": "https://it.wikipedia.org/wiki/Giordano_Bruno"
+    },
+    {
+      "label": "De Sanctis, Storia della letteratura italiana (1912), ch. XIX — Wikisource",
+      "url": "https://it.wikisource.org/wiki/Storia_della_letteratura_italiana_(De_Sanctis_1912)/XIX._La_nuova_scienza/I."
+    },
+    {
+      "label": "Lettre de Schoppe, traduction anglaise intégrale (History for Atheists)",
+      "url": "https://historyforatheists.com/2017/05/giordano-bruno-gaspar-schoppes-account-of-his-condemnation/"
+    }
+  ],
+  "added": "2026-08-29"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Souffrance",
+  "lang": "fr",
+  "translations": {
+    "en": {
+      "name": "Suffering",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "name": "Sufrimiento",
+      "translatedBy": "claude"
+    }
+  }
+}

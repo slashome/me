@@ -1,0 +1,38 @@
+{
+  "title": "The worst sin towards our fellow creatures…",
+  "lang": "en",
+  "text": "The worst sin towards our fellow creatures is not to hate them, but to be indifferent to them: thats the essence of inhumanity.",
+  "translations": {
+    "fr": {
+      "title": "Le pire péché envers nos semblables, ce n'est…",
+      "text": "Le pire péché envers nos semblables, ce n'est pas de les haïr, mais de les traiter avec indifférence ; c'est là l'essence de l'inhumanité.",
+      "translatorNote": "Version française déjà présente dans la collection, fidèle ; seule correction : « pêché » → « péché »."
+    },
+    "es": {
+      "title": "El peor pecado contra nuestros semejantes no…",
+      "text": "El peor pecado contra nuestros semejantes no es odiarlos, sino serles indiferentes: esa es la esencia de la inhumanidad.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "george-bernard-shaw",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "George Bernard Shaw, The Devil’s Disciple (pièce créée en 1897), acte II : le pasteur Anthony Anderson à sa femme Judith, qui vient d’avouer sa haine pour Richard Dudgeon (« Come, dear, youre not so wicked as you think. »). « thats » sans apostrophe : orthographe propre à Shaw, conservée.",
+  "sources": [
+    {
+      "label": "Bernard Shaw, The Devil’s Disciple, Londres, Constable, 1921 — archive.org",
+      "url": "https://archive.org/details/devilsdiscipleme00shawuoft"
+    },
+    {
+      "label": "Quote Investigator — « The Worst Sin Towards Our Fellow Creatures Is Not To Hate Them, But To Be Indifferent To Them »",
+      "url": "https://quoteinvestigator.com/2019/10/04/indifferent/"
+    }
+  ],
+  "published": "1897",
+  "added": "2026-08-29"
+}

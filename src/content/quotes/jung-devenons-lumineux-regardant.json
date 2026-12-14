@@ -1,0 +1,34 @@
+{
+  "title": "Nous ne devenons pas lumineux en regardant la…",
+  "lang": "fr",
+  "text": "Nous ne devenons pas lumineux en regardant la lumière mais nous le devenons en traversant nos propres ténèbres.",
+  "translations": {
+    "en": {
+      "title": "We do not become luminous by looking at the…",
+      "text": "We do not become luminous by looking at the light, but by passing through our own darkness.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "No nos volvemos luminosos mirando la luz…",
+      "text": "No nos volvemos luminosos mirando la luz, sino atravesando nuestras propias tinieblas.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "carl-gustav-jung",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Paraphrase d'un passage de C. G. Jung, « Der philosophische Baum » (1945, révisé en 1954 dans Von den Wurzeln des Bewusstseins), Collected Works vol. 13, § 335, dont la traduction anglaise publiée dit : « One does not become enlightened by imagining figures of light, but by making the darkness conscious. » La version française a dérivé (« en regardant la lumière », « en traversant nos propres ténèbres »). Le texte allemand original n'a pas pu être consulté.",
+  "attribution": "altered",
+  "sources": [
+    {
+      "label": "Jungian Center for the Spiritual Sciences, « Gems from Alchemical Studies CW 13 » (cite CW 13, § 335)",
+      "url": "https://jungiancenter.org/gems-from-alchemical-studies-cw-13-part-i/"
+    }
+  ],
+  "added": "2026-08-29"
+}

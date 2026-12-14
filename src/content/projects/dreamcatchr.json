@@ -1,0 +1,26 @@
+{
+  "name": "dreamcatchr",
+  "lang": "en",
+  "description": "The best app for all your dreams.",
+  "translations": {
+    "fr": {
+      "description": "La meilleure app pour tous vos rêves.",
+      "tags": [
+        "idée"
+      ],
+      "translatedBy": "claude"
+    },
+    "es": {
+      "description": "La mejor app para todos tus sueños.",
+      "tags": [
+        "idea"
+      ],
+      "translatedBy": "claude"
+    }
+  },
+  "status": "dormant",
+  "repo": "https://github.com/slashome/dreamcatchr",
+  "tags": [
+    "idée"
+  ]
+}

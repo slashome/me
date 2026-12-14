@@ -1,0 +1,47 @@
+{
+  "title": "Que la vie en vaut la peine",
+  "lang": "fr",
+  "text": "Que la vie en vaut la peine",
+  "translations": {
+    "en": {
+      "title": "That life is worth living",
+      "text": "That life is worth living",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Que la vida vale la pena",
+      "text": "Que la vida vale la pena",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "aragon",
+      "roles": [
+        "author"
+      ]
+    },
+    {
+      "agent": "jean-d-ormesson",
+      "roles": [
+        "speaker"
+      ]
+    }
+  ],
+  "concepts": [
+    "vie"
+  ],
+  "context": "Récité par Jean D’Ormesson à la télévision. « Que la vie en vaut la peine » est le titre d’un poème de Louis Aragon paru dans Les Yeux et la mémoire (1954, chant II), qui commence par « C'est une chose étrange à la fin que le monde » et contient le vers « Je dirai malgré tout que cette vie fut belle » ; la formule du titre ne figure pas dans le corps du poème. Jean d’Ormesson en a tiré les titres de plusieurs livres (C’est une chose étrange à la fin que le monde, 2010 ; Je dirai malgré tout que cette vie fut belle, 2016). L’émission où il le récite n’a pas été identifiée.",
+  "sources": [
+    {
+      "label": "Louis Aragon, « Que la vie en vaut la peine », Les Yeux et la mémoire (1954) — rimes.fr",
+      "url": "https://www.rimes.fr/poemes/que-la-vie-en-vaut-la-peine"
+    },
+    {
+      "label": "Aleteia — Jean d’Ormesson, « Je dirai malgré tout que cette vie fut belle »",
+      "url": "https://fr.aleteia.org/2017/12/26/jean-dormesson-je-dirai-malgre-tout-que-cette-vie-fut-belle/"
+    }
+  ],
+  "published": "1954",
+  "added": "2026-08-29"
+}

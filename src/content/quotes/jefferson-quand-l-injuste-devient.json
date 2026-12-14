@@ -1,0 +1,42 @@
+{
+  "title": "Quand l’injuste devient loi, la résistance est un…",
+  "lang": "fr",
+  "text": "Quand l’injuste devient loi, la résistance est un devoir",
+  "translations": {
+    "en": {
+      "title": "When injustice becomes law, resistance…",
+      "text": "When injustice becomes law, resistance becomes duty.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Cuando la injusticia se convierte en ley, la…",
+      "text": "Cuando la injusticia se convierte en ley, la resistencia es un deber.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "thomas-jefferson",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Original non retrouvé : la fondation Thomas Jefferson (Monticello) classe « When injustice becomes law, resistance becomes duty » parmi les citations apocryphes, introuvable dans les écrits de Jefferson. Barry Popik relève la formule dans des milieux militants à partir de 1979 (manifestants de Hanovre, « When injustice becomes law, opposition is a duty », Atlas World Press Review), puis chez Petra Kelly (1983) et des militantes australiennes (Pine Gap, 1983) ; l’attribution à Jefferson n’apparaît qu’au XXIe siècle. La première trace étant liée à des manifestants allemands, la langue d’origine (allemand ou anglais) reste incertaine. Recherches : base des citations apocryphes de Monticello, Barry Popik, recherche d’un original français.",
+  "attribution": "misattributed",
+  "sources": [
+    {
+      "label": "Monticello — « When injustice becomes law, resistance becomes duty » (Spurious Quotation)",
+      "url": "https://www.monticello.org/research-education/thomas-jefferson-encyclopedia/when-injustice-becomes-law-resistance-becomes-duty-spurious-quotation/"
+    },
+    {
+      "label": "Monticello, Thomas Jefferson Retirement Spurious Quotes — fiche",
+      "url": "https://tjrs.monticello.org/node/2295"
+    },
+    {
+      "label": "Barry Popik — « When injustice becomes law, resistance becomes duty »",
+      "url": "https://barrypopik.com/blog/when_injustice_is_law_resistance_is_duty_when_injustice_is_law_rebellion_is"
+    }
+  ],
+  "added": "2026-08-29"
+}

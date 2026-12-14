@@ -1,0 +1,26 @@
+{
+  "title": "Le mieux est le mortel ennemi du bien",
+  "lang": "fr",
+  "text": "Le mieux est le mortel ennemi du bien",
+  "translations": {
+    "en": {
+      "title": "The best is the mortal enemy of the good",
+      "text": "The best is the mortal enemy of the good.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Lo mejor es enemigo mortal de lo bueno",
+      "text": "Lo mejor es enemigo mortal de lo bueno.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "montesquieu",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "added": "2026-08-29"
+}

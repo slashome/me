@@ -1,0 +1,27 @@
+{
+  "kind": "person",
+  "name": "Arne Næss",
+  "sortName": "Næss, Arne",
+  "lang": "fr",
+  "bio": "Philosophe et alpiniste norvégien. Il forge en 1973 la distinction entre écologie « superficielle » et « profonde » (deep ecology), et a passé une partie de sa vie dans une cabane du Hallingskarvet.",
+  "translations": {
+    "en": {
+      "bio": "Norwegian philosopher and mountaineer. In 1973 he coined the distinction between “shallow” and “deep” ecology, and spent part of his life in a hut on the Hallingskarvet.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "bio": "Filósofo y alpinista noruego. En 1973 acuñó la distinción entre ecología «superficial» y «profunda» (deep ecology), y pasó parte de su vida en una cabaña del Hallingskarvet.",
+      "translatedBy": "claude"
+    }
+  },
+  "born": "1912-01-27",
+  "died": "2009-01-12",
+  "gender": "m",
+  "wikidata": "Q335152",
+  "links": [
+    {
+      "label": "Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Arne_N%C3%A6ss"
+    }
+  ]
+}

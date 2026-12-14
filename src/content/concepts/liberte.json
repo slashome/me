@@ -1,0 +1,14 @@
+{
+  "name": "Liberté",
+  "lang": "fr",
+  "translations": {
+    "en": {
+      "name": "Freedom",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "name": "Libertad",
+      "translatedBy": "claude"
+    }
+  }
+}

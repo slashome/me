@@ -1,0 +1,38 @@
+{
+  "title": "Lies are often much more plausible, more appealing…",
+  "lang": "en",
+  "text": "Lies are often much more plausible, more appealing to reason, than reality, since the liar has the great advantage of knowing beforehand what the audience wishes or expects to hear.",
+  "translations": {
+    "fr": {
+      "title": "Les mensonges sont souvent beaucoup plus…",
+      "text": "Les mensonges sont souvent beaucoup plus plausibles, plus attrayants pour la raison que la réalité, puisque le menteur a le grand avantage de savoir à l'avance ce que le public souhaite ou s'attend à entendre.",
+      "translatorNote": "Traduction française déjà stockée, fidèle à l'original ; édition d'origine non identifiée (le recueil français est Du mensonge à la violence)."
+    },
+    "es": {
+      "title": "Las mentiras resultan a menudo mucho más…",
+      "text": "Las mentiras resultan a menudo mucho más verosímiles, más atractivas para la razón, que la realidad, porque el mentiroso tiene la gran ventaja de saber de antemano lo que el público desea o espera oír.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "hannah-arendt",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Hannah Arendt, « Lying in Politics: Reflections on the Pentagon Papers », The New York Review of Books, 18 novembre 1971 ; repris dans Crises of the Republic (Harcourt Brace Jovanovich, 1972).",
+  "sources": [
+    {
+      "label": "The New York Review of Books, « Lying in Politics » (18 novembre 1971)",
+      "url": "https://www.nybooks.com/articles/1971/11/18/lying-in-politics-reflections-on-the-pentagon-pape/"
+    },
+    {
+      "label": "The Marginalian, « Hannah Arendt on Lying in Politics » (cite le passage)",
+      "url": "https://www.themarginalian.org/2016/06/15/lying-in-politics-hannah-arendt/"
+    }
+  ],
+  "published": "1971",
+  "added": "2026-08-29"
+}

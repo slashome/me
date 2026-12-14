@@ -1,0 +1,26 @@
+{
+  "title": "Je crois à la beauté du monde, de…",
+  "lang": "fr",
+  "text": "Je crois à la beauté du monde, de la nature, à la beauté des machines et je pense que si je suis là, c'est bien pour transformer le devenir en avenir et qu'il y a une voie. Je la connais peut-être pas mais elle existe forcément quelque part. C'est ma responsabilité, et c'est la mienne comme celle de chacun.",
+  "translations": {
+    "en": {
+      "title": "I believe in the beauty of the world, of…",
+      "text": "I believe in the beauty of the world, of nature, in the beauty of machines, and I think that if I am here, it is precisely to turn becoming into a future, and that there is a way. Perhaps I do not know it, but it must exist somewhere. It is my responsibility, mine as it is everyone's.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Creo en la belleza del mundo, de la…",
+      "text": "Creo en la belleza del mundo, de la naturaleza, en la belleza de las máquinas, y pienso que si estoy aquí es precisamente para transformar el devenir en porvenir, y que hay un camino. Tal vez no lo conozca, pero tiene que existir en alguna parte. Es mi responsabilidad, la mía como la de cada uno.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "bernard-stiegler",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "added": "2026-08-29"
+}

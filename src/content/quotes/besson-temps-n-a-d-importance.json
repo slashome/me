@@ -1,0 +1,31 @@
+{
+  "title": "Le temps n'a pas d'importance, seule la vie…",
+  "lang": "fr",
+  "text": "Le temps n'a pas d'importance, seule la vie est importante.",
+  "translations": {
+    "en": {
+      "title": "Time is not important, only life is important",
+      "text": "Time is not important, only life is important.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "El tiempo no importa; solo la vida es importante",
+      "text": "El tiempo no importa; solo la vida es importante.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "luc-besson",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "concepts": [
+    "vie",
+    "temps"
+  ],
+  "context": "Citation de la scène d’introduction du Cinquième Element.",
+  "added": "2026-08-29"
+}

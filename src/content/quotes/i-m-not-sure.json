@@ -1,0 +1,20 @@
+{
+  "title": "I'm not sure that inexistence can exist",
+  "lang": "en",
+  "text": "I'm not sure that inexistence can exist",
+  "translations": {
+    "fr": {
+      "title": "Je ne suis pas sûr que l’inexistence puisse…",
+      "text": "Je ne suis pas sûr que l’inexistence puisse exister.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "No estoy seguro de que la inexistencia pueda…",
+      "text": "No estoy seguro de que la inexistencia pueda existir.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [],
+  "context": "Aucune source trouvée : la recherche de la phrase exacte ne donne rien, seulement des discussions philosophiques sur le paradoxe de l’inexistence (Parménide, Meinong, Russell). Pas d’auteur connu ; « inexistence » est inhabituel en anglais (on dirait plutôt « nonexistence »), ce qui suggère un francophone écrivant en anglais.",
+  "added": "2026-08-29"
+}

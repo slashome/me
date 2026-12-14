@@ -1,0 +1,42 @@
+{
+  "title": "La mort de l'empathie humaine est l'un des…",
+  "lang": "fr",
+  "text": "La mort de l'empathie humaine est l'un des premiers signes et le plus révélateur d'une culture sur le point de sombrer dans la barbarie.",
+  "translations": {
+    "en": {
+      "title": "The death of human empathy is one of the…",
+      "text": "The death of human empathy is one of the earliest and most telling signs of a culture about to fall into barbarism.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "La muerte de la empatía humana es una de las…",
+      "text": "La muerte de la empatía humana es una de las primeras señales, y la más reveladora, de una cultura a punto de caer en la barbarie.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "hannah-arendt",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "concepts": [
+    "empathie",
+    "barbarie"
+  ],
+  "context": "Original introuvable : aucune œuvre d'Arendt ne contient cette phrase. Jennifer Szalai (critique au New York Times, article repris par Montevideo Portal le 19 juillet 2025) écrit qu'« il n'y a aucune trace qu'Arendt ait jamais dit cela, ni rien de semblable ». Les contributeurs de Wikiquote n'ont pas trouvé de source fiable, et Roger Berkowitz (Hannah Arendt Center) juge que les citations virales de ce type sont recousues à partir de plusieurs de ses énoncés.",
+  "attribution": "disputed",
+  "sources": [
+    {
+      "label": "Jennifer Szalai, The New York Times, repris par Montevideo Portal (2025)",
+      "url": "https://www.montevideo.com.uy/Modo-saludable/Como-la-empatia-se-convirtio-en-una-amenaza-uc930568"
+    },
+    {
+      "label": "Wikiquote, page de discussion « Hannah Arendt »",
+      "url": "https://en.wikiquote.org/wiki/Talk:Hannah_Arendt"
+    }
+  ],
+  "added": "2026-08-29"
+}

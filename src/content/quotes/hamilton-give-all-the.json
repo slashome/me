@@ -1,0 +1,38 @@
+{
+  "title": "Give all power to the many, they…",
+  "lang": "en",
+  "text": "Give all power to the many, they will oppress the few. Give all power to the few, they will oppress the many.",
+  "translations": {
+    "fr": {
+      "title": "Donnez tout le pouvoir au grand nombre, il…",
+      "text": "Donnez tout le pouvoir au grand nombre, il opprimera le petit nombre. Donnez tout le pouvoir au petit nombre, il opprimera le grand nombre.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Dad todo el poder a los muchos y oprimirán a…",
+      "text": "Dad todo el poder a los muchos y oprimirán a los pocos. Dad todo el poder a los pocos y oprimirán a los muchos.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "alexander-hamilton",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Pas les Federalist Papers : discours de Hamilton à la Convention constitutionnelle de Philadelphie, le 18 juin 1787, où il présente son plan de gouvernement. La phrase figure dans les notes de James Madison (« In every community where industry is encouraged, there will be a division of it into the few and the many. […] Both, therefore, ought to have the power, that each may defend itself against the other. ») ; elle ne figure pas dans la version de Robert Yates.",
+  "sources": [
+    {
+      "label": "Teaching American History — The Hamilton Plan, 18 juin 1787 (notes de Madison, éd. Gordon Lloyd)",
+      "url": "https://teachingamericanhistory.org/document/the-hamilton-plan/"
+    },
+    {
+      "label": "Founders Online — James Madison’s Version, [18 June 1787]",
+      "url": "https://founders.archives.gov/documents/Hamilton/01-04-02-0098-0003"
+    }
+  ],
+  "published": "1787",
+  "added": "2026-08-29"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "dotflies",
+  "lang": "fr",
+  "description": "Gestionnaire de configuration : versionner la conf de vos logiciels et la réinstaller en une commande.",
+  "translations": {
+    "en": {
+      "description": "Configuration manager: version your software's config and reinstall it with a single command.",
+      "tags": [
+        "dotfiles",
+        "workstation"
+      ],
+      "translatedBy": "claude"
+    },
+    "es": {
+      "description": "Gestor de configuración: versiona la configuración de tus programas y reinstálala con un solo comando.",
+      "tags": [
+        "dotfiles",
+        "puesto de trabajo"
+      ],
+      "translatedBy": "claude"
+    }
+  },
+  "status": "actif",
+  "repo": "https://github.com/slashome/dotflies",
+  "tags": [
+    "dotfiles",
+    "poste de travail"
+  ],
+  "language": "Rust",
+  "featured": true
+}

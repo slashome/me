@@ -1,0 +1,32 @@
+{
+  "title": "La solution à nos problèmes c’est pas du…",
+  "lang": "fr",
+  "text": "La solution à nos problèmes c’est pas du tout de rêver d’infini, la solution elle est dans nos cervelles, il faut arriver à trouver de l’espoir et du bonheur avec des limites.",
+  "translations": {
+    "en": {
+      "title": "The solution to our problems is not dreaming…",
+      "text": "The solution to our problems is not dreaming of the infinite at all. The solution is in our heads: we have to manage to find hope and happiness within limits.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "La solución a nuestros problemas no es en…",
+      "text": "La solución a nuestros problemas no es en absoluto soñar con el infinito; la solución está en nuestras cabezas: hay que lograr encontrar esperanza y felicidad dentro de unos límites.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "jean-de-la-fontaine",
+      "roles": [
+        "author"
+      ]
+    },
+    {
+      "agent": "jean-marc-jancovici",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "added": "2026-08-29"
+}

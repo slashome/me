@@ -1,0 +1,58 @@
+{
+  "json.schemas": [
+    {
+      "fileMatch": [
+        "/src/content/quotes/*.json"
+      ],
+      "url": "./.astro/collections/quotes.schema.json"
+    },
+    {
+      "fileMatch": [
+        "/src/content/aphorisms/*.json"
+      ],
+      "url": "./.astro/collections/aphorisms.schema.json"
+    },
+    {
+      "fileMatch": [
+        "/src/content/people/*.json"
+      ],
+      "url": "./.astro/collections/people.schema.json"
+    },
+    {
+      "fileMatch": [
+        "/src/content/concepts/*.json"
+      ],
+      "url": "./.astro/collections/concepts.schema.json"
+    },
+    {
+      "fileMatch": [
+        "/src/content/books/*.json"
+      ],
+      "url": "./.astro/collections/books.schema.json"
+    },
+    {
+      "fileMatch": [
+        "/src/content/projects/*.json"
+      ],
+      "url": "./.astro/collections/projects.schema.json"
+    },
+    {
+      "fileMatch": [
+        "/src/content/skills/*.json"
+      ],
+      "url": "./.astro/collections/skills.schema.json"
+    },
+    {
+      "fileMatch": [
+        "/src/content/learning/*.json"
+      ],
+      "url": "./.astro/collections/learning.schema.json"
+    },
+    {
+      "fileMatch": [
+        "/src/content/goals/*.json"
+      ],
+      "url": "./.astro/collections/goals.schema.json"
+    }
+  ]
+}

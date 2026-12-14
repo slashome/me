@@ -1,0 +1,14 @@
+{
+  "name": "Art",
+  "lang": "fr",
+  "translations": {
+    "en": {
+      "name": "Art",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "name": "Arte",
+      "translatedBy": "claude"
+    }
+  }
+}

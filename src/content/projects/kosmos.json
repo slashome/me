@@ -1,0 +1,30 @@
+{
+  "name": "kosmos",
+  "lang": "fr",
+  "description": "Un design system open source.",
+  "translations": {
+    "en": {
+      "description": "An open-source design system.",
+      "tags": [
+        "design system",
+        "UI"
+      ],
+      "translatedBy": "claude"
+    },
+    "es": {
+      "description": "Un sistema de diseño de código abierto.",
+      "tags": [
+        "sistema de diseño",
+        "UI"
+      ],
+      "translatedBy": "claude"
+    }
+  },
+  "status": "dormant",
+  "repo": "https://github.com/slashome/kosmos",
+  "tags": [
+    "design system",
+    "UI"
+  ],
+  "language": "TypeScript"
+}

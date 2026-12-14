@@ -1,0 +1,37 @@
+{
+  "title": "The crisis of authority in education is most…",
+  "lang": "en",
+  "text": "The crisis of authority in education is most closely connected with the crisis of tradition, that is with the crisis in our attitude toward the realm of the past.",
+  "translations": {
+    "fr": {
+      "title": "La crise de l'autorité dans l'éducation est…",
+      "text": "La crise de l'autorité dans l'éducation est étroitement liée à la crise de la tradition, c'est-à-dire à la crise de notre attitude envers tout ce qui touche au passé.",
+      "translatorNote": "Traduction française déjà stockée, fidèle à l'original ; édition d'origine non identifiée (probablement La Crise de la culture, Gallimard, d'après Between Past and Future)."
+    },
+    "es": {
+      "title": "La crisis de la autoridad en la educación…",
+      "text": "La crisis de la autoridad en la educación está estrechamente ligada a la crisis de la tradición, es decir, a la crisis de nuestra actitud hacia el ámbito del pasado.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "hannah-arendt",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "concepts": [
+    "education"
+  ],
+  "context": "Hannah Arendt, « The Crisis in Education », Partisan Review, vol. 25, n° 4 (automne 1958), p. 511 ; repris dans Between Past and Future (1961). L'essai est issu d'une conférence donnée en allemand à Brême en mai 1958 (« Die Krise in der Erziehung ») ; c'est le texte anglais qui a servi de base aux traductions françaises.",
+  "sources": [
+    {
+      "label": "Partisan Review, vol. 25, n° 4 (1958), p. 511 (numérisation Boston University)",
+      "url": "https://www.bu.edu/partisanreview/books/PR1958V25N4/HTML/files/assets/basic-html/page23.html"
+    }
+  ],
+  "published": "1958",
+  "added": "2026-08-29"
+}

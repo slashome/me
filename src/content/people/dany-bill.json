@@ -1,0 +1,83 @@
+{
+  "kind": "person",
+  "name": "Dany Bill",
+  "sortName": "Bill, Dany",
+  "lang": "fr",
+  "bio": "Boxeur camerounais, sept fois champion du monde de muay-thaï. En 1993, il devient le premier combattant venu de France à décrocher un titre mondial en Thaïlande.",
+  "translations": {
+    "en": {
+      "bio": "Cameroonian boxer, seven-time muay thai world champion. In 1993, he became the first fighter from France to win a world title in Thailand.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "bio": "Boxeador camerunés, siete veces campeón del mundo de muay thai. En 1993 se convirtió en el primer luchador llegado de Francia en conquistar un título mundial en Tailandia.",
+      "translatedBy": "claude"
+    }
+  },
+  "born": "1973-04-28",
+  "gender": "m",
+  "nicknames": [
+    {
+      "lang": "fr",
+      "text": "l'Extraterrestre du Muay Thaï",
+      "note": "Forgé par le journaliste Pascal Iglicki dans Karaté Bushido, après le titre mondial de Bangkok en 1993 — Dany Bill le raconte lui-même. Circule aussi sous la variante « l'Extraterrestre des rings ».",
+      "translations": {
+        "en": {
+          "text": "the Alien of Muay Thai"
+        },
+        "es": {
+          "text": "el Extraterrestre del Muay Thai",
+          "translatedBy": "claude"
+        }
+      }
+    },
+    {
+      "lang": "th",
+      "text": "ไอ้ดำพระกาฬ",
+      "note": "⚠️ Traduit « Black Monk » par Wikipédia anglophone (sans source), et repris partout. C'est très probablement un contresens : พระ est ici le préfixe honorifique des divinités, pas le mot « moine », et พระกาฬ (Phra Kan) désigne le seigneur de la Mort — Yama, du sanskrit Kāla. กาฬ vaut « noir » selon la Société royale de Thaïlande (cf. กาฬทวีป, « continent noir »). Sens plus fidèle : « le Noir de la Mort ». Aucune source thaïlandaise trouvée pour cette graphie : à confirmer par un locuteur thaï.",
+      "translations": {
+        "fr": {
+          "text": "le Noir de la Mort"
+        },
+        "en": {
+          "text": "the Black One of the Death God"
+        },
+        "es": {
+          "text": "el Negro de la Muerte",
+          "translatedBy": "claude"
+        }
+      }
+    },
+    {
+      "lang": "th",
+      "text": "สิงดำ อันตราย",
+      "note": "สิงห์ = lion, ดำ = noir, อันตราย = dangereux. Siam Fight Mag translittère « Singdam Anetaraï » et traduit simplement « le Lion noir », en omettant le qualificatif. Graphie thaïe attestée seulement par des sources occidentales.",
+      "translations": {
+        "fr": {
+          "text": "le Lion noir dangereux"
+        },
+        "en": {
+          "text": "Dangerous Black Lion"
+        },
+        "es": {
+          "text": "el León negro peligroso",
+          "translatedBy": "claude"
+        }
+      }
+    }
+  ],
+  "links": [
+    {
+      "label": "Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Dany_Bill"
+    },
+    {
+      "label": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Dany_Bill"
+    },
+    {
+      "label": "Siam Fight Mag — le magicien des rings",
+      "url": "https://www.siamfightmag.com/dany-bill-the-magician-of-the-ring/"
+    }
+  ]
+}

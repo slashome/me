@@ -1,6 +1,5 @@
 import { getCollection } from 'astro:content';
 import { PEN_NAME } from '../../../shared/config';
-import { inFileOrder } from '../../../shared/lib/content';
 import { translatable, type Translatable } from '../../../shared/lib/i18n';
 
 export interface Person {
@@ -13,8 +12,10 @@ export interface Person {
 
 const NO_LANGUAGE = 'zxx';
 
+const sortKey = (person: Pick<Person, 'name' | 'sortName'>): string => person.sortName ?? person.name;
+
 export async function people(): Promise<Map<string, Person>> {
-  const agents = inFileOrder(await getCollection('people', ({ data }) => data.kind !== 'software')).map(
+  const agents = (await getCollection('people', ({ data }) => data.kind !== 'software')).map(
     ({ id, data: { name, sortName, lang, bio, translations, nicknames = [] } }): Person => ({
       slug: id,
       name,
@@ -25,5 +26,9 @@ export async function people(): Promise<Map<string, Person>> {
       ),
     }),
   );
-  return new Map([...agents, { slug: PEN_NAME.slug, name: PEN_NAME.name, nicknames: [] }].map((person) => [person.slug, person]));
+  return new Map(
+    [...agents, { slug: PEN_NAME.slug, name: PEN_NAME.name, nicknames: [] }]
+      .sort((a, b) => sortKey(a).localeCompare(sortKey(b), 'fr') || a.slug.localeCompare(b.slug))
+      .map((person) => [person.slug, person]),
+  );
 }

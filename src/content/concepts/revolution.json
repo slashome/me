@@ -1,0 +1,14 @@
+{
+  "name": "Révolution",
+  "lang": "fr",
+  "translations": {
+    "en": {
+      "name": "Revolution",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "name": "Revolución",
+      "translatedBy": "claude"
+    }
+  }
+}

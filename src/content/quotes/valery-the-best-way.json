@@ -1,0 +1,29 @@
+{
+  "title": "The best way to make your dreams come…",
+  "lang": "en",
+  "text": "The best way to make your dreams come true is to wake up",
+  "translations": {
+    "fr": {
+      "title": "La meilleure façon de réaliser ses rêves…",
+      "text": "La meilleure façon de réaliser ses rêves, c’est de se réveiller.",
+      "translatorNote": "Ce n’est pas un original de Valéry retrouvé : aucune source française de cette phrase n’a été trouvée.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "La mejor manera de hacer realidad tus sueños…",
+      "text": "La mejor manera de hacer realidad tus sueños es despertar.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "paul-valery",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Original français non retrouvé : la phrase ne circule qu’en anglais, sur des sites de citations sans référence, et aucune formule correspondante n’a été trouvée dans les textes de Valéry consultables en ligne (recherches : « réaliser ses rêves » + « se réveiller », Tel quel, Cahiers). Elle est aussi attribuée, sans plus de preuve, à d’autres auteurs (Hemingway, Faulkner, Muhammad Ali). Valéry a écrit sur le rêve et le réveil (« Le réveil commence comme un autre rêve », attribué aux Cahiers), mais rien ne permet d’y rattacher cette phrase.",
+  "attribution": "disputed",
+  "added": "2026-08-29"
+}

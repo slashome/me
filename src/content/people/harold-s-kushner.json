@@ -1,0 +1,27 @@
+{
+  "kind": "person",
+  "name": "Harold S. Kushner",
+  "sortName": "Kushner, Harold S.",
+  "lang": "fr",
+  "bio": "Rabbin américain, longtemps à Temple Israel de Natick (Massachusetts), auteur de When Bad Things Happen to Good People (1981). Il signe l'avant-propos de la réédition de Man's Search for Meaning de Viktor Frankl en 2006.",
+  "translations": {
+    "en": {
+      "bio": "American rabbi, for many years at Temple Israel in Natick (Massachusetts), author of When Bad Things Happen to Good People (1981). He wrote the foreword to the 2006 reissue of Viktor Frankl's Man's Search for Meaning.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "bio": "Rabino estadounidense, durante muchos años en el Temple Israel de Natick (Massachusetts), autor de When Bad Things Happen to Good People (1981). Firma el prólogo de la reedición de 2006 de El hombre en busca de sentido, de Viktor Frankl.",
+      "translatedBy": "claude"
+    }
+  },
+  "born": "1935-04-03",
+  "died": "2023-04-28",
+  "gender": "m",
+  "wikidata": "Q1826749",
+  "links": [
+    {
+      "label": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Harold_Kushner"
+    }
+  ]
+}

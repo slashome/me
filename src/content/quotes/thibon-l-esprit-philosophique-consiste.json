@@ -1,0 +1,26 @@
+{
+  "title": "L'esprit philosophique consiste à préférer aux mensonges qui…",
+  "lang": "fr",
+  "text": "L'esprit philosophique consiste à préférer aux mensonges qui font vivre les vérités qui font mourir.",
+  "translations": {
+    "en": {
+      "title": "The philosophical mind consists in preferring…",
+      "text": "The philosophical mind consists in preferring the truths that kill to the lies that keep us alive.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "El espíritu filosófico consiste en preferir…",
+      "text": "El espíritu filosófico consiste en preferir, a las mentiras que hacen vivir, las verdades que hacen morir.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "gustave-thibon",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "added": "2026-08-29"
+}

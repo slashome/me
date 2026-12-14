@@ -1,0 +1,53 @@
+{
+  "title": "Des chefs de guerre, il y en a…",
+  "lang": "fr",
+  "text": "Des chefs de guerre, il y en a de toutes sortes. Des bons, des mauvais, des pleines cagettes, il y en a. Mais une fois de temps en temps, il en sort un. Exceptionnel. Un héros. Une légende. Des chefs comme ça, il n’y en a presque jamais. Mais tu sais ce qu’ils ont tous en commun ? Tu sais ce que c’est, leur pouvoir secret ? Ils ne se battent que pour la dignité des faibles.",
+  "translations": {
+    "en": {
+      "title": "Warlords come in all kinds. Good ones, bad…",
+      "text": "Warlords come in all kinds. Good ones, bad ones, crates full of them. But every once in a while, one comes along. Exceptional. A hero. A legend. Leaders like that, there are almost never any. But do you know what they all have in common? Do you know what it is, their secret power? They only ever fight for the dignity of the weak.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Jefes de guerra los hay de todas clases…",
+      "text": "Jefes de guerra los hay de todas clases. Buenos, malos, a cajones los hay. Pero de vez en cuando sale uno. Excepcional. Un héroe. Una leyenda. Jefes así no hay casi nunca. Pero ¿sabes qué tienen todos en común? ¿Sabes cuál es su poder secreto? Solo luchan por la dignidad de los débiles.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "alexandre-astier",
+      "roles": [
+        "author"
+      ]
+    },
+    {
+      "agent": "cesar",
+      "roles": [
+        "speaker"
+      ]
+    },
+    {
+      "agent": "pierre-mondy",
+      "roles": [
+        "performer"
+      ]
+    }
+  ],
+  "concepts": [
+    "direction-au-sens-leadership"
+  ],
+  "context": "Texte écrit par Astier et récité par Pierre Mondy en tant que César. Kaamelott, Livre VI, épisode 6 « Nuptiæ » (2009) : César, s’adressant au jeune Arthur. Arthur reprend l’idée dans l’épisode 1 du Livre VI, « Dies Iræ » (« ils ne se battent que pour la dignité des faibles »).",
+  "sources": [
+    {
+      "label": "Wikiquote (fr) — Kaamelott, Livre VI, 6 : Nuptiæ",
+      "url": "https://fr.wikiquote.org/wiki/Kaamelott"
+    },
+    {
+      "label": "Kaamelott Wiki — Dies Iræ (Livre VI), script",
+      "url": "https://kaamelott.fandom.com/fr/wiki/Dies_Ir%C3%A6_(Livre_VI)/Script"
+    }
+  ],
+  "published": "2009",
+  "added": "2026-08-29"
+}

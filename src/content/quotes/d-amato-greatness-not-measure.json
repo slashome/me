@@ -1,0 +1,34 @@
+{
+  "title": "Greatness is not a measure of how great…",
+  "lang": "en",
+  "text": "Greatness is not a measure of how great you are but how great others came to be because of you.",
+  "translations": {
+    "fr": {
+      "title": "La grandeur ne se mesure pas à votre propre…",
+      "text": "La grandeur ne se mesure pas à votre propre grandeur, mais à celle que d’autres ont atteinte grâce à vous.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "La grandeza no se mide por lo grande que…",
+      "text": "La grandeza no se mide por lo grande que eres, sino por lo grandes que han llegado a ser otros gracias a ti.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "cus-d-amato",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Source primaire non retrouvée. Attribuée à Cus D’Amato, l’entraîneur de Mike Tyson, par les sites de citations (AZ Quotes, Everyday Power…) sans livre, interview ni date. La plus ancienne occurrence repérée est l’épigraphe d’un article de Bleacher Report (2009), sans source. Cherché : livres sur D’Amato, sites de citations, presse boxe.",
+  "attribution": "disputed",
+  "sources": [
+    {
+      "label": "Bleacher Report — « The Lives of Great Men: Cus D’Amato » (2009, épigraphe sans source)",
+      "url": "https://bleacherreport.com/articles/129001-the-lives-of-great-men-cus-damato-the-teacher-that-he-is"
+    }
+  ],
+  "added": "2026-08-29"
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Naturae enim non imperatur…",
+  "lang": "la",
+  "text": "Naturae enim non imperatur, nisi parendo.",
+  "translations": {
+    "fr": {
+      "title": "L'homme commande à la nature en lui obéissant",
+      "text": "L'homme commande à la nature en lui obéissant.",
+      "translatorNote": "Formulation sous laquelle Florian a recueilli la phrase : une traduction libre, qui ajoute « l'homme ». La forme française courante est « On ne commande à la nature qu'en lui obéissant »."
+    },
+    "en": {
+      "title": "Nature to be commanded must be obeyed",
+      "text": "Nature to be commanded must be obeyed.",
+      "translatorNote": "Formulation anglaise usuelle de l’aphorisme 3 du Novum Organum.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "A la naturaleza solo se la domina obedeciéndola",
+      "text": "A la naturaleza solo se la domina obedeciéndola.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "francis-bacon",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "concepts": [
+    "connaissance"
+  ],
+  "context": "Novum Organum (1620), livre I, aphorisme CXXIX. L'idée est déjà posée à l'aphorisme III : « Natura enim non nisi parendo vincitur » (on ne vainc la nature qu'en lui obéissant).",
+  "sources": [
+    {
+      "label": "Wikisource (la) — Novum Organum, Liber Primus, aphorismes III et CXXIX",
+      "url": "https://la.wikisource.org/wiki/Novum_Organum/Liber_Primus"
+    }
+  ],
+  "published": "1620",
+  "added": "2026-11-17"
+}

@@ -1,6 +1,5 @@
 import { getCollection } from 'astro:content';
 import { PEN_NAME } from '../../../shared/config';
-import { inFileOrder } from '../../../shared/lib/content';
 import { translatable, type Translatable } from '../../../shared/lib/i18n';
 
 export type QuoteKind = 'citation' | 'aphorisme';
@@ -47,8 +46,11 @@ function mainAuthor(credits: { agent: IdRef; roles: string[] }[]): string | unde
 
 const ids = (refs: IdRef[] = []): string[] => refs.map((ref) => ref.id);
 
+const oldestFirst = <T extends { id: string }>(date: (entry: T) => string) => (a: T, b: T): number =>
+  date(a).localeCompare(date(b)) || a.id.localeCompare(b.id);
+
 async function citations(): Promise<Quote[]> {
-  return inFileOrder(await getCollection('quotes', ({ data }) => isPublic(data))).map(
+  return (await getCollection('quotes', ({ data }) => isPublic(data))).sort(oldestFirst(({ data }) => data.added)).map(
     ({ id, data }): Quote => ({
       slug: id,
       kind: 'citation',
@@ -62,7 +64,7 @@ async function citations(): Promise<Quote[]> {
 }
 
 async function aphorisms(): Promise<Quote[]> {
-  return inFileOrder(await getCollection('aphorisms', ({ data }) => isPublic(data))).map(
+  return (await getCollection('aphorisms', ({ data }) => isPublic(data))).sort(oldestFirst(({ data }) => data.published)).map(
     ({ id, data }): Quote => ({
       slug: id,
       kind: 'aphorisme',

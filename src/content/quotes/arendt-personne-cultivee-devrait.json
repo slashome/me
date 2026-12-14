@@ -1,0 +1,33 @@
+{
+  "title": "A cultivated person ought to be: one who…",
+  "lang": "en",
+  "text": "A cultivated person ought to be: one who knows how to choose his company among men, among things, among thoughts, in the present as well as in the past.",
+  "translations": {
+    "fr": {
+      "title": "Une personne cultivée devrait être…",
+      "text": "Une personne cultivée devrait être : quelqu'un qui sait choisir ses compagnons parmi les hommes, les choses, les pensées, dans le présent comme dans le passé.",
+      "translatorNote": "Traduction française déjà stockée, fidèle à l'original ; édition d'origine non identifiée."
+    },
+    "es": {
+      "title": "Una persona culta debería ser alguien que…",
+      "text": "Una persona culta debería ser alguien que sabe elegir su compañía entre los hombres, entre las cosas, entre los pensamientos, tanto en el presente como en el pasado.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "hannah-arendt",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Hannah Arendt, « The Crisis in Culture », dans Between Past and Future. La phrase complète commence ainsi : « Even if all criticism of Plato is right, Plato may still be better company than his critics. At any rate, we may remember what the Romans… thought a cultivated person ought to be: … ». Le début de la phrase a été retiré du texte retenu ; la partie entre les deux (élidée par la source consultée) n'a pas été vérifiée.",
+  "sources": [
+    {
+      "label": "Hannah Arendt Center (Bard College), Amor Mundi, « Forgiving Falling Stars » (27 janvier 2014)",
+      "url": "https://hac.bard.edu/amor-mundi/forgiving-falling-stars-2014-01-27"
+    }
+  ],
+  "added": "2026-08-29"
+}

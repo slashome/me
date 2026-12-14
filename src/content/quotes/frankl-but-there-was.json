@@ -1,0 +1,33 @@
+{
+  "title": "But there was no need to be ashamed…",
+  "lang": "en",
+  "text": "But there was no need to be ashamed of tears, for tears bore witness that a man had the greatest of courage, the courage to suffer",
+  "translations": {
+    "fr": {
+      "title": "Mais il n'y avait pas lieu d'avoir honte de…",
+      "text": "Mais il n'y avait pas lieu d'avoir honte de ses larmes, car les larmes témoignaient qu'un homme avait le plus grand des courages, le courage de souffrir.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Pero no había por qué avergonzarse de las…",
+      "text": "Pero no había por qué avergonzarse de las lágrimas, porque las lágrimas daban testimonio de que un hombre tenía el mayor de los valores: el valor de sufrir.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "viktor-e-frankl",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Le texte anglais est bien celui de Man's Search for Meaning (traduction d'Ilse Lasch), vérifié dans l'édition de 1963, première partie « Experiences in a Concentration Camp ». Mais le livre est la traduction de « … trotzdem Ja zum Leben sagen. Ein Psychologe erlebt das Konzentrationslager » (Vienne, 1946) : le passage allemand original n'a pas pu être consulté en ligne.",
+  "sources": [
+    {
+      "label": "Man's Search for Meaning, édition de 1963, archive.org",
+      "url": "https://archive.org/details/frankl-viktor-mans-search-for-meaning-1963"
+    }
+  ],
+  "added": "2026-08-29"
+}

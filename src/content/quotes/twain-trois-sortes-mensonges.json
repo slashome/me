@@ -1,0 +1,35 @@
+{
+  "title": "There are three kinds of lies…",
+  "lang": "en",
+  "text": "There are three kinds of lies: lies, damned lies, and statistics.",
+  "translations": {
+    "fr": {
+      "title": "Il y a trois sortes de mensonges : les…",
+      "text": "Il y a trois sortes de mensonges : les mensonges, les sacrés mensonges et les statistiques.",
+      "translatorNote": "Version française déjà présente dans la collection ; fidèle (« damned » rendu par « sacrés »)."
+    },
+    "es": {
+      "title": "Hay tres clases de mentiras: las mentiras…",
+      "text": "Hay tres clases de mentiras: las mentiras, las malditas mentiras y las estadísticas.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "mark-twain",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Mark Twain l’écrit bien, dans « Chapters from My Autobiography — XX », North American Review, 5 juillet 1907 (vol. 186, n° 618), mais en la citant comme une remarque attribuée à Disraeli : « Figures often beguile me, particularly when I have the arranging of them myself; in which case the remark attributed to Disraeli would often apply with justice and force ». Il n’en revendique pas la paternité. Aucune trace chez Disraeli ; la formule circule dès 1891-1892 (Charles Dilke, Arthur Balfour) et son auteur reste inconnu selon Quote Investigator.",
+  "attribution": "disputed",
+  "sources": [
+    {
+      "label": "Quote Investigator — « There Are Three Kinds of Lies: Lies, Damned Lies, and Statistics »",
+      "url": "https://quoteinvestigator.com/2022/06/22/lies-statistics/"
+    }
+  ],
+  "published": "1907",
+  "added": "2026-08-29"
+}

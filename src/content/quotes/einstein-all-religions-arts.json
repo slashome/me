@@ -1,0 +1,34 @@
+{
+  "title": "All religions, arts and sciences are branches of…",
+  "lang": "en",
+  "text": "All religions, arts and sciences are branches of the same tree. All these aspirations are directed toward ennobling man's life, lifting it from the sphere of mere physical existence and leading the individual toward freedom.",
+  "translations": {
+    "fr": {
+      "title": "Toutes les religions, les arts et les…",
+      "text": "Toutes les religions, les arts et les sciences sont les branches d'un même arbre. Toutes ces aspirations tendent à ennoblir la vie de l'homme, à l'élever au-dessus de la sphère de l'existence purement physique et à conduire l'individu vers la liberté.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Todas las religiones, las artes y las…",
+      "text": "Todas las religiones, las artes y las ciencias son ramas de un mismo árbol. Todas estas aspiraciones se orientan a ennoblecer la vida del hombre, a elevarla por encima de la esfera de la existencia meramente física y a conducir al individuo hacia la libertad.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "albert-einstein",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Albert Einstein, « Moral Decay » (1937), premières phrases ; publié dans Out of My Later Years (1950). Le texte stocké portait « towards », l'édition donne « toward ». Une éventuelle version allemande antérieure n'a pas été retrouvée.",
+  "sources": [
+    {
+      "label": "Out of My Later Years, « Moral Decay » (texte en ligne, erenow)",
+      "url": "https://erenow.org/biographies/out-of-my-later-years/1.php"
+    }
+  ],
+  "published": "1950",
+  "added": "2026-08-29"
+}

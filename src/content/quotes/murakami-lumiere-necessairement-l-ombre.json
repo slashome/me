@@ -1,0 +1,27 @@
+{
+  "title": "Là où il y a de la lumière…",
+  "lang": "fr",
+  "text": "Là où il y a de la lumière, il y a nécessairement de l’ombre, là où il y a de l’ombre, il y a nécessairement de la lumière.",
+  "translations": {
+    "en": {
+      "title": "Where there is light, there must be shadow…",
+      "text": "Where there is light, there must be shadow, and where there is shadow, there must be light.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Donde hay luz, hay necesariamente sombra…",
+      "text": "Donde hay luz, hay necesariamente sombra; donde hay sombra, hay necesariamente luz.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "haruki-murakami",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "context": "Original japonais non retrouvé. La phrase est couramment rattachée au roman 1Q84 (2009-2010 ; en anglais « Where there is light, there must be shadow, and where there is shadow there must be light »), mais ni le passage japonais ni le livre et le chapitre exacts n'ont pu être vérifiés dans une source fiable : seulement des pages de citations sans référence.",
+  "added": "2026-08-29"
+}

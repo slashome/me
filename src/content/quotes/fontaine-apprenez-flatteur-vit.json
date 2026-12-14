@@ -1,0 +1,26 @@
+{
+  "title": "Apprenez que tout flatteur, Vit aux dépens de…",
+  "lang": "fr",
+  "text": "Apprenez que tout flatteur,\nVit aux dépens de celui qui l'écoute.",
+  "translations": {
+    "en": {
+      "title": "Learn that every flatterer Lives at the…",
+      "text": "Learn that every flatterer\nLives at the expense of the one who listens to him.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Aprended que todo adulador vive a costa de…",
+      "text": "Aprended que todo adulador\nvive a costa de quien lo escucha.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "jean-de-la-fontaine",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "added": "2026-08-29"
+}

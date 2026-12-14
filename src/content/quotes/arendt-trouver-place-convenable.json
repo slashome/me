@@ -1,0 +1,42 @@
+{
+  "title": "The proper intercourse with a work of art…",
+  "lang": "en",
+  "text": "The proper intercourse with a work of art is certainly not using it; on the contrary, it must be removed carefully from the whole context of ordinary use objects to attain its proper place in the world.",
+  "translations": {
+    "fr": {
+      "title": "Le rapport qui convient à une œuvre d'art…",
+      "text": "Le rapport qui convient à une œuvre d'art n'est certainement pas de s'en servir ; au contraire, pour trouver sa place convenable dans le monde, elle doit être soigneusement écartée de tout le contexte des objets d'usage ordinaires.",
+      "translatorNote": "La phrase stockée auparavant (« Pour trouver sa place convenable dans le monde, l'œuvre d'art doit être soigneusement écartée du contexte des objets d'usage ordinaires ») ne rendait que la seconde moitié ; elle est reprise ici et complétée par le début de la phrase.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "La relación adecuada con una obra de arte no…",
+      "text": "La relación adecuada con una obra de arte no consiste, desde luego, en usarla; al contrario, para que alcance su lugar propio en el mundo, hay que apartarla con cuidado de todo el contexto de los objetos de uso corriente.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "hannah-arendt",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "concepts": [
+    "art"
+  ],
+  "context": "Hannah Arendt, The Human Condition (University of Chicago Press, 1958), chapitre IV « Work », section 23 « The Permanence of the World and the Work of Art », p. 167 de la seconde édition (1998). Le livre a été écrit et publié d'abord en anglais.",
+  "sources": [
+    {
+      "label": "Article de HannahArendt.net citant le passage (The Human Condition, p. 167)",
+      "url": "https://www.hannaharendt.net/index.php/han/article/download/592/1012?inline=1"
+    },
+    {
+      "label": "Jared Henderson, « Work | The Human Condition, Chapter 4 » (cite le passage, p. 167)",
+      "url": "https://jaredhenderson.substack.com/p/work-the-human-condition-chapter"
+    }
+  ],
+  "published": "1958",
+  "added": "2026-08-29"
+}

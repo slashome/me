@@ -1,0 +1,16 @@
+{
+  "kind": "person",
+  "name": "Anonyme",
+  "lang": "fr",
+  "bio": "Agent conventionnel. Il porte ce qui est explicitement anonyme — un auteur qui a choisi de ne pas être nommé, un contributeur qui préfère ne pas l'être. À ne pas confondre avec un auteur INCONNU : dans ce cas l'item n'a simplement aucun crédit.",
+  "translations": {
+    "en": {
+      "bio": "A conventional agent. It carries what is explicitly anonymous — an author who chose not to be named, a contributor who prefers not to be. Not to be confused with an UNKNOWN author: in that case the item simply has no credit.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "bio": "Agente convencional. Lleva lo que es explícitamente anónimo: un autor que eligió no ser nombrado, un colaborador que prefiere no serlo. No confundir con un autor DESCONOCIDO: en ese caso el elemento simplemente no tiene crédito.",
+      "translatedBy": "claude"
+    }
+  }
+}

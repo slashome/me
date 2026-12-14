@@ -1,0 +1,14 @@
+{
+  "name": "Sens",
+  "lang": "fr",
+  "translations": {
+    "en": {
+      "name": "Meaning",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "name": "Sentido",
+      "translatedBy": "claude"
+    }
+  }
+}

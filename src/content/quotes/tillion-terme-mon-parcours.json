@@ -1,0 +1,26 @@
+{
+  "title": "Au terme de mon parcours je me rends…",
+  "lang": "fr",
+  "text": "Au terme de mon parcours je me rends compte combien l'homme est fragile et malléable. Rien n'est jamais acquis. Notre devoir de vigilance doit être absolu. Le mal peut revenir à tout moment, il couve partout et nous devons agir au moment où il est encore temps d'empêcher le pire.",
+  "translations": {
+    "en": {
+      "title": "At the end of my journey, I realise how…",
+      "text": "At the end of my journey, I realise how fragile and malleable man is. Nothing is ever won for good. Our duty of vigilance must be absolute. Evil can come back at any moment; it smoulders everywhere, and we must act while there is still time to prevent the worst.",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "Al final de mi recorrido me doy cuenta de lo…",
+      "text": "Al final de mi recorrido me doy cuenta de lo frágil y maleable que es el hombre. Nada está nunca ganado. Nuestro deber de vigilancia debe ser absoluto. El mal puede volver en cualquier momento, acecha en todas partes, y debemos actuar mientras aún hay tiempo de impedir lo peor.",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "germaine-tillion",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "added": "2026-08-29"
+}

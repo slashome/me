@@ -1,0 +1,14 @@
+{
+  "name": "Imagination",
+  "lang": "fr",
+  "translations": {
+    "en": {
+      "name": "Imagination",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "name": "Imaginación",
+      "translatedBy": "claude"
+    }
+  }
+}

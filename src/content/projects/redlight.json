@@ -1,0 +1,33 @@
+{
+  "name": "redlight",
+  "lang": "fr",
+  "description": "Daemon de sync USB multi-périphériques (macOS + Linux). Pas de cloud, pas d'app sur le téléphone, ça sync au branchement.",
+  "translations": {
+    "en": {
+      "description": "Multi-device USB sync daemon (macOS + Linux). No cloud, no app on the phone: it syncs when you plug it in.",
+      "tags": [
+        "sync",
+        "daemon",
+        "cloud-free"
+      ],
+      "translatedBy": "claude"
+    },
+    "es": {
+      "description": "Daemon de sincronización USB multidispositivo (macOS + Linux). Sin nube, sin app en el teléfono: sincroniza al conectarlo.",
+      "tags": [
+        "sincronización",
+        "daemon",
+        "sin nube"
+      ],
+      "translatedBy": "claude"
+    }
+  },
+  "status": "dormant",
+  "repo": "https://github.com/slashome/redlight",
+  "tags": [
+    "sync",
+    "daemon",
+    "sans cloud"
+  ],
+  "language": "Rust"
+}

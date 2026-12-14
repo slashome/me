@@ -1,0 +1,26 @@
+{
+  "title": "Ce n'est rien de mourir, c'est affreux de…",
+  "lang": "fr",
+  "text": "Ce n'est rien de\nmourir, c'est\naffreux de ne pas\nVivre",
+  "translations": {
+    "en": {
+      "title": "It is nothing to die; it is frightful not to Live",
+      "text": "It is nothing\nto die; it is\nfrightful not to\nLive",
+      "translatedBy": "claude"
+    },
+    "es": {
+      "title": "No es nada morir; es horrible no Vivir",
+      "text": "No es nada\nmorir; es\nhorrible no\nVivir",
+      "translatedBy": "claude"
+    }
+  },
+  "credits": [
+    {
+      "agent": "victor-hugo",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "added": "2026-08-29"
+}
