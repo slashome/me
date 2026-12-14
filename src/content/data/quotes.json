@@ -6,8 +6,14 @@
     "text": "The only thing necessary for the triumph of evil is that good men should do nothing.",
     "translations": {
       "fr": {
+        "title": "Pour triompher, le mal n’a besoin que de…",
         "text": "Pour triompher, le mal n’a besoin que de l’inaction des gens de bien",
         "translatorNote": "Version française usuelle, déjà présente dans la collection (traducteur inconnu) ; fidèle au sens, plus ramassée que l’anglais."
+      },
+      "es": {
+        "title": "Lo único necesario para el triunfo del mal es…",
+        "text": "Lo único necesario para el triunfo del mal es que los hombres buenos no hagan nada.",
+        "translatedBy": "claude"
       }
     },
     "credits": [
@@ -36,6 +42,18 @@
     "title": "La guerre, c'est le massacre de gens qui…",
     "lang": "fr",
     "text": "La guerre, c'est le massacre de gens qui ne se connaissent pas, au profit de gens qui se connaissent et ne se massacrent pas.",
+    "translations": {
+      "en": {
+        "title": "War is the massacre of people who do not know…",
+        "text": "War is the massacre of people who do not know each other, for the profit of people who know each other and do not massacre each other.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "La guerra es la masacre de gente que no se…",
+        "text": "La guerra es la masacre de gente que no se conoce, en provecho de gente que se conoce y no se masacra.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "paul-valery",
@@ -53,6 +71,18 @@
     "title": "Il n'existe que deux choses infinies, l'univers et…",
     "lang": "fr",
     "text": "Il n'existe que deux choses infinies, l'univers et la bêtise humaine... mais pour l'univers, je n'ai pas de certitude absolue.",
+    "translations": {
+      "en": {
+        "title": "Only two things are infinite, the universe…",
+        "text": "Only two things are infinite, the universe and human stupidity... and I am not absolutely sure about the universe.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Solo hay dos cosas infinitas, el universo y…",
+        "text": "Solo hay dos cosas infinitas, el universo y la estupidez humana... y del universo no tengo una certeza absoluta.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "albert-einstein",
@@ -80,8 +110,14 @@
     "text": "Criminals thrive on the indulgence of society’s understanding.",
     "translations": {
       "fr": {
+        "title": "C'est la permissivité de la société qui…",
         "text": "C'est la permissivité de la société qui incite les criminels à s'épanouir.",
         "translatorNote": "Version française déjà présente dans la collection ; origine (doublage ou sous-titres) non vérifiée. Plus libre que l’anglais, qui dit littéralement : « Les criminels prospèrent grâce à l’indulgence de la “compréhension” de la société »."
+      },
+      "es": {
+        "title": "Los criminales prosperan gracias a la…",
+        "text": "Los criminales prosperan gracias a la indulgencia de la comprensión de la sociedad.",
+        "translatedBy": "claude"
       }
     },
     "credits": [
@@ -109,6 +145,18 @@
     "title": "La mort de l'empathie humaine est l'un des…",
     "lang": "fr",
     "text": "La mort de l'empathie humaine est l'un des premiers signes et le plus révélateur d'une culture sur le point de sombrer dans la barbarie.",
+    "translations": {
+      "en": {
+        "title": "The death of human empathy is one of the…",
+        "text": "The death of human empathy is one of the earliest and most telling signs of a culture about to fall into barbarism.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "La muerte de la empatía humana es una de las…",
+        "text": "La muerte de la empatía humana es una de las primeras señales, y la más reveladora, de una cultura a punto de caer en la barbarie.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "hannah-arendt",
@@ -141,8 +189,14 @@
     "text": "The proper intercourse with a work of art is certainly not using it; on the contrary, it must be removed carefully from the whole context of ordinary use objects to attain its proper place in the world.",
     "translations": {
       "fr": {
+        "title": "Le rapport qui convient à une œuvre d'art…",
         "text": "Le rapport qui convient à une œuvre d'art n'est certainement pas de s'en servir ; au contraire, pour trouver sa place convenable dans le monde, elle doit être soigneusement écartée de tout le contexte des objets d'usage ordinaires.",
         "translatorNote": "La phrase stockée auparavant (« Pour trouver sa place convenable dans le monde, l'œuvre d'art doit être soigneusement écartée du contexte des objets d'usage ordinaires ») ne rendait que la seconde moitié ; elle est reprise ici et complétée par le début de la phrase.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "La relación adecuada con una obra de arte no…",
+        "text": "La relación adecuada con una obra de arte no consiste, desde luego, en usarla; al contrario, para que alcance su lugar propio en el mundo, hay que apartarla con cuidado de todo el contexto de los objetos de uso corriente.",
         "translatedBy": "claude"
       }
     },
@@ -177,8 +231,14 @@
     "text": "The crisis of authority in education is most closely connected with the crisis of tradition, that is with the crisis in our attitude toward the realm of the past.",
     "translations": {
       "fr": {
+        "title": "La crise de l'autorité dans l'éducation est…",
         "text": "La crise de l'autorité dans l'éducation est étroitement liée à la crise de la tradition, c'est-à-dire à la crise de notre attitude envers tout ce qui touche au passé.",
         "translatorNote": "Traduction française déjà stockée, fidèle à l'original ; édition d'origine non identifiée (probablement La Crise de la culture, Gallimard, d'après Between Past and Future)."
+      },
+      "es": {
+        "title": "La crisis de la autoridad en la educación…",
+        "text": "La crisis de la autoridad en la educación está estrechamente ligada a la crisis de la tradición, es decir, a la crisis de nuestra actitud hacia el ámbito del pasado.",
+        "translatedBy": "claude"
       }
     },
     "credits": [
@@ -208,8 +268,14 @@
     "text": "A cultivated person ought to be: one who knows how to choose his company among men, among things, among thoughts, in the present as well as in the past.",
     "translations": {
       "fr": {
+        "title": "Une personne cultivée devrait être…",
         "text": "Une personne cultivée devrait être : quelqu'un qui sait choisir ses compagnons parmi les hommes, les choses, les pensées, dans le présent comme dans le passé.",
         "translatorNote": "Traduction française déjà stockée, fidèle à l'original ; édition d'origine non identifiée."
+      },
+      "es": {
+        "title": "Una persona culta debería ser alguien que…",
+        "text": "Una persona culta debería ser alguien que sabe elegir su compañía entre los hombres, entre las cosas, entre los pensamientos, tanto en el presente como en el pasado.",
+        "translatedBy": "claude"
       }
     },
     "credits": [
@@ -233,6 +299,18 @@
     "title": "La guerre ne restaure pas les droits, elle…",
     "lang": "fr",
     "text": "La guerre ne restaure pas les droits, elle redéfinit les pouvoirs",
+    "translations": {
+      "en": {
+        "title": "War does not restore rights, it redefines powers",
+        "text": "War does not restore rights, it redefines powers.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "La guerra no restaura los derechos: redefine…",
+        "text": "La guerra no restaura los derechos: redefine los poderes.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "hannah-arendt",
@@ -251,8 +329,14 @@
     "text": "Lies are often much more plausible, more appealing to reason, than reality, since the liar has the great advantage of knowing beforehand what the audience wishes or expects to hear.",
     "translations": {
       "fr": {
+        "title": "Les mensonges sont souvent beaucoup plus…",
         "text": "Les mensonges sont souvent beaucoup plus plausibles, plus attrayants pour la raison que la réalité, puisque le menteur a le grand avantage de savoir à l'avance ce que le public souhaite ou s'attend à entendre.",
         "translatorNote": "Traduction française déjà stockée, fidèle à l'original ; édition d'origine non identifiée (le recueil français est Du mensonge à la violence)."
+      },
+      "es": {
+        "title": "Las mentiras resultan a menudo mucho más…",
+        "text": "Las mentiras resultan a menudo mucho más verosímiles, más atractivas para la razón, que la realidad, porque el mentiroso tiene la gran ventaja de saber de antemano lo que el público desea o espera oír.",
+        "translatedBy": "claude"
       }
     },
     "credits": [
@@ -283,8 +367,14 @@
     "text": "Total power can be achieved and safeguarded only in a world of conditioned reflexes, of marionettes without the slightest trace of spontaneity. Precisely because man's resources are so great, he can be fully dominated only when he becomes a specimen of the animal-species man.",
     "translations": {
       "fr": {
+        "title": "Le pouvoir total ne peut être achevé et…",
         "text": "Le pouvoir total ne peut être achevé et préservé que dans un monde de réflexes conditionnés, de marionettes ne présentant pas la moindre trace de spontanéité. C'est précisément parce que les ressources de l'homme sont si grandes qu'il ne peut être pleinement dominé qu'à condition de devenir un spécimen de l'espèce animale homme.",
         "translatorNote": "Reprend la traduction déjà stockée. Celle-ci omettait le début de la seconde phrase (« Precisely because man's resources are so great ») ; Claude l'a rétabli : à relire."
+      },
+      "es": {
+        "title": "El poder total solo puede lograrse y…",
+        "text": "El poder total solo puede lograrse y conservarse en un mundo de reflejos condicionados, de marionetas sin el menor rastro de espontaneidad. Precisamente porque los recursos del hombre son tan grandes, solo puede ser dominado por completo cuando se convierte en un ejemplar de la especie animal hombre.",
+        "translatedBy": "claude"
       }
     },
     "credits": [
@@ -311,8 +401,14 @@
     "text": "Exactly for the sake of what is new and revolutionary in every child, education must be conservative; it must preserve this newness and introduce it as a new thing into an old world, which, however revolutionary its actions may be, is always, from the standpoint of the next generation, superannuated and close to destruction.",
     "translations": {
       "fr": {
+        "title": "C'est justement pour préserver ce qui est…",
         "text": "C'est justement pour préserver ce qui est neuf et révolutionnaire dans chaque enfant que l'éducation doit être conservatrice, c'est-à-dire assurer ‘la continuité du monde’ : elle doit protéger cette nouveauté et l’introduire comme un ferment nouveau dans un monde déjà vieux.",
         "translatorNote": "Traduction française déjà stockée, mais infidèle : l'incise « c'est-à-dire assurer ‘la continuité du monde’ » n'existe pas dans l'original, « comme un ferment nouveau » remplace « as a new thing », et la fin de la phrase (un monde qui, si révolutionnaire soit-il, est toujours, du point de vue de la génération suivante, suranné et proche de sa ruine) est omise."
+      },
+      "es": {
+        "title": "Precisamente por lo que hay de nuevo y…",
+        "text": "Precisamente por lo que hay de nuevo y revolucionario en cada niño, la educación ha de ser conservadora: debe proteger esa novedad e introducirla como algo nuevo en un mundo viejo que, por revolucionarios que sean sus actos, es siempre, desde el punto de vista de la generación siguiente, anticuado y cercano a la ruina.",
+        "translatedBy": "claude"
       }
     },
     "credits": [
@@ -342,6 +438,18 @@
     "title": "Le secret, c’est l’amour. C’est à dire faire…",
     "lang": "fr",
     "text": "Le secret, c’est l’amour. C’est à dire faire ce qu’on aime. Celui qui veut faire ce qu’il aime, il se bat pour ça et pour s’en sortir. Il faut aimer ce qu’on fait. c’est que l’amour, il n’y a pas autre chose. Il n’y a pas de génie.",
+    "translations": {
+      "en": {
+        "title": "The secret is love. That is, doing what you…",
+        "text": "The secret is love. That is, doing what you love. Whoever wants to do what he loves fights for it, and to make it through. You have to love what you do. It's only love, there's nothing else. There's no such thing as genius.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "El secreto es el amor. Es decir, hacer lo que…",
+        "text": "El secreto es el amor. Es decir, hacer lo que uno ama. Quien quiere hacer lo que ama lucha por ello, y para salir adelante. Hay que amar lo que uno hace. Solo es el amor, no hay otra cosa. No existe el genio.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "dany-bill",
@@ -359,8 +467,14 @@
     "text": "Great minds discuss ideas; average minds discuss events; small minds discuss people.",
     "translations": {
       "fr": {
+        "title": "Les grands esprits discutent des idées, les…",
         "text": "Les grands esprits discutent des idées, les esprits moyens discutent des événements, les petits esprits discutent des gens.",
         "translatorNote": "Elle remplace la version stockée (« Les grands états d'esprit discutent des idées, les ordinaires discutent des événements et les petites personnes discutent »), qui était tronquée (le dernier complément manquait) et traduisait « minds » par « états d'esprit » et « small minds » par « petites personnes ».",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Las grandes mentes discuten ideas; las mentes…",
+        "text": "Las grandes mentes discuten ideas; las mentes promedio discuten sucesos; las mentes pequeñas discuten sobre personas.",
         "translatedBy": "claude"
       }
     },
@@ -386,6 +500,18 @@
     "title": "Je préfère les critiques sévères d'une personne intelligente…",
     "lang": "fr",
     "text": "Je préfère les critiques sévères d'une personne intelligente au soutien aveugle des masses",
+    "translations": {
+      "en": {
+        "title": "I prefer the harsh criticism of one…",
+        "text": "I prefer the harsh criticism of one intelligent person to the blind support of the masses.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Prefiero la crítica severa de una persona…",
+        "text": "Prefiero la crítica severa de una persona inteligente al apoyo ciego de las masas.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "johannes-kepler",
@@ -402,6 +528,18 @@
     "title": "Les temps difficiles créent des hommes forts, les…",
     "lang": "fr",
     "text": "Les temps difficiles créent des hommes forts, les hommes forts créent des moments bons, les bons moments créent des hommes faibles, les hommes faibles créent des temps difficiles",
+    "translations": {
+      "en": {
+        "title": "Hard times create strong men, strong men…",
+        "text": "Hard times create strong men, strong men create good times, good times create weak men, and weak men create hard times.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Los tiempos difíciles crean hombres fuertes…",
+        "text": "Los tiempos difíciles crean hombres fuertes, los hombres fuertes crean buenos tiempos, los buenos tiempos crean hombres débiles y los hombres débiles crean tiempos difíciles.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "herodote",
@@ -432,6 +570,18 @@
     "title": "Le mal qui est dans le monde vient…",
     "lang": "fr",
     "text": "Le mal qui est dans le monde vient presque toujours de l’ignorance, et la bonne volonté peut faire autant de dégâts que la méchanceté si elle n’est pas éclairée.",
+    "translations": {
+      "en": {
+        "title": "The evil that is in the world almost always…",
+        "text": "The evil that is in the world almost always comes of ignorance, and good intentions may do as much harm as malevolence if they lack understanding.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "El mal que existe en el mundo proviene casi…",
+        "text": "El mal que existe en el mundo proviene casi siempre de la ignorancia, y la buena voluntad, si no es esclarecida, puede causar tantos estragos como la maldad.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "albert-camus",
@@ -449,6 +599,18 @@
     "title": "Nous avons besoin d'un fil d’Ariane qui nous…",
     "lang": "fr",
     "text": "Nous avons besoin d'un fil d’Ariane qui nous permette de retrouver notre chemin dans ce dédale de préoccupations graves et complexes.",
+    "translations": {
+      "en": {
+        "title": "We need an Ariadne's thread to find our way…",
+        "text": "We need an Ariadne's thread to find our way through this maze of grave and complex concerns.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Necesitamos un hilo de Ariadna que nos…",
+        "text": "Necesitamos un hilo de Ariadna que nos permita encontrar el camino en este laberinto de preocupaciones graves y complejas.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "matthieu-ricard",
@@ -463,6 +625,18 @@
     "title": "Que la vie en vaut la peine",
     "lang": "fr",
     "text": "Que la vie en vaut la peine",
+    "translations": {
+      "en": {
+        "title": "That life is worth living",
+        "text": "That life is worth living",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Que la vida vale la pena",
+        "text": "Que la vida vale la pena",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "aragon",
@@ -498,6 +672,18 @@
     "title": "La premiere victime des guerres c’est la vérite",
     "lang": "fr",
     "text": "La première victime des guerres, c’est la vérité.",
+    "translations": {
+      "en": {
+        "title": "In war, truth is the first casualty",
+        "text": "In war, truth is the first casualty.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "La primera víctima de la guerra es la verdad",
+        "text": "La primera víctima de la guerra es la verdad.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "eschyle",
@@ -520,6 +706,18 @@
     "title": "Apprenez que tout flatteur, Vit aux dépens de…",
     "lang": "fr",
     "text": "Apprenez que tout flatteur,\nVit aux dépens de celui qui l'écoute.",
+    "translations": {
+      "en": {
+        "title": "Learn that every flatterer Lives at the…",
+        "text": "Learn that every flatterer\nLives at the expense of the one who listens to him.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Aprended que todo adulador vive a costa de…",
+        "text": "Aprended que todo adulador\nvive a costa de quien lo escucha.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "jean-de-la-fontaine",
@@ -534,6 +732,18 @@
     "title": "Le temps n'a pas d'importance, seule la vie…",
     "lang": "fr",
     "text": "Le temps n'a pas d'importance, seule la vie est importante.",
+    "translations": {
+      "en": {
+        "title": "Time is not important, only life is important",
+        "text": "Time is not important, only life is important.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "El tiempo no importa; solo la vida es importante",
+        "text": "El tiempo no importa; solo la vida es importante.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "luc-besson",
@@ -555,8 +765,14 @@
     "text": "You don’t need a formal conspiracy when interests converge. These people went to the same universities and fraternities, they’re on the same boards of directors, they’re on the same country clubs, they have like-interests. They don’t need to call a meeting; they know what is good for THEM, and they are getting it. And there used to be seven oil companies. There are now three. It will soon be two. The things that matter in this country have been reduced in choice: there are two political parties, there are a handful of insurance companies, there are six or seven information centers. But if you want a bagel there are 23 flavors because you have the ILLUSION, you have the ILLUSION of choice. You don’t get the real important choices. No freedom of choice.",
     "translations": {
       "fr": {
+        "title": "Pas besoin d’une conspiration en bonne et due…",
         "text": "Pas besoin d’une conspiration en bonne et due forme quand les intérêts convergent. Ces gens-là sont passés par les mêmes universités et les mêmes fraternités, ils siègent dans les mêmes conseils d’administration, ils fréquentent les mêmes country clubs, ils ont les mêmes intérêts. Ils n’ont pas besoin de se réunir : ils savent ce qui est bon pour EUX, et ils l’obtiennent. Avant, il y avait sept compagnies pétrolières. Il n’en reste que trois. Bientôt, il n’en restera que deux. Sur tout ce qui compte dans ce pays, le choix s’est réduit : il y a deux partis politiques, une poignée de compagnies d’assurance, six ou sept sources d’information. Mais si vous voulez un bagel, vous avez 23 parfums, parce qu’on vous donne l’ILLUSION, l’ILLUSION du choix. Les choix vraiment importants, vous ne les avez pas. Aucune liberté de choix.",
         "translatorNote": "« information centers » est rendu par « sources d’information » (Carlin parle des grands groupes de médias).",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "No hace falta una conspiración formal cuando…",
+        "text": "No hace falta una conspiración formal cuando los intereses convergen. Esta gente fue a las mismas universidades y a las mismas fraternidades, está en los mismos consejos de administración, en los mismos clubes de campo, tiene intereses parecidos. No necesitan convocar una reunión: saben lo que es bueno para ELLOS, y lo están consiguiendo. Antes había siete compañías petroleras. Ahora hay tres. Pronto habrá dos. Las cosas que importan en este país se han reducido en opciones: hay dos partidos políticos, un puñado de compañías de seguros, seis o siete centros de información. Pero si quieres un bagel, hay 23 sabores, porque tienes la ILUSIÓN, tienes la ILUSIÓN de elegir. Las elecciones de verdad importantes no las tienes. No hay libertad de elección.",
         "translatedBy": "claude"
       }
     },
@@ -588,6 +804,18 @@
     "title": "On m’a souvent posé cette question et je…",
     "lang": "fr",
     "text": "On m’a souvent posé cette question et je me la pose aussi. Quand j’y réfléchi bien, je suis optimiste parce que j’ai une grande foi en l’être humain et je crois qu’un jour les gens vont se révolter et prendre soin de la planète.",
+    "translations": {
+      "en": {
+        "title": "I have often been asked that question, and I…",
+        "text": "I have often been asked that question, and I ask it of myself too. When I really think it over, I am optimistic, because I have great faith in human beings, and I believe that one day people will rise up and take care of the planet.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Me han hecho a menudo esta pregunta, y yo…",
+        "text": "Me han hecho a menudo esta pregunta, y yo también me la hago. Cuando lo pienso bien, soy optimista, porque tengo una gran fe en el ser humano y creo que un día la gente se rebelará y cuidará del planeta.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "jacques-yves-cousteau",
@@ -607,6 +835,18 @@
     "title": "Notre philosophie c’est une philosophie",
     "lang": "fr",
     "text": "Notre philosophie c’est une philosophie.",
+    "translations": {
+      "en": {
+        "title": "Our philosophy is a philosophy",
+        "text": "Our philosophy is a philosophy.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Nuestra filosofía es una filosofía",
+        "text": "Nuestra filosofía es una filosofía.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "philippe-fragione",
@@ -628,8 +868,14 @@
     "text": "Give a man a gun and he can rob a bank, but give a man a bank, and he can rob the world.",
     "translations": {
       "fr": {
+        "title": "Donne une arme à un homme et il pourra…",
         "text": "Donne une arme à un homme et il pourra braquer une banque ; mais donne-lui une banque, et il pourra braquer le monde.",
         "translatorNote": "« braquer » est répété pour garder le parallélisme de « rob ».",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Dale un arma a un hombre y podrá robar un…",
+        "text": "Dale un arma a un hombre y podrá robar un banco; pero dale un banco y podrá robar el mundo.",
         "translatedBy": "claude"
       }
     },
@@ -659,6 +905,18 @@
     "title": "L’homme est fou, il adore un Dieu invisible…",
     "lang": "fr",
     "text": "L’homme est fou, il adore un Dieu invisible et détruit une nature visible, inconscient que la Nature qu’il détruit est le Dieu qu’il vénère.",
+    "translations": {
+      "en": {
+        "title": "Man is mad: he worships an invisible God and…",
+        "text": "Man is mad: he worships an invisible God and destroys a visible nature, unaware that the Nature he destroys is the God he venerates.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "El hombre está loco: adora a un Dios…",
+        "text": "El hombre está loco: adora a un Dios invisible y destruye una naturaleza visible, sin darse cuenta de que la Naturaleza que destruye es el Dios al que venera.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "hubert-reeves",
@@ -673,6 +931,18 @@
     "title": "Le mieux est le mortel ennemi du bien",
     "lang": "fr",
     "text": "Le mieux est le mortel ennemi du bien",
+    "translations": {
+      "en": {
+        "title": "The best is the mortal enemy of the good",
+        "text": "The best is the mortal enemy of the good.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Lo mejor es enemigo mortal de lo bueno",
+        "text": "Lo mejor es enemigo mortal de lo bueno.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "montesquieu",
@@ -689,7 +959,13 @@
     "text": "Roots so deep, head so high",
     "translations": {
       "fr": {
+        "title": "Les racines si profondes, la tête si haute",
         "text": "Les racines si profondes, la tête si haute",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Raíces tan hondas, cabeza tan alta",
+        "text": "Raíces tan hondas, cabeza tan alta",
         "translatedBy": "claude"
       }
     },
@@ -722,6 +998,18 @@
     "title": "Dans la vie rien est à craindre, tout…",
     "lang": "fr",
     "text": "Dans la vie rien est à craindre, tout est à comprendre",
+    "translations": {
+      "en": {
+        "title": "Nothing in life is to be feared, it is only…",
+        "text": "Nothing in life is to be feared, it is only to be understood.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "En la vida no hay nada que temer, solo hay…",
+        "text": "En la vida no hay nada que temer, solo hay que comprender.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "marie-curie",
@@ -753,7 +1041,13 @@
     "text": "Greatness is not a measure of how great you are but how great others came to be because of you.",
     "translations": {
       "fr": {
+        "title": "La grandeur ne se mesure pas à votre propre…",
         "text": "La grandeur ne se mesure pas à votre propre grandeur, mais à celle que d’autres ont atteinte grâce à vous.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "La grandeza no se mide por lo grande que…",
+        "text": "La grandeza no se mide por lo grande que eres, sino por lo grandes que han llegado a ser otros gracias a ti.",
         "translatedBy": "claude"
       }
     },
@@ -781,7 +1075,13 @@
     "text": "Fear is the greatest obstacle to learning. But fear is your best friend. Fear is like fire. If you learn to control it, you let it work for you. If you don’t learn to control it, it’ll destroy you and everything around you.",
     "translations": {
       "fr": {
+        "title": "La peur est le plus grand obstacle à…",
         "text": "La peur est le plus grand obstacle à l’apprentissage. Mais la peur est ta meilleure amie. La peur, c’est comme le feu. Si tu apprends à la maîtriser, tu la fais travailler pour toi. Si tu n’apprends pas à la maîtriser, elle te détruira, toi et tout ce qui t’entoure.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "El miedo es el mayor obstáculo para aprender…",
+        "text": "El miedo es el mayor obstáculo para aprender. Pero el miedo es tu mejor amigo. El miedo es como el fuego. Si aprendes a controlarlo, haces que trabaje para ti. Si no aprendes a controlarlo, te destruirá a ti y a todo lo que te rodea.",
         "translatedBy": "claude"
       }
     },
@@ -816,7 +1116,13 @@
     "text": "All religions, arts and sciences are branches of the same tree. All these aspirations are directed toward ennobling man's life, lifting it from the sphere of mere physical existence and leading the individual toward freedom.",
     "translations": {
       "fr": {
+        "title": "Toutes les religions, les arts et les…",
         "text": "Toutes les religions, les arts et les sciences sont les branches d'un même arbre. Toutes ces aspirations tendent à ennoblir la vie de l'homme, à l'élever au-dessus de la sphère de l'existence purement physique et à conduire l'individu vers la liberté.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Todas las religiones, las artes y las…",
+        "text": "Todas las religiones, las artes y las ciencias son ramas de un mismo árbol. Todas estas aspiraciones se orientan a ennoblecer la vida del hombre, a elevarla por encima de la esfera de la existencia meramente física y a conducir al individuo hacia la libertad.",
         "translatedBy": "claude"
       }
     },
@@ -842,6 +1148,18 @@
     "title": "L’échec c’est pas de ne pas réussir, l’échec…",
     "lang": "fr",
     "text": "L’échec c’est pas de ne pas réussir, l’échec c’est de ne pas entreprendre.",
+    "translations": {
+      "en": {
+        "title": "Failure is not failing to succeed; failure is…",
+        "text": "Failure is not failing to succeed; failure is not trying at all.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "El fracaso no es no lograrlo; el fracaso es…",
+        "text": "El fracaso no es no lograrlo; el fracaso es no intentarlo.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "francis-ngannou",
@@ -873,8 +1191,14 @@
     "text": "There’s not a fight on Earth that I have zero chance. That element of zero chance doesn’t exist.",
     "translations": {
       "fr": {
+        "title": "Zéro chance, ça n’existe pas",
         "text": "Zéro chance, ça n’existe pas",
         "translatorNote": "Version française condensée déjà présente dans la collection (« ca » corrigé en « ça ») ; elle ne garde que la seconde phrase. Traduction complète : « Il n’existe pas un combat sur Terre où j’aurais zéro chance. Cette notion de zéro chance n’existe pas. »"
+      },
+      "es": {
+        "title": "No hay una pelea en la Tierra en la que yo…",
+        "text": "No hay una pelea en la Tierra en la que yo tenga cero posibilidades. Eso de cero posibilidades no existe.",
+        "translatedBy": "claude"
       }
     },
     "credits": [
@@ -905,7 +1229,13 @@
     "text": "Everybody has plans until they get hit for the first time.",
     "translations": {
       "fr": {
+        "title": "Tout le monde a des plans, jusqu’à ce qu’il…",
         "text": "Tout le monde a des plans, jusqu’à ce qu’il prenne le premier coup.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Todo el mundo tiene un plan hasta que recibe…",
+        "text": "Todo el mundo tiene un plan hasta que recibe el primer golpe.",
         "translatedBy": "claude"
       }
     },
@@ -931,6 +1261,18 @@
     "title": "La solution à nos problèmes c’est pas du…",
     "lang": "fr",
     "text": "La solution à nos problèmes c’est pas du tout de rêver d’infini, la solution elle est dans nos cervelles, il faut arriver à trouver de l’espoir et du bonheur avec des limites.",
+    "translations": {
+      "en": {
+        "title": "The solution to our problems is not dreaming…",
+        "text": "The solution to our problems is not dreaming of the infinite at all. The solution is in our heads: we have to manage to find hope and happiness within limits.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "La solución a nuestros problemas no es en…",
+        "text": "La solución a nuestros problemas no es en absoluto soñar con el infinito; la solución está en nuestras cabezas: hay que lograr encontrar esperanza y felicidad dentro de unos límites.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "jean-de-la-fontaine",
@@ -953,8 +1295,14 @@
     "text": "What Des-Cartes did was a good step. You have added much several ways, & especially in taking the colours of thin plates into philosophical consideration. If I have seen further it is by standing on the sholders of Giants.",
     "translations": {
       "fr": {
+        "title": "Ce qu’a fait Descartes était un pas…",
         "text": "Ce qu’a fait Descartes était un pas important. Vous y avez beaucoup ajouté, de plusieurs façons, et en particulier en soumettant à l’examen philosophique les couleurs des lames minces. Si j’ai vu plus loin, c’est en me tenant sur les épaules de géants.",
         "translatorNote": "« philosophical » renvoie à la philosophie naturelle, c’est-à-dire à la science ; « thin plates » désigne les lames minces (films transparents) étudiées par Hooke.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Lo que hizo Descartes fue un buen paso. Vos…",
+        "text": "Lo que hizo Descartes fue un buen paso. Vos habéis añadido mucho de varias maneras, y en especial al someter a consideración filosófica los colores de las láminas delgadas. Si he visto más lejos, es por estar subido a hombros de gigantes.",
         "translatedBy": "claude"
       }
     },
@@ -984,6 +1332,18 @@
     "title": "Je crois à la beauté du monde, de…",
     "lang": "fr",
     "text": "Je crois à la beauté du monde, de la nature, à la beauté des machines et je pense que si je suis là, c'est bien pour transformer le devenir en avenir et qu'il y a une voie. Je la connais peut-être pas mais elle existe forcément quelque part. C'est ma responsabilité, et c'est la mienne comme celle de chacun.",
+    "translations": {
+      "en": {
+        "title": "I believe in the beauty of the world, of…",
+        "text": "I believe in the beauty of the world, of nature, in the beauty of machines, and I think that if I am here, it is precisely to turn becoming into a future, and that there is a way. Perhaps I do not know it, but it must exist somewhere. It is my responsibility, mine as it is everyone's.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Creo en la belleza del mundo, de la…",
+        "text": "Creo en la belleza del mundo, de la naturaleza, en la belleza de las máquinas, y pienso que si estoy aquí es precisamente para transformar el devenir en porvenir, y que hay un camino. Tal vez no lo conozca, pero tiene que existir en alguna parte. Es mi responsabilidad, la mía como la de cada uno.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "bernard-stiegler",
@@ -1000,8 +1360,14 @@
     "text": "Divided we are weak; united, Africa could become one of the greatest forces for good in the world.",
     "translations": {
       "fr": {
+        "title": "Divisés nous sommes faibles. Unie, l’Afrique…",
         "text": "Divisés nous sommes faibles. Unie, l’Afrique pourrait devenir, et pour de bon, l’une des plus grandes forces de monde. Dirigée pour le bien de toute l’Humanité.",
         "translatorNote": "Version française déjà présente dans la collection ; elle s’écarte de l’original : « forces for good in the world » (« forces du bien dans le monde ») y est éclaté en « et pour de bon » et en une phrase ajoutée (« Dirigée pour le bien de toute l’Humanité »), absente de l’anglais. Traduction fidèle : « Divisés, nous sommes faibles ; unie, l’Afrique pourrait devenir l’une des plus grandes forces du bien dans le monde. »"
+      },
+      "es": {
+        "title": "Divididos somos débiles; unida, África podría…",
+        "text": "Divididos somos débiles; unida, África podría convertirse en una de las mayores fuerzas del bien en el mundo.",
+        "translatedBy": "claude"
       }
     },
     "credits": [
@@ -1032,8 +1398,19 @@
     "text": "L'humanité, qui jadis avec Homère avait été objet de contemplation pour les dieux olympiens, l'est maintenant devenue pour elle-même. Son aliénation d'elle-même par elle-même a atteint ce degré qui lui fait vivre sa propre destruction comme une sensation esthétique de tout premier ordre.",
     "translations": {
       "de": {
+        "title": "Ihre Selbstentfremdung hat jenen Grad…",
         "text": "Ihre Selbstentfremdung hat jenen Grad erreicht, der sie ihre eigene Vernichtung als ästhetischen Genuß ersten Ranges erleben läßt.",
         "translatorNote": "Texte allemand de Benjamin lui-même, dans la version de l'essai publiée en 1955 (cité d'après l'édition Suhrkamp de 2003). Ce n'est pas une traduction du français : c'est la version écrite par l'auteur, qui ne reprend que la seconde phrase."
+      },
+      "en": {
+        "title": "Mankind, which in Homer's time was an object…",
+        "text": "Mankind, which in Homer's time was an object of contemplation for the Olympian gods, now is one for itself. Its self-alienation has reached such a degree that it can experience its own destruction as an aesthetic pleasure of the first order.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "La humanidad, que antaño, en Homero, era…",
+        "text": "La humanidad, que antaño, en Homero, era objeto de contemplación para los dioses olímpicos, se ha convertido ahora en objeto de contemplación para sí misma. Su autoalienación ha alcanzado un grado que le permite vivir su propia destrucción como un goce estético de primer orden.",
+        "translatedBy": "claude"
       }
     },
     "credits": [
@@ -1062,6 +1439,18 @@
     "title": "La démocratie ce n’est pas la loi de…",
     "lang": "fr",
     "text": "La démocratie ce n’est pas la loi de la majorité mais la protection de la minorité.",
+    "translations": {
+      "en": {
+        "title": "Democracy is not the law of the majority but…",
+        "text": "Democracy is not the law of the majority but the protection of the minority.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "La democracia no es la ley de la mayoría…",
+        "text": "La democracia no es la ley de la mayoría, sino la protección de la minoría.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "albert-camus",
@@ -1076,6 +1465,18 @@
     "title": "Le détachement ne signifie pas que vous ne…",
     "lang": "fr",
     "text": "Le détachement ne signifie pas que vous ne devez rien posséder. Mais que rien ne doit vous posséder.",
+    "translations": {
+      "en": {
+        "title": "Detachment is not that you should own…",
+        "text": "Detachment is not that you should own nothing, but that nothing should own you.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "El desapego no significa que no debas poseer…",
+        "text": "El desapego no significa que no debas poseer nada, sino que nada debe poseerte.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "ali-ibn-abi-talib",
@@ -1100,8 +1501,14 @@
     "text": "All those moments will be lost in time, like tears in rain. Time to die.",
     "translations": {
       "fr": {
+        "title": "Tous ces moments se perdront dans l’oubli…",
         "text": "Tous ces moments se perdront dans l’oubli, comme les larmes dans la pluie. Il est temps de mourir.",
         "translatorNote": "Traduction de travail, proche de la version française du film. L'original de référence est l'anglais : c'est la langue du film."
+      },
+      "es": {
+        "title": "Todos esos momentos se perderán en el tiempo…",
+        "text": "Todos esos momentos se perderán en el tiempo, como lágrimas en la lluvia. Es hora de morir.",
+        "translatedBy": "claude"
       }
     },
     "credits": [
@@ -1128,7 +1535,13 @@
     "text": "A hundred times every day I remind myself that my inner and outer life are based on the labors of other men, living and dead, and that I must exert myself in order to give in the same measure as I have received and am still receiving.",
     "translations": {
       "fr": {
+        "title": "Cent fois par jour, je me rappelle que ma vie…",
         "text": "Cent fois par jour, je me rappelle que ma vie intérieure et extérieure repose sur le travail d'autres hommes, vivants et morts, et que je dois m'efforcer de donner dans la même mesure que j'ai reçu et que je reçois encore.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Cien veces al día me recuerdo que mi vida…",
+        "text": "Cien veces al día me recuerdo que mi vida interior y exterior se basa en el trabajo de otros hombres, vivos y muertos, y que debo esforzarme para dar en la misma medida en que he recibido y sigo recibiendo.",
         "translatedBy": "claude"
       }
     },
@@ -1154,6 +1567,18 @@
     "title": "Nous ne devenons pas lumineux en regardant la…",
     "lang": "fr",
     "text": "Nous ne devenons pas lumineux en regardant la lumière mais nous le devenons en traversant nos propres ténèbres.",
+    "translations": {
+      "en": {
+        "title": "We do not become luminous by looking at the…",
+        "text": "We do not become luminous by looking at the light, but by passing through our own darkness.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "No nos volvemos luminosos mirando la luz…",
+        "text": "No nos volvemos luminosos mirando la luz, sino atravesando nuestras propias tinieblas.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "carl-gustav-jung",
@@ -1178,7 +1603,13 @@
     "text": "You will continue to suffer if you have an emotional reaction to everything that is said to you. True power is sitting back and observing everything with logic. If words control you that means everyone else can control you. Breathe and allow things to pass.",
     "translations": {
       "fr": {
+        "title": "Tu continueras à souffrir tant que tu…",
         "text": "Tu continueras à souffrir tant que tu réagiras émotionnellement à tout ce qu’on te dit. Le vrai pouvoir, c’est de prendre du recul et de tout observer avec logique. Si les mots te contrôlent, alors n’importe qui peut te contrôler. Respire, et laisse passer les choses.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Seguirás sufriendo mientras reacciones…",
+        "text": "Seguirás sufriendo mientras reacciones emocionalmente a todo lo que te dicen. El verdadero poder es tomar distancia y observarlo todo con lógica. Si las palabras te controlan, cualquiera puede controlarte. Respira y deja que las cosas pasen.",
         "translatedBy": "claude"
       }
     },
@@ -1197,6 +1628,18 @@
     "title": "Il faut mettre la société au service de…",
     "lang": "fr",
     "text": "Il faut mettre la société au service de l’école et pas l’école au service de la société",
+    "translations": {
+      "en": {
+        "title": "Society must be put at the service of the…",
+        "text": "Society must be put at the service of the school, not the school at the service of society.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Hay que poner la sociedad al servicio de la…",
+        "text": "Hay que poner la sociedad al servicio de la escuela, y no la escuela al servicio de la sociedad.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "albert-jacquard",
@@ -1214,6 +1657,18 @@
     "title": "Quand on pense... Qu'il suffirait que les gens…",
     "lang": "fr",
     "text": "Quand on pense... Qu'il suffirait que les gens ne les achètent plus pour que ça se vende pas !",
+    "translations": {
+      "en": {
+        "title": "And to think... all it would take is for…",
+        "text": "And to think... all it would take is for people to stop buying them, and they wouldn't sell!",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Y pensar... ¡que bastaría con que la gente…",
+        "text": "Y pensar... ¡que bastaría con que la gente dejara de comprarlas para que no se vendieran!",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "coluche",
@@ -1230,8 +1685,14 @@
     "text": "My life is my message",
     "translations": {
       "fr": {
+        "title": "Ma vie est mon message",
         "text": "Ma vie est mon message.",
         "translatorNote": "« vani » (bengali) signifie aussi « parole » : « Ma vie est ma parole » serait une autre lecture.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Mi vida es mi mensaje",
+        "text": "Mi vida es mi mensaje.",
         "translatedBy": "claude"
       }
     },
@@ -1260,6 +1721,18 @@
     "title": "Le droit individuel au suicide, cela se discute…",
     "lang": "fr",
     "text": "Le droit individuel au suicide, cela se discute, le droit au suicide de l’humanité, cela ne se discute pas.",
+    "translations": {
+      "en": {
+        "title": "The individual's right to suicide is open to…",
+        "text": "The individual's right to suicide is open to debate; mankind's right to suicide is not.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "El derecho individual al suicidio se puede…",
+        "text": "El derecho individual al suicidio se puede discutir; el derecho de la humanidad al suicidio no se discute.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "hans-jonas",
@@ -1275,6 +1748,18 @@
     "title": "La chose du monde la plus partagée aujourd’hui…",
     "lang": "fr",
     "text": "La chose du monde la plus partagée aujourd’hui c’est la bêtise, parce que la révolution conservatrice à organisê la domination, la bêtise systémique.",
+    "translations": {
+      "en": {
+        "title": "The most widely shared thing in the world…",
+        "text": "The most widely shared thing in the world today is stupidity, because the conservative revolution organised domination: systemic stupidity.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Lo más compartido del mundo hoy es la…",
+        "text": "Lo más compartido del mundo hoy es la estupidez, porque la revolución conservadora organizó la dominación: la estupidez sistémica.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "bernard-stiegler",
@@ -1291,6 +1776,18 @@
     "title": "C’est bien connu, surtout des économistes du 20e…",
     "lang": "fr",
     "text": "C’est bien connu, surtout des économistes du 20e siecle, le capitalisme, consumériste en particulier, c’est emparé c’est une economie de l’attention et cette economie de l’attention et bien en quoi elle consiste, elle consiste à capter l’attention et à la détruire, typiquement Patrice Lelait l’énoncé archi connu maintenant du “Temps de cerveau disponible”. L’attention c’est quelque chose qui se construit, qui se bâtit à travers l’éducation, l’éducation par la famille, par toutes les structures que décrit très bien Emmanuel Todd d’ailleurs, et cette construction attentionelle, elle a été abandonnée, alors d’abord elle a été menacée au début du consumérisme il y a pratiquement un siècle mais à partir de la révolution conservatrice elle a été littéralement abandonnée parce que la révolution conservatrice dit LA SEULE CHOSE QUI COMPTE C’EST LE MARCHÉ donc y’a plus besoin de sphère publique or c’est cette sphère publique qui prend en cette construction de l’attention.",
+    "translations": {
+      "en": {
+        "title": "It is well known, above all to the economists…",
+        "text": "It is well known, above all to the economists of the 20th century: capitalism, consumerist capitalism in particular, has become an economy of attention. And what does this economy of attention consist in? It consists in capturing attention and destroying it; typically, Patrick Le Lay's now notorious phrase, “available brain time”. Attention is something that is built, that is constructed through education, education by the family and by all the structures that Emmanuel Todd describes so well, by the way. And this construction of attention has been abandoned. First it was threatened, at the beginning of consumerism, almost a century ago, but from the conservative revolution onwards it was literally abandoned, because the conservative revolution says THE ONLY THING THAT MATTERS IS THE MARKET, so there is no longer any need for a public sphere. Yet it is this public sphere that takes charge of the construction of attention.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Es bien sabido, sobre todo por los…",
+        "text": "Es bien sabido, sobre todo por los economistas del siglo XX: el capitalismo, en particular el consumista, se ha convertido en una economía de la atención. ¿Y en qué consiste esa economía de la atención? Consiste en captar la atención y destruirla; típicamente, la frase de Patrick Le Lay, archiconocida ya, del “tiempo de cerebro disponible”. La atención es algo que se construye, que se edifica a través de la educación, la educación por la familia, por todas las estructuras que, por cierto, describe muy bien Emmanuel Todd. Y esa construcción de la atención ha sido abandonada. Primero fue amenazada, al comienzo del consumismo, hace casi un siglo, pero a partir de la revolución conservadora fue literalmente abandonada, porque la revolución conservadora dice LO ÚNICO QUE CUENTA ES EL MERCADO, así que ya no hace falta una esfera pública. Y sin embargo es esa esfera pública la que se encarga de construir la atención.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "bernard-stiegler",
@@ -1307,8 +1804,14 @@
     "text": "The only way is to understand the living",
     "translations": {
       "fr": {
+        "title": "Le seul moyen, c’est de comprendre le vivant",
         "text": "Le seul moyen, c’est de comprendre le vivant",
         "translatorNote": "« the living » est rendu par « le vivant », dans le sens écologique cher à Gojira, plutôt que « les vivants ».",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "El único camino es comprender lo vivo",
+        "text": "El único camino es comprender lo vivo",
         "translatedBy": "claude"
       }
     },
@@ -1344,6 +1847,18 @@
     "title": "Au terme de mon parcours je me rends…",
     "lang": "fr",
     "text": "Au terme de mon parcours je me rends compte combien l'homme est fragile et malléable. Rien n'est jamais acquis. Notre devoir de vigilance doit être absolu. Le mal peut revenir à tout moment, il couve partout et nous devons agir au moment où il est encore temps d'empêcher le pire.",
+    "translations": {
+      "en": {
+        "title": "At the end of my journey, I realise how…",
+        "text": "At the end of my journey, I realise how fragile and malleable man is. Nothing is ever won for good. Our duty of vigilance must be absolute. Evil can come back at any moment; it smoulders everywhere, and we must act while there is still time to prevent the worst.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Al final de mi recorrido me doy cuenta de lo…",
+        "text": "Al final de mi recorrido me doy cuenta de lo frágil y maleable que es el hombre. Nada está nunca ganado. Nuestro deber de vigilancia debe ser absoluto. El mal puede volver en cualquier momento, acecha en todas partes, y debemos actuar mientras aún hay tiempo de impedir lo peor.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "germaine-tillion",
@@ -1358,6 +1873,18 @@
     "title": "La douleur est obligatoire, la souffrance est optionnelle",
     "lang": "fr",
     "text": "La douleur est obligatoire, la souffrance est optionnelle",
+    "translations": {
+      "en": {
+        "title": "Pain is inevitable. Suffering is optional",
+        "text": "Pain is inevitable. Suffering is optional.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "El dolor es inevitable; el sufrimiento es…",
+        "text": "El dolor es inevitable; el sufrimiento es opcional.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "haruki-murakami",
@@ -1386,8 +1913,14 @@
     "text": "The function of Reason is to promote the art of life.",
     "translations": {
       "fr": {
+        "title": "La fonction de la Raison est de promouvoir…",
         "text": "La fonction de la Raison est de promouvoir l’art de vivre.",
         "translatorNote": "Le texte stocké (« La fonction de la raison ») n’était que le début de la phrase, qui est aussi le titre du livre. Une traduction française publiée existe (La Fonction de la raison, trad. Philippe Devaux, Payot), non consultée.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "La función de la Razón es promover el arte de…",
+        "text": "La función de la Razón es promover el arte de vivir.",
         "translatedBy": "claude"
       }
     },
@@ -1413,6 +1946,18 @@
     "title": "Quand l’injuste devient loi, la résistance est un…",
     "lang": "fr",
     "text": "Quand l’injuste devient loi, la résistance est un devoir",
+    "translations": {
+      "en": {
+        "title": "When injustice becomes law, resistance…",
+        "text": "When injustice becomes law, resistance becomes duty.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Cuando la injusticia se convierte en ley, la…",
+        "text": "Cuando la injusticia se convierte en ley, la resistencia es un deber.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "thomas-jefferson",
@@ -1443,6 +1988,18 @@
     "title": "Plus on essaie de rentrer dans le moule…",
     "lang": "fr",
     "text": "Plus on essaie de rentrer dans le moule, plus on ressemble à une tarte.",
+    "translations": {
+      "en": {
+        "title": "The harder you try to fit the mould, the more…",
+        "text": "The harder you try to fit the mould, the more you end up looking like a pie.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Cuanto más intentas encajar en el molde, más…",
+        "text": "Cuanto más intentas encajar en el molde, más acabas pareciendo un pastel.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "anonyme",
@@ -1460,12 +2017,23 @@
     "text": "Superstitiosi, qui vitia exprobrare magis quam virtutes docere norunt, et qui homines non Ratione ducere, sed Metu ita continere student, ut malum potius fugiant quam virtutes ament, nil aliud intendunt, quam ut reliqui æque ac ipsi fiant miseri; et ideo non mirum, si plerumque molesti et odiosi sint hominibus.",
     "translations": {
       "fr": {
+        "title": "Il vaut mieux enseigner les vertus que…",
         "text": "Il vaut mieux enseigner les vertus que condamner les vices.",
         "translatorNote": "Ce n'est pas une traduction mais une maxime tirée du passage : Spinoza ne formule pas de précepte, il décrit les superstitieux qui « savent flétrir les vices plutôt qu'enseigner les vertus ». Traduction publiée d'Appuhn (1913) : « Les superstitieux qui savent flétrir les vices plutôt qu'enseigner les vertus, et qui, cherchant non à conduire les hommes par la Raison mais à les contenir par la Crainte, leur font fuir le mal sans aimer les vertus, ne tendent à rien d'autre qu'à rendre les autres aussi misérables qu'eux-mêmes ; il n'est donc pas étonnant qu'ils soient le plus souvent insupportables et odieux aux hommes. »",
         "source": {
           "label": "Comparer : Éthique, trad. Appuhn (1913), IVe partie, scolie de la prop. 63 — Wikisource",
           "url": "https://fr.wikisource.org/wiki/%C3%89thique_(Appuhn,_1913)/Quatri%C3%A8me_partie_:_De_la_servitude_de_l%E2%80%99homme"
         }
+      },
+      "en": {
+        "title": "Superstitious persons, who know better how to…",
+        "text": "Superstitious persons, who know better how to rail at vice than how to teach virtue, and who strive not to guide men by reason, but so to restrain them by fear that they may rather escape evil than love virtue, have no other aim but to make others as wretched as themselves; wherefore it is nothing wonderful if they be generally troublesome and odious to their fellow-men.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Los supersticiosos, que saben reprochar los…",
+        "text": "Los supersticiosos, que saben reprochar los vicios mejor que enseñar las virtudes, y que no procuran guiar a los hombres por la razón, sino contenerlos por el miedo de manera que huyan del mal antes que amar las virtudes, no pretenden otra cosa que hacer a los demás tan desgraciados como ellos mismos; por eso no es de extrañar que sean, por lo general, molestos y odiosos para los hombres.",
+        "translatedBy": "claude"
       }
     },
     "credits": [
@@ -1497,12 +2065,23 @@
     "text": "Homo liber de nulla re minus quam de morte cogitat; et ejus sapientia non mortis, sed vitæ meditatio est.",
     "translations": {
       "fr": {
+        "title": "L'homme libre pense à la mort moins qu'à…",
         "text": "L'homme libre pense à la mort moins qu'à toute autre chose ; sa sagesse est une méditation non pas sur la mort mais sur la vie.",
         "translatorNote": "Traduction déjà présente dans la collection, d'origine non identifiée, fidèle au latin. Traduction publiée d'Appuhn (1913) : « Un homme libre ne pense à aucune chose moins qu'à la mort ; et sa sagesse est une méditation non de la mort mais de la vie. »",
         "source": {
           "label": "Comparer : Éthique, trad. Appuhn (1913), IVe partie, prop. 67 — Wikisource",
           "url": "https://fr.wikisource.org/wiki/%C3%89thique_(Appuhn,_1913)/Quatri%C3%A8me_partie_:_De_la_servitude_de_l%E2%80%99homme"
         }
+      },
+      "en": {
+        "title": "A free man thinks of nothing less than of…",
+        "text": "A free man thinks of nothing less than of death, and his wisdom is a meditation not of death but of life.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "El hombre libre en nada piensa menos que en…",
+        "text": "El hombre libre en nada piensa menos que en la muerte, y su sabiduría no es una meditación de la muerte, sino de la vida.",
+        "translatedBy": "claude"
       }
     },
     "credits": [
@@ -1536,8 +2115,14 @@
     "text": "Desire, to know why, and how, Curiosity; such as is in no living creature but Man: so that Man is distinguished, not onely by his Reason; but also by this singular Passion from other Animals; in whom the appetite of food, and other pleasures of Sense, by prædominance, take away the care of knowing causes; which is a Lust of the mind, that by a perseverance of delight in the continuall and indefatigable generation of Knowledge, exceedeth the short vehemence of any carnall Pleasure.",
     "translations": {
       "fr": {
+        "title": "Le désir de savoir pourquoi et comment : la…",
         "text": "Le désir de savoir pourquoi et comment : la CURIOSITÉ. On ne la trouve chez aucune créature vivante, sauf chez l’homme ; si bien que l’homme se distingue des autres animaux non seulement par sa raison, mais aussi par cette passion singulière. Chez eux, l’appétit de nourriture et des autres plaisirs des sens, par sa prédominance, ôte le souci de connaître les causes. La curiosité est une concupiscence de l’esprit qui, par la persistance du plaisir pris à engendrer sans relâche et sans lassitude de la connaissance, l’emporte sur la brève véhémence de tout plaisir charnel.",
         "translatorNote": "« Lust » est rendu par « concupiscence », comme dans l’article de M. A. Soubbotnik (Filozofski vestnik, 2003) ; la longue phrase de Hobbes est découpée en trois. Des traductions publiées existent (Tricaud, Sirey 1971 ; Folliot, Les Classiques des sciences sociales) mais n’ont pas pu être consultées.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "El deseo de saber por qué y cómo: la…",
+        "text": "El deseo de saber por qué y cómo: la CURIOSIDAD. No se halla en ninguna criatura viviente salvo en el hombre, de modo que el hombre se distingue de los demás animales no solo por su razón, sino también por esta pasión singular. En ellos, el apetito de alimento y de los demás placeres de los sentidos, por su predominio, quita el cuidado de conocer las causas. La curiosidad es una concupiscencia del espíritu que, por la perseverancia del deleite en la continua e incansable generación de conocimiento, excede la breve vehemencia de cualquier placer carnal.",
         "translatedBy": "claude"
       }
     },
@@ -1567,6 +2152,18 @@
     "title": "Des chefs de guerre, il y en a…",
     "lang": "fr",
     "text": "Des chefs de guerre, il y en a de toutes sortes. Des bons, des mauvais, des pleines cagettes, il y en a. Mais une fois de temps en temps, il en sort un. Exceptionnel. Un héros. Une légende. Des chefs comme ça, il n’y en a presque jamais. Mais tu sais ce qu’ils ont tous en commun ? Tu sais ce que c’est, leur pouvoir secret ? Ils ne se battent que pour la dignité des faibles.",
+    "translations": {
+      "en": {
+        "title": "Warlords come in all kinds. Good ones, bad…",
+        "text": "Warlords come in all kinds. Good ones, bad ones, crates full of them. But every once in a while, one comes along. Exceptional. A hero. A legend. Leaders like that, there are almost never any. But do you know what they all have in common? Do you know what it is, their secret power? They only ever fight for the dignity of the weak.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Jefes de guerra los hay de todas clases…",
+        "text": "Jefes de guerra los hay de todas clases. Buenos, malos, a cajones los hay. Pero de vez en cuando sale uno. Excepcional. Un héroe. Una leyenda. Jefes así no hay casi nunca. Pero ¿sabes qué tienen todos en común? ¿Sabes cuál es su poder secreto? Solo luchan por la dignidad de los débiles.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "alexandre-astier",
@@ -1610,8 +2207,14 @@
     "text": "There are three kinds of lies: lies, damned lies, and statistics.",
     "translations": {
       "fr": {
+        "title": "Il y a trois sortes de mensonges : les…",
         "text": "Il y a trois sortes de mensonges : les mensonges, les sacrés mensonges et les statistiques.",
         "translatorNote": "Version française déjà présente dans la collection ; fidèle (« damned » rendu par « sacrés »)."
+      },
+      "es": {
+        "title": "Hay tres clases de mentiras: las mentiras…",
+        "text": "Hay tres clases de mentiras: las mentiras, las malditas mentiras y las estadísticas.",
+        "translatedBy": "claude"
       }
     },
     "credits": [
@@ -1637,6 +2240,18 @@
     "title": "La réduction de l'univers à un seul être…",
     "lang": "fr",
     "text": "La réduction de l'univers à un seul être, la dilatation d'un seul être jusqu'à Dieu, voilà l'amour.",
+    "translations": {
+      "en": {
+        "title": "The reduction of the universe to a single…",
+        "text": "The reduction of the universe to a single being, the expansion of a single being even to God, that is love.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "La reducción del universo a un solo ser, la…",
+        "text": "La reducción del universo a un solo ser, la dilatación de un solo ser hasta Dios: eso es el amor.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "victor-hugo",
@@ -1651,6 +2266,18 @@
     "title": "Un homme qui serait seul dans l'univers n'aurait…",
     "lang": "fr",
     "text": "Un homme qui serait seul dans l'univers n'aurait aucun droit, mais seulement des obligations.",
+    "translations": {
+      "en": {
+        "title": "A man who was alone in the universe would…",
+        "text": "A man who was alone in the universe would have no rights, but only obligations.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Un hombre que estuviera solo en el universo…",
+        "text": "Un hombre que estuviera solo en el universo no tendría ningún derecho, sino solo obligaciones.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "simone-weil",
@@ -1665,6 +2292,18 @@
     "title": "Là où il y a de la lumière…",
     "lang": "fr",
     "text": "Là où il y a de la lumière, il y a nécessairement de l’ombre, là où il y a de l’ombre, il y a nécessairement de la lumière.",
+    "translations": {
+      "en": {
+        "title": "Where there is light, there must be shadow…",
+        "text": "Where there is light, there must be shadow, and where there is shadow, there must be light.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Donde hay luz, hay necesariamente sombra…",
+        "text": "Donde hay luz, hay necesariamente sombra; donde hay sombra, hay necesariamente luz.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "haruki-murakami",
@@ -1682,8 +2321,14 @@
     "text": "I sincerely believe that banking institutions are more dangerous to our liberties than standing armies. The issuing power should be taken from the banks and restored to the people to whom it properly belongs.",
     "translations": {
       "fr": {
+        "title": "Je crois sincèrement que les institutions…",
         "text": "Je crois sincèrement que les institutions bancaires sont plus dangereuses pour nos libertés que les armées permanentes. Le pouvoir d’émission devrait être retiré aux banques et rendu au peuple, à qui il appartient légitimement.",
         "translatorNote": "« issuing power » : le pouvoir d’émettre la monnaie.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Creo sinceramente que las instituciones…",
+        "text": "Creo sinceramente que las instituciones bancarias son más peligrosas para nuestras libertades que los ejércitos permanentes. El poder de emisión debería retirarse a los bancos y devolverse al pueblo, al que pertenece legítimamente.",
         "translatedBy": "claude"
       }
     },
@@ -1723,7 +2368,13 @@
     "text": "Imagination is the beginning of creation. You imagine what you desire; you will what you imagine; and at last you create what you will.",
     "translations": {
       "fr": {
+        "title": "L’imagination est le commencement de la…",
         "text": "L’imagination est le commencement de la création. On imagine ce que l’on désire ; on veut ce que l’on imagine ; et à la fin, on crée ce que l’on veut.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "La imaginación es el principio de la…",
+        "text": "La imaginación es el principio de la creación. Uno imagina lo que desea, quiere lo que imagina y, al final, crea lo que quiere.",
         "translatedBy": "claude"
       }
     },
@@ -1753,6 +2404,18 @@
     "title": "La science est l'asymptote de la vérité. Elle…",
     "lang": "fr",
     "text": "La science est l'asymptote de la vérité. Elle approche sans cesse et ne touche jamais",
+    "translations": {
+      "en": {
+        "title": "Science is the asymptote of truth. It…",
+        "text": "Science is the asymptote of truth. It approaches unceasingly and never touches.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "La ciencia es la asíntota de la verdad. Se…",
+        "text": "La ciencia es la asíntota de la verdad. Se acerca sin cesar y nunca la toca.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "victor-hugo",
@@ -1769,7 +2432,13 @@
     "text": "The life that you want is on the other side of the work you are avoiding",
     "translations": {
       "fr": {
+        "title": "La vie que tu veux se trouve de l’autre côté…",
         "text": "La vie que tu veux se trouve de l’autre côté du travail que tu évites.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "La vida que quieres está al otro lado del…",
+        "text": "La vida que quieres está al otro lado del trabajo que estás evitando.",
         "translatedBy": "claude"
       }
     },
@@ -1795,6 +2464,18 @@
     "title": "L'esprit philosophique consiste à préférer aux mensonges qui…",
     "lang": "fr",
     "text": "L'esprit philosophique consiste à préférer aux mensonges qui font vivre les vérités qui font mourir.",
+    "translations": {
+      "en": {
+        "title": "The philosophical mind consists in preferring…",
+        "text": "The philosophical mind consists in preferring the truths that kill to the lies that keep us alive.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "El espíritu filosófico consiste en preferir…",
+        "text": "El espíritu filosófico consiste en preferir, a las mentiras que hacen vivir, las verdades que hacen morir.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "gustave-thibon",
@@ -1811,7 +2492,13 @@
     "text": "Life is not primarily a quest for pleasure, as Freud believed, or a quest for power, as Alfred Adler taught, but a quest for meaning. The greatest task for any person is to find meaning in his or her life.",
     "translations": {
       "fr": {
+        "title": "La vie n'est pas d'abord une quête du…",
         "text": "La vie n'est pas d'abord une quête du plaisir, comme le croyait Freud, ni une quête du pouvoir, comme l'enseignait Alfred Adler, mais une quête de sens. La plus grande tâche de chacun est de trouver un sens à sa vie.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "La vida no es ante todo una búsqueda de…",
+        "text": "La vida no es ante todo una búsqueda de placer, como creía Freud, ni una búsqueda de poder, como enseñaba Alfred Adler, sino una búsqueda de sentido. La mayor tarea de cualquier persona es encontrar un sentido a su vida.",
         "translatedBy": "claude"
       }
     },
@@ -1843,7 +2530,13 @@
     "text": "When a person can’t find a deep sense of meaning, they distract themselves with pleasure.",
     "translations": {
       "fr": {
+        "title": "Quand une personne ne trouve pas de sens…",
         "text": "Quand une personne ne trouve pas de sens profond, elle se distrait par le plaisir.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Cuando una persona no encuentra un sentido…",
+        "text": "Cuando una persona no encuentra un sentido profundo, se distrae con el placer.",
         "translatedBy": "claude"
       }
     },
@@ -1865,8 +2558,19 @@
     "text": "Die Philosophen haben die Welt nur verschieden interpretiert; es kommt aber darauf an, sie zu verändern.",
     "translations": {
       "fr": {
+        "title": "Les philosophes n'ont fait qu'interpréter le…",
         "text": "Les philosophes n'ont fait qu'interpréter le monde de différentes manières, mais ce qui importe, c'est de le transformer",
         "translatorNote": "Traduction française déjà stockée, fidèle à la version de 1888 (le « mais » rend le « aber » ajouté par Engels) ; édition d'origine non identifiée."
+      },
+      "en": {
+        "title": "The philosophers have only interpreted the…",
+        "text": "The philosophers have only interpreted the world, in various ways; the point, however, is to change it.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Los filósofos no han hecho más que…",
+        "text": "Los filósofos no han hecho más que interpretar de diversos modos el mundo, pero de lo que se trata es de transformarlo.",
+        "translatedBy": "claude"
       }
     },
     "credits": [
@@ -1899,6 +2603,18 @@
     "title": "L'homme sait assez souvent ce qu'il fait, il…",
     "lang": "fr",
     "text": "L'homme sait assez souvent ce qu'il fait, il ne sait jamais ce que fait ce qu'il fait.",
+    "translations": {
+      "en": {
+        "title": "Man knows fairly often what he is doing; he…",
+        "text": "Man knows fairly often what he is doing; he never knows what what he does is doing.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "El hombre sabe con bastante frecuencia lo que…",
+        "text": "El hombre sabe con bastante frecuencia lo que hace; nunca sabe lo que hace lo que hace.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "paul-valery",
@@ -1913,6 +2629,18 @@
     "title": "comment choisir mon domaine en fonction des besoins…",
     "lang": "fr",
     "text": "comment choisir mon domaine en fonction des besoins du monde, non, choisissons sa passion et dans cette passion, faisons infuser les besoins du monde",
+    "translations": {
+      "en": {
+        "title": "How do I choose my field according to the…",
+        "text": "How do I choose my field according to the world's needs? No: let us choose our passion, and let the world's needs steep in that passion.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "¿Cómo elegir mi campo según las necesidades…",
+        "text": "¿Cómo elegir mi campo según las necesidades del mundo? No: elijamos nuestra pasión y dejemos que en esa pasión se infusionen las necesidades del mundo.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "thomas-pesquet",
@@ -1929,7 +2657,13 @@
     "text": "The master has failed more times than the beginner has even tried",
     "translations": {
       "fr": {
+        "title": "Le maître a échoué plus de fois que le…",
         "text": "Le maître a échoué plus de fois que le débutant n’a même essayé.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "El maestro ha fracasado más veces de las que…",
+        "text": "El maestro ha fracasado más veces de las que el principiante siquiera lo ha intentado.",
         "translatedBy": "claude"
       }
     },
@@ -1957,7 +2691,13 @@
     "text": "Men give me credit for some genius. All the genius I have lies in this; when I have a subject in hand, I study it profoundly. Day and night it is before me. My mind becomes pervaded with it. Then the effort that I have made is what people are pleased to call the fruit of genius. It is the fruit of labor and thought.",
     "translations": {
       "fr": {
+        "title": "On me prête un certain génie. Tout mon génie…",
         "text": "On me prête un certain génie. Tout mon génie tient en ceci : quand j’ai un sujet en main, je l’étudie à fond. Jour et nuit, il est devant moi. Mon esprit s’en imprègne. Et l’effort que j’ai fourni, les gens se plaisent à l’appeler le fruit du génie. C’est le fruit du travail et de la réflexion.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "La gente me atribuye cierto genio. Todo el…",
+        "text": "La gente me atribuye cierto genio. Todo el genio que tengo está en esto: cuando tengo un asunto entre manos, lo estudio a fondo. Día y noche lo tengo delante. Mi mente se impregna de él. Y el esfuerzo que he hecho es lo que la gente tiene a bien llamar fruto del genio. Es fruto del trabajo y de la reflexión.",
         "translatedBy": "claude"
       }
     },
@@ -1989,7 +2729,13 @@
     "text": "Give all power to the many, they will oppress the few. Give all power to the few, they will oppress the many.",
     "translations": {
       "fr": {
+        "title": "Donnez tout le pouvoir au grand nombre, il…",
         "text": "Donnez tout le pouvoir au grand nombre, il opprimera le petit nombre. Donnez tout le pouvoir au petit nombre, il opprimera le grand nombre.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Dad todo el poder a los muchos y oprimirán a…",
+        "text": "Dad todo el poder a los muchos y oprimirán a los pocos. Dad todo el poder a los pocos y oprimirán a los muchos.",
         "translatedBy": "claude"
       }
     },
@@ -2021,7 +2767,13 @@
     "text": "Arguing that you don't care about the right to privacy because you have nothing to hide is no different than saying you don't care about free speech because you have nothing to say.",
     "translations": {
       "fr": {
+        "title": "Dire que le droit à la vie privée vous…",
         "text": "Dire que le droit à la vie privée vous importe peu parce que vous n’avez rien à cacher, ce n’est pas différent de dire que la liberté d’expression vous importe peu parce que vous n’avez rien à dire.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Decir que no te importa el derecho a la…",
+        "text": "Decir que no te importa el derecho a la privacidad porque no tienes nada que ocultar no es distinto de decir que no te importa la libertad de expresión porque no tienes nada que decir.",
         "translatedBy": "claude"
       }
     },
@@ -2047,6 +2799,18 @@
     "title": "Ceux qui ont le privilège de savoir ont…",
     "lang": "fr",
     "text": "Ceux qui ont le privilège de savoir ont le devoir d'agir.",
+    "translations": {
+      "en": {
+        "title": "Those who have the privilege to know have the…",
+        "text": "Those who have the privilege to know have the duty to act.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Quienes tienen el privilegio de saber tienen…",
+        "text": "Quienes tienen el privilegio de saber tienen el deber de actuar.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "albert-einstein",
@@ -2069,6 +2833,18 @@
     "title": "La seule façon de faire face à un…",
     "lang": "fr",
     "text": "La seule façon de faire face à un monde non libre est de devenir si absolument libre que votre existence même est un acte de rébellion",
+    "translations": {
+      "en": {
+        "title": "The only way to deal with an unfree world is…",
+        "text": "The only way to deal with an unfree world is to become so absolutely free that your very existence is an act of rebellion.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "La única manera de enfrentarse a un mundo sin…",
+        "text": "La única manera de enfrentarse a un mundo sin libertad es volverse tan absolutamente libre que la propia existencia sea un acto de rebeldía.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "albert-camus",
@@ -2089,8 +2865,14 @@
     "text": "The worst sin towards our fellow creatures is not to hate them, but to be indifferent to them: thats the essence of inhumanity.",
     "translations": {
       "fr": {
+        "title": "Le pire péché envers nos semblables, ce n'est…",
         "text": "Le pire péché envers nos semblables, ce n'est pas de les haïr, mais de les traiter avec indifférence ; c'est là l'essence de l'inhumanité.",
         "translatorNote": "Version française déjà présente dans la collection, fidèle ; seule correction : « pêché » → « péché »."
+      },
+      "es": {
+        "title": "El peor pecado contra nuestros semejantes no…",
+        "text": "El peor pecado contra nuestros semejantes no es odiarlos, sino serles indiferentes: esa es la esencia de la inhumanidad.",
+        "translatedBy": "claude"
       }
     },
     "credits": [
@@ -2121,8 +2903,14 @@
     "text": "The best way to make your dreams come true is to wake up",
     "translations": {
       "fr": {
+        "title": "La meilleure façon de réaliser ses rêves…",
         "text": "La meilleure façon de réaliser ses rêves, c’est de se réveiller.",
         "translatorNote": "Ce n’est pas un original de Valéry retrouvé : aucune source française de cette phrase n’a été trouvée.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "La mejor manera de hacer realidad tus sueños…",
+        "text": "La mejor manera de hacer realidad tus sueños es despertar.",
         "translatedBy": "claude"
       }
     },
@@ -2142,6 +2930,18 @@
     "title": "Mon Dieu, donnez-moi la sérénité d'accepter les choses…",
     "lang": "fr",
     "text": "Mon Dieu, donnez-moi la sérénité d'accepter les choses que je ne peux pas changer, le courage de changer celles que je peux changer et la sagesse de distinguer les premières des secondes",
+    "translations": {
+      "en": {
+        "title": "God, grant me the serenity to accept the…",
+        "text": "God, grant me the serenity to accept the things I cannot change, the courage to change the things I can, and the wisdom to know the difference.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Dios, concédeme la serenidad para aceptar las…",
+        "text": "Dios, concédeme la serenidad para aceptar las cosas que no puedo cambiar, el valor para cambiar las que sí puedo y la sabiduría para reconocer la diferencia.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "marc-aurele",
@@ -2174,8 +2974,14 @@
     "text": "I pray you, I pray you, Mr. Lieutenant, see me safe up, and for my coming down let me shift for myself.",
     "translations": {
       "fr": {
+        "title": "Je vous en prie, je vous en prie, Monsieur le…",
         "text": "Je vous en prie, je vous en prie, Monsieur le lieutenant, aidez-moi à monter ; pour la descente, je me débrouillerai",
         "translatorNote": "Traduction déjà présente dans la collection, d'origine non identifiée, fidèle à l'anglais."
+      },
+      "es": {
+        "title": "Os lo ruego, os lo ruego, señor teniente…",
+        "text": "Os lo ruego, os lo ruego, señor teniente, ayudadme a subir sano y salvo; para bajar, ya me las arreglaré yo solo.",
+        "translatedBy": "claude"
       }
     },
     "credits": [
@@ -2201,7 +3007,13 @@
     "text": "If you are afraid, don't do it. If you are doing it, don't be afraid.",
     "translations": {
       "fr": {
+        "title": "Si tu as peur, ne le fais pas. Si tu le fais…",
         "text": "Si tu as peur, ne le fais pas. Si tu le fais, n'aie pas peur.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Si tienes miedo, no lo hagas. Si lo haces, no…",
+        "text": "Si tienes miedo, no lo hagas. Si lo haces, no tengas miedo.",
         "translatedBy": "claude"
       }
     },
@@ -2223,7 +3035,13 @@
     "text": "Until you change the way money works, you change nothing.",
     "translations": {
       "fr": {
+        "title": "Tant qu’on ne change pas la façon dont…",
         "text": "Tant qu’on ne change pas la façon dont l’argent fonctionne, on ne change rien.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Mientras no cambies la forma en que funciona…",
+        "text": "Mientras no cambies la forma en que funciona el dinero, no cambias nada.",
         "translatedBy": "claude"
       }
     },
@@ -2251,7 +3069,13 @@
     "text": "The problem with the world is that the intelligent people are full of doubts, while the stupid ones are full of confidence",
     "translations": {
       "fr": {
+        "title": "Le problème de ce monde, c’est que les gens…",
         "text": "Le problème de ce monde, c’est que les gens intelligents sont pleins de doutes, alors que les imbéciles sont pleins d’assurance.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "El problema del mundo es que las personas…",
+        "text": "El problema del mundo es que las personas inteligentes están llenas de dudas, mientras que las estúpidas están llenas de confianza.",
         "translatedBy": "claude"
       }
     },
@@ -2280,8 +3104,14 @@
     "text": "If you're a lover, you've got to be a fighter, 'cause if you don't fight for your love, what kind of love do you have?",
     "translations": {
       "fr": {
+        "title": "Si tu es amoureux, il faut être un battant…",
         "text": "Si tu es amoureux, il faut être un battant, parce que si tu ne te bats pas pour ton amour, c’est quoi, ton amour ?",
         "translatorNote": "Keanu Reeves retourne l’expression anglaise « I’m a lover, not a fighter » que venait d’employer Drew Barrymore.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Si eres un enamorado, tienes que ser un…",
+        "text": "Si eres un enamorado, tienes que ser un luchador, porque si no luchas por tu amor, ¿qué clase de amor tienes?",
         "translatedBy": "claude"
       }
     },
@@ -2313,8 +3143,19 @@
     "text": "Maiori forsan cum timore sententiam in me fertis quam ego accipiam.",
     "translations": {
       "fr": {
+        "title": "Vous éprouvez sans doute plus de crainte à…",
         "text": "Vous éprouvez sans doute plus de crainte à rendre cette sentence que moi à la recevoir",
         "translatorNote": "Traduction déjà présente dans la collection, d'origine non identifiée. « forsan » signifie « peut-être » : « sans doute » durcit un peu la nuance. Plus littéralement : « Peut-être prononcez-vous cette sentence contre moi avec plus de crainte que je n'en ai à la recevoir. »"
+      },
+      "en": {
+        "title": "Perhaps you pronounce this sentence against…",
+        "text": "Perhaps you pronounce this sentence against me with greater fear than I receive it.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Quizá pronunciáis esta sentencia contra mí…",
+        "text": "Quizá pronunciáis esta sentencia contra mí con más temor que yo la recibo.",
+        "translatedBy": "claude"
       }
     },
     "credits": [
@@ -2348,12 +3189,23 @@
     "text": "Di più, in questo universo metto una providenza universal, in virtù della quale ogni cosa vive, vegeta e si move e sta nella sua perfezione; e la intendo in due maniere, l'una nel modo con cui presente è l'anima nel corpo, tutta in tutto e tutta in qual si voglia parte, e questo chiamo natura, ombra e vestigio della divinità…",
     "translations": {
       "fr": {
+        "title": "De plus, dans cet univers, je place une…",
         "text": "De plus, dans cet univers, je place une providence universelle, en vertu de laquelle toute chose vit, se développe, se meut et demeure dans sa perfection ; et j'entends [cette providence] en deux façons : l'une, à la façon dont l'âme est présente au corps, tout entière dans le corps tout entier, et tout entière en n'importe quelle partie [du corps], et je l'appelle nature, ombre et trace de la divinité…",
         "translatorNote": "Traduction d'A.-Ph. Segonds, citée d'après Wikipédia (le volume n'a pas été consulté directement).",
         "source": {
           "label": "Giordano Bruno, Documents I. Le procès, texte de L. Firpo, trad. A.-Ph. Segonds, Les Belles Lettres, 2000, p. 64-66 (cité par Wikipédia)",
           "url": "https://fr.wikipedia.org/wiki/Giordano_Bruno"
         }
+      },
+      "en": {
+        "title": "Moreover, in this universe I place a…",
+        "text": "Moreover, in this universe I place a universal providence, by virtue of which everything lives, grows, moves and abides in its perfection; and I understand it in two ways: the one in the way the soul is present in the body, whole in the whole and whole in any part whatever, and this I call nature, shadow and trace of the divinity…",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Además, en este universo pongo una…",
+        "text": "Además, en este universo pongo una providencia universal, en virtud de la cual toda cosa vive, vegeta, se mueve y permanece en su perfección; y la entiendo de dos maneras: una, al modo en que el alma está presente en el cuerpo, toda en todo y toda en cualquier parte, y a esto lo llamo naturaleza, sombra y vestigio de la divinidad…",
+        "translatedBy": "claude"
       }
     },
     "credits": [
@@ -2383,12 +3235,23 @@
     "text": "Omnia praeclara tam difficilia quam rara sunt",
     "translations": {
       "fr": {
+        "title": "Tout ce qui est beau est difficile autant que…",
         "text": "Tout ce qui est beau est difficile autant que rare.",
         "translatorNote": "Traduction de Charles Appuhn (1913). La phrase complète commence par « Sed » (« Mais tout ce qui est beau… »), omis ici comme dans le texte stocké.",
         "source": {
           "label": "Spinoza, Éthique, trad. Charles Appuhn (1913), Ve partie, scolie de la prop. 42 — Wikisource",
           "url": "https://fr.wikisource.org/wiki/%C3%89thique_(Appuhn,_1913)/Cinqui%C3%A8me_partie_:_De_la_libert%C3%A9_de_l%E2%80%99homme"
         }
+      },
+      "en": {
+        "title": "But all things excellent are as difficult as…",
+        "text": "But all things excellent are as difficult as they are rare.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Todo lo excelso es tan difícil como raro",
+        "text": "Todo lo excelso es tan difícil como raro.",
+        "translatedBy": "claude"
       }
     },
     "credits": [
@@ -2419,7 +3282,13 @@
     "text": "But there was no need to be ashamed of tears, for tears bore witness that a man had the greatest of courage, the courage to suffer",
     "translations": {
       "fr": {
+        "title": "Mais il n'y avait pas lieu d'avoir honte de…",
         "text": "Mais il n'y avait pas lieu d'avoir honte de ses larmes, car les larmes témoignaient qu'un homme avait le plus grand des courages, le courage de souffrir.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Pero no había por qué avergonzarse de las…",
+        "text": "Pero no había por qué avergonzarse de las lágrimas, porque las lágrimas daban testimonio de que un hombre tenía el mayor de los valores: el valor de sufrir.",
         "translatedBy": "claude"
       }
     },
@@ -2446,8 +3315,14 @@
     "text": "A goal without a plan is just a wish.",
     "translations": {
       "fr": {
+        "title": "Un objectif sans plan n'est qu'un vœu",
         "text": "Un objectif sans plan n'est qu'un vœu",
         "translatorNote": "Version française déjà présente dans la collection ; seule correction : « vœux » → « vœu »."
+      },
+      "es": {
+        "title": "Un objetivo sin un plan es solo un deseo",
+        "text": "Un objetivo sin un plan es solo un deseo.",
+        "translatedBy": "claude"
       }
     },
     "credits": [],
@@ -2467,7 +3342,13 @@
     "text": "I'm not sure that inexistence can exist",
     "translations": {
       "fr": {
+        "title": "Je ne suis pas sûr que l’inexistence puisse…",
         "text": "Je ne suis pas sûr que l’inexistence puisse exister.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "No estoy seguro de que la inexistencia pueda…",
+        "text": "No estoy seguro de que la inexistencia pueda existir.",
         "translatedBy": "claude"
       }
     },
@@ -2479,6 +3360,18 @@
     "title": "Il n'y a pas de haut ni de…",
     "lang": "fr",
     "text": "Il n'y a pas de haut ni de bas, pas de disposition absolue dans l'espace. Il n'y a que des positions relatives aux autres. Partout il y a un incessant changement de positions relatives à travers l'Univers et l'observateur est toujours au centre des choses",
+    "translations": {
+      "en": {
+        "title": "There is no up or down, no absolute position…",
+        "text": "There is no up or down, no absolute position in space. There are only positions relative to others. Everywhere there is an incessant change of relative positions throughout the Universe, and the observer is always at the centre of things.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "No hay arriba ni abajo, ninguna posición…",
+        "text": "No hay arriba ni abajo, ninguna posición absoluta en el espacio. Solo hay posiciones relativas a otras. En todas partes hay un incesante cambio de posiciones relativas a través del Universo, y el observador está siempre en el centro de las cosas.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "giordano-bruno",
@@ -2495,6 +3388,18 @@
     "title": "Le centre de l'univers est partout, et sa…",
     "lang": "fr",
     "text": "Le centre de l'univers est partout, et sa circonférence nulle part",
+    "translations": {
+      "en": {
+        "title": "The centre of the universe is everywhere, and…",
+        "text": "The centre of the universe is everywhere, and its circumference nowhere.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "El centro del universo está en todas partes…",
+        "text": "El centro del universo está en todas partes, y su circunferencia en ninguna.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [],
     "context": "Une idée née au Moyen Âge dans le Livre des XXIV Philosophes pour décrire Dieu, reprise et radicalisée par Giordano Bruno au XVIe siècle pour décrire un univers infini sans centre fixe, puis popularisée par Pascal dans ses Pensées. Tous l'ont formulée avec le mot \"sphère\" — image géométrique contradictoire pour désigner l'infini. C'est la version épurée, sans \"sphère\", attribuée au vidéaste Monsieur Phi, qui en est la formulation la plus rigoureuse. Formulations d’origine : « Deus est sphaera infinita cuius centrum est ubique, circumferentia nusquam » (Liber XXIV philosophorum, définition II, plus ancien manuscrit connu au XIIe siècle) ; « C’est une sphère infinie dont le centre est partout, la circonférence nulle part » (Pascal, Pensées, fragment « Disproportion de l’homme »). La vidéo de Monsieur Phi qui emploierait la version sans « sphère » n’a pas été retrouvée.",
     "sources": [
@@ -2513,6 +3418,18 @@
     "title": "Les gamins c’est les meme dans tous les…",
     "lang": "fr",
     "text": "Les gamins c’est les meme dans tous les pays",
+    "translations": {
+      "en": {
+        "title": "Kids are the same in every country",
+        "text": "Kids are the same in every country.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Los críos son iguales en todos los países",
+        "text": "Los críos son iguales en todos los países.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "antoine-de-maximy",
@@ -2527,6 +3444,18 @@
     "title": "Ce n'est rien de mourir, c'est affreux de…",
     "lang": "fr",
     "text": "Ce n'est rien de\nmourir, c'est\naffreux de ne pas\nVivre",
+    "translations": {
+      "en": {
+        "title": "It is nothing to die; it is frightful not to Live",
+        "text": "It is nothing\nto die; it is\nfrightful not to\nLive",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "No es nada morir; es horrible no Vivir",
+        "text": "No es nada\nmorir; es\nhorrible no\nVivir",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "victor-hugo",
@@ -2543,7 +3472,13 @@
     "text": "The smaller we come to feel ourselves compared with the mountain, the nearer we come to participating in its greatness.",
     "translations": {
       "fr": {
+        "title": "Plus nous nous sentons petits face à la…",
         "text": "Plus nous nous sentons petits face à la montagne, plus nous sommes près de participer à sa grandeur.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Cuanto más pequeños llegamos a sentirnos ante…",
+        "text": "Cuanto más pequeños llegamos a sentirnos ante la montaña, más cerca estamos de participar en su grandeza.",
         "translatedBy": "claude"
       }
     },
@@ -2583,8 +3518,19 @@
     "text": "Naturae enim non imperatur, nisi parendo.",
     "translations": {
       "fr": {
+        "title": "L'homme commande à la nature en lui obéissant",
         "text": "L'homme commande à la nature en lui obéissant.",
         "translatorNote": "Formulation sous laquelle Florian a recueilli la phrase : une traduction libre, qui ajoute « l'homme ». La forme française courante est « On ne commande à la nature qu'en lui obéissant »."
+      },
+      "en": {
+        "title": "Nature to be commanded must be obeyed",
+        "text": "Nature to be commanded must be obeyed.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "A la naturaleza solo se la domina obedeciéndola",
+        "text": "A la naturaleza solo se la domina obedeciéndola.",
+        "translatedBy": "claude"
       }
     },
     "credits": [
