@@ -1,4 +1,4 @@
-import { defineCollection, reference } from 'astro:content';
+import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import {
@@ -20,25 +20,12 @@ const withoutExtension = ({ entry }: { entry: string }): string => entry.replace
 const items = (name: string) => glob({ base: `./src/content/${name}`, pattern: '*.json', generateId: withoutExtension });
 
 const blog = defineCollection({
-  loader: glob({ base: './src/content/blog', pattern: '**/*.md' }),
-  schema: z.object({
-    title: z.string(),
-    date: z.coerce.date(),
-    description: z.string(),
-    lang: language.default('fr').describe('Language the post is written in.'),
-    tags: z.array(z.string()).default([]),
-    draft: z.boolean().default(false),
-  }),
-});
-
-const postTranslations = defineCollection({
-  loader: glob({ base: './src/content/blog-translations', pattern: '**/*.md' }),
+  loader: glob({ base: './src/content/blog', pattern: '*/*.md', generateId: withoutExtension }),
   schema: z.strictObject({
-    translationOf: reference('blog').describe('The post this file translates.'),
-    lang: language.describe('Language of this translation. Never the language of the original post.'),
     title: z.string().min(1),
     description: z.string().min(1),
     tags: z.array(z.string().min(1)).default([]),
+    draft: z.boolean().default(false).describe('Kept in the repository, never built.'),
     ...editorialTranslation,
   }),
 });
@@ -189,4 +176,4 @@ const learning = defineCollection({ loader: items('learning'), schema: profileEn
 
 const goals = defineCollection({ loader: items('goals'), schema: profileEntry.superRefine(noTranslationInOriginal) });
 
-export const collections = { blog, postTranslations, people, concepts, quotes, aphorisms, books, projects, skills, learning, goals };
+export const collections = { blog, people, concepts, quotes, aphorisms, books, projects, skills, learning, goals };

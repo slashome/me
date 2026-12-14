@@ -1,6 +1,4 @@
 ---
-translationOf: hello-world
-lang: en
 title: "Hello world"
 description: "First post — its only job is to check the whole chain, from writing to deployment."
 tags: ["meta"]

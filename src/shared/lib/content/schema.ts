@@ -3,6 +3,8 @@ import { z } from 'astro/zod';
 
 export const LANGUAGES = ['fr', 'en', 'th', 'grc', 'la', 'ar', 'ja', 'de', 'es', 'it'] as const;
 
+export const isLanguage = (value: string): value is (typeof LANGUAGES)[number] => LANGUAGES.some((code) => code === value);
+
 export const language = z
   .enum(LANGUAGES)
   .describe('BCP 47 code of the language the text is written in. Closed list: add a language here when a text arrives in it.');

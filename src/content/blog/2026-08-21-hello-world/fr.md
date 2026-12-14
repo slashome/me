@@ -1,9 +1,7 @@
 ---
 title: "Hello world"
-date: 2026-08-21
 description: "Premier article — il ne sert qu'à valider la chaîne complète, de l'écriture au déploiement."
 tags: ["méta"]
-draft: false
 ---
 
 Cet article n'a rien à dire. Il existe pour vérifier que la chaîne tient de bout en bout :

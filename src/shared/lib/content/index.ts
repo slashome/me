@@ -1,2 +1,2 @@
 export { assertContentIntegrity } from './integrity';
-export { SKILL_LEVELS } from './schema';
+export { isLanguage, SKILL_LEVELS } from './schema';

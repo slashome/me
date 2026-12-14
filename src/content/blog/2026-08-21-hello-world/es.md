@@ -1,6 +1,4 @@
 ---
-translationOf: hello-world
-lang: es
 title: "Hola, mundo"
 description: "Primera entrada: solo sirve para validar la cadena completa, de la escritura al despliegue."
 tags: ["meta"]
