@@ -1,36 +1,45 @@
 ---
 import type { Concept } from '../../../entities/concept';
 import type { Person } from '../../../entities/person';
-import { QuoteCard, type Quote } from '../../../entities/quote';
-import { getLangFromUrl, localize, t } from '../../../shared/lib/i18n';
+import type { Quote } from '../../../entities/quote';
+import { getLangFromUrl, localize, t, type Localized } from '../../../shared/lib/i18n';
+import { SUBJECT_PARAM } from '../config/pages';
 import { quoteCountLabel } from '../lib/count';
+import { skeletonPerson, skeletonQuote, skeletonSubject } from '../model/skeleton';
 import PersonSheet from './PersonSheet.astro';
+import QuoteItem from './QuoteItem.astro';
 
 interface Props {
   quotes: Quote[];
+  all: Quote[];
   people: Map<string, Person>;
   concepts: Map<string, Concept>;
+  dataUrl: string;
 }
 
-const { quotes, people, concepts } = Astro.props;
+const { quotes, all, people, concepts, dataUrl } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 
-const subjectName = (slug: string) => {
+const subjectName = (slug: string): { slug: string; name: Localized }[] => {
   const concept = concepts.get(slug);
   return concept ? [{ slug, name: localize(concept.name, lang) }] : [];
 };
 
-const subjects = [...new Set(quotes.flatMap((q) => q.concepts))]
+const subjects = [...new Set(all.flatMap((q) => q.concepts))]
   .flatMap(subjectName)
   .sort((a, b) => a.name.text.localeCompare(b.name.text, lang));
 
+const authorOf = (quote: Quote): Person | undefined => (quote.author ? people.get(quote.author) : undefined);
+
 const authors = [...new Set(quotes.flatMap((q) => (q.author ? [q.author] : [])))].flatMap((slug) => {
   const person = people.get(slug);
-  return person ? [{ person, quotes: quotes.filter((q) => q.people.includes(slug)) }] : [];
+  return person ? [{ person, quotes: all.filter((q) => q.people.includes(slug)) }] : [];
 });
+
+const skeleton = skeletonQuote(lang);
 ---
 
-<div class="quote-browser" data-quote-browser>
+<div class="quote-browser" data-quote-browser data-quote-source={dataUrl} data-total={all.length} data-lang-carry={SUBJECT_PARAM}>
   <div class="quote-browser__toolbar">
     <div class="quote-browser__filter" role="group" aria-label={t(lang, 'quotes.filter')} data-quote-filter hidden>
       <button type="button" class="lu-tag quote-browser__toggle" aria-pressed="true" data-subject="">
@@ -45,41 +54,27 @@ const authors = [...new Set(quotes.flatMap((q) => (q.author ? [q.author] : [])))
       }
     </div>
     <p class="quote-browser__count" aria-live="polite" data-quote-count>
-      {quoteCountLabel(quotes.length, lang)}
+      {quoteCountLabel(all.length, lang)}
     </p>
   </div>
 
-  <ul class="quote-browser__list">
-    {
-      quotes.map((quote) => {
-        const author = quote.author ? people.get(quote.author) : undefined;
-        const names = quote.concepts.flatMap(subjectName).map((subject) => subject.name);
-        return (
-          <li class="quote-browser__item" data-quote data-subjects={quote.concepts.join(' ')}>
-            <QuoteCard quote={quote}>
-              {author && (
-                <cite slot="author" class="quote-browser__author">
-                  <button type="button" class="quote-browser__person" data-person={author.slug} hidden>
-                    {author.name}
-                  </button>
-                  <span>{author.name}</span>
-                </cite>
-              )}
-              {names.length > 0 && (
-                <Fragment slot="meta">
-                  {names.map((name) => (
-                    <span class="quote-browser__subject" lang={name.lang}>
-                      {name.text}
-                    </span>
-                  ))}
-                </Fragment>
-              )}
-            </QuoteCard>
-          </li>
-        );
-      })
-    }
+  <ul class="quote-browser__list" data-quote-page>
+    {quotes.map((quote) => <QuoteItem quote={quote} author={authorOf(quote)} subjects={quote.concepts.flatMap(subjectName).map((s) => s.name)} />)}
   </ul>
+
+  <ul class="quote-browser__list" data-quote-results hidden></ul>
+
+  <div data-quote-pagination>
+    <slot name="pagination" />
+  </div>
+
+  <template data-quote-skeleton>
+    <QuoteItem quote={skeleton} author={skeletonPerson(lang)} subjects={[skeletonSubject(lang)]} />
+  </template>
+
+  <div data-person-skeleton hidden>
+    <PersonSheet person={skeletonPerson(lang)} quotes={[skeleton]} />
+  </div>
 
   {authors.map(({ person, quotes: theirs }) => <PersonSheet person={person} quotes={theirs} />)}
 
@@ -137,49 +132,22 @@ const authors = [...new Set(quotes.flatMap((q) => (q.author ? [q.author] : [])))
     margin: 0;
     padding: 0;
     list-style: none;
-  }
 
-  .quote-browser__item {
-    margin-block-end: var(--lu-space-5);
-    break-inside: avoid;
-  }
-
-  .quote-browser__author {
-    font-style: normal;
-  }
-
-  .quote-browser__person {
-    padding: 0;
-    border: 0;
-    border-radius: var(--lu-radius-xs);
-    background: none;
-    color: inherit;
-    font: inherit;
-    text-decoration: underline;
-    text-decoration-color: color-mix(in oklab, var(--lu-color-primary) 45%, transparent);
-    text-underline-offset: 0.25em;
-    cursor: pointer;
-    transition: color var(--lu-motion-hover-duration) var(--lu-motion-hover-easing);
-
-    &:hover {
-      color: var(--lu-color-primary);
-      text-decoration-color: currentColor;
+    &[hidden] {
+      display: none;
     }
   }
 
-  .quote-browser__subject {
-    color: var(--lu-color-muted-foreground);
-    font-size: var(--lu-font-size-xs);
+  [data-quote-pagination] {
+    margin-block-start: var(--lu-space-8);
 
-    &::before {
-      content: '#';
-      opacity: 0.6;
+    &[hidden] {
+      display: none;
     }
   }
 
   @media (prefers-reduced-motion: reduce) {
-    .quote-browser__toggle,
-    .quote-browser__person {
+    .quote-browser__toggle {
       transition: none;
     }
   }

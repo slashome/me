@@ -1,0 +1,85 @@
+---
+import type { Person } from '../../../entities/person';
+import { QuoteCard, type Quote } from '../../../entities/quote';
+import type { Localized } from '../../../shared/lib/i18n';
+
+interface Props {
+  quote: Quote;
+  author?: Person;
+  subjects: Localized[];
+}
+
+const { quote, author, subjects } = Astro.props;
+---
+
+<li class="quote-browser__item" data-quote>
+  <QuoteCard quote={quote}>
+    {
+      author && (
+        <cite slot="author" class="quote-browser__author">
+          <button type="button" class="quote-browser__person" data-person={author.slug} hidden>
+            {author.name}
+          </button>
+          <span>{author.name}</span>
+        </cite>
+      )
+    }
+    {
+      subjects.length > 0 && (
+        <Fragment slot="meta">
+          {subjects.map((name) => (
+            <span class="quote-browser__subject" lang={name.lang}>
+              {name.text}
+            </span>
+          ))}
+        </Fragment>
+      )
+    }
+  </QuoteCard>
+</li>
+
+<style>
+  .quote-browser__item {
+    margin-block-end: var(--lu-space-5);
+    break-inside: avoid;
+  }
+
+  .quote-browser__author {
+    font-style: normal;
+  }
+
+  .quote-browser__person {
+    padding: 0;
+    border: 0;
+    border-radius: var(--lu-radius-xs);
+    background: none;
+    color: inherit;
+    font: inherit;
+    text-decoration: underline;
+    text-decoration-color: color-mix(in oklab, var(--lu-color-primary) 45%, transparent);
+    text-underline-offset: 0.25em;
+    cursor: pointer;
+    transition: color var(--lu-motion-hover-duration) var(--lu-motion-hover-easing);
+
+    &:hover {
+      color: var(--lu-color-primary);
+      text-decoration-color: currentColor;
+    }
+  }
+
+  .quote-browser__subject {
+    color: var(--lu-color-muted-foreground);
+    font-size: var(--lu-font-size-xs);
+
+    &::before {
+      content: '#';
+      opacity: 0.6;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .quote-browser__person {
+      transition: none;
+    }
+  }
+</style>

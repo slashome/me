@@ -1,0 +1,53 @@
+---
+import type { GetStaticPaths, Page } from 'astro';
+import Base from '../../../../app/layouts/Base.astro';
+import { concepts } from '../../../../entities/concept';
+import { people } from '../../../../entities/person';
+import { quotes, type Quote } from '../../../../entities/quote';
+import { getLangFromUrl, LOCALES, t } from '../../../../shared/lib/i18n';
+import { PageHeader } from '../../../../shared/ui/page-header';
+import { Pagination } from '../../../../shared/ui/pagination';
+import { CultureNav } from '../../../../widgets/culture-nav';
+import { QUOTES_PER_PAGE, QuoteBrowser, quotesDataHref, quotesPageHref } from '../../../../widgets/quote-browser';
+
+export const getStaticPaths = (async ({ paginate }) => {
+  const all = await quotes();
+  return LOCALES.flatMap((lang) => paginate(all, { pageSize: QUOTES_PER_PAGE, params: { lang }, props: { all } }));
+}) satisfies GetStaticPaths;
+
+interface Props {
+  page: Page<Quote>;
+  all: Quote[];
+}
+
+const { page, all } = Astro.props;
+const lang = getLangFromUrl(Astro.url);
+const current = page.currentPage;
+const total = page.lastPage;
+const href = (n: number): string => quotesPageHref(lang, n);
+const heading = t(lang, 'nav.quotes');
+const position = t(lang, 'pagination.pageOf')(current, total);
+const title = current > 1 ? `${heading} — ${t(lang, 'pagination.page')(current)}` : heading;
+---
+
+<Base title={title} description={`${heading} — ${position}`}>
+  <Fragment slot="head">
+    {current > 1 && <link rel="prev" href={new URL(href(current - 1), Astro.site)} />}
+    {current < total && <link rel="next" href={new URL(href(current + 1), Astro.site)} />}
+  </Fragment>
+  <PageHeader eyebrow={t(lang, 'nav.culture')} title={heading}>
+    <CultureNav slot="actions" />
+  </PageHeader>
+  <QuoteBrowser quotes={page.data} all={all} people={await people()} concepts={await concepts()} dataUrl={quotesDataHref(lang)}>
+    <Pagination
+      slot="pagination"
+      current={current}
+      total={total}
+      href={href}
+      label={t(lang, 'pagination.label')}
+      previousLabel={t(lang, 'pagination.previous')}
+      nextLabel={t(lang, 'pagination.next')}
+      pageLabel={t(lang, 'pagination.page')}
+    />
+  </QuoteBrowser>
+</Base>
