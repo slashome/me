@@ -1,0 +1,92 @@
+---
+import { Icon } from '../../icon';
+import { paginationItems } from '../lib/items';
+
+interface Props {
+  current: number;
+  total: number;
+  href: (page: number) => string;
+  label: string;
+  previousLabel: string;
+  nextLabel: string;
+  pageLabel: (page: number) => string;
+  siblings?: number;
+  class?: string;
+}
+
+const { current, total, href, label, previousLabel, nextLabel, pageLabel, siblings = 1, class: className } = Astro.props;
+const items = paginationItems(current, total, siblings);
+const hasPrevious = current > 1;
+const hasNext = current < total;
+---
+
+{
+  total > 1 && (
+    <nav class:list={['lu-pagination', 'pagination', className]} aria-label={label}>
+      <ul class="lu-pagination__list pagination__list">
+        <li>
+          <a
+            class="lu-pagination__link"
+            href={hasPrevious ? href(current - 1) : undefined}
+            rel={hasPrevious ? 'prev' : undefined}
+            aria-label={previousLabel}
+            aria-disabled={hasPrevious ? undefined : 'true'}
+          >
+            <Icon name="arrow-left" />
+          </a>
+        </li>
+        {items.map((item) =>
+          item.kind === 'gap' ? (
+            <li class:list={{ 'pagination__wide-only': !item.compact, 'pagination__compact-only': !item.wide }}>
+              <span class="lu-pagination__ellipsis" aria-hidden="true">
+                …
+              </span>
+            </li>
+          ) : (
+            <li class:list={{ 'pagination__wide-only': !item.compact }}>
+              <a
+                class="lu-pagination__link"
+                href={href(item.page)}
+                aria-label={pageLabel(item.page)}
+                aria-current={item.page === current ? 'page' : undefined}
+              >
+                {item.page}
+              </a>
+            </li>
+          ),
+        )}
+        <li>
+          <a
+            class="lu-pagination__link"
+            href={hasNext ? href(current + 1) : undefined}
+            rel={hasNext ? 'next' : undefined}
+            aria-label={nextLabel}
+            aria-disabled={hasNext ? undefined : 'true'}
+          >
+            <Icon name="arrow-right" />
+          </a>
+        </li>
+      </ul>
+    </nav>
+  )
+}
+
+<style>
+  .pagination__list {
+    justify-content: center;
+  }
+
+  .pagination__compact-only {
+    display: none;
+  }
+
+  @media (max-width: 47.99rem) {
+    .pagination__wide-only {
+      display: none;
+    }
+
+    .pagination__compact-only {
+      display: list-item;
+    }
+  }
+</style>
