@@ -520,5 +520,15 @@
         "url": "https://fr.wikipedia.org/wiki/Platon"
       }
     ]
+  },
+  "claude": {
+    "kind": "software",
+    "name": "Claude",
+    "links": [
+      {
+        "label": "Anthropic",
+        "url": "https://www.anthropic.com/claude"
+      }
+    ]
   }
 }

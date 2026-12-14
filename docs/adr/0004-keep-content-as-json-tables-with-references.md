@@ -61,8 +61,14 @@ entity type, read through Astro content collections.**
 
   Translatable fields: quote and aphorism `title` and `text`, book `title`,
   project `description` and `tags`, person `bio` and nickname `text`, concept
-  `name`, profile entry `name` and `note`. A translation may carry editorial
-  fields (`translatorNote`, `translatedBy`, `source`) that are never rendered.
+  `name`, profile entry `name` and `note`. Every translation may carry
+  editorial fields (`translatorNote`, `translatedBy`, `source`) that are never
+  rendered.
+- A translation written by Claude is credited like any other: `translatedBy`
+  points to the `claude` entry of `people`, whose `kind` is `software`. The
+  people loader drops every `software` entry, so Claude never shows in a list
+  of authors or a person sheet, while the reference stays checked. No note
+  repeats the credit: `translatorNote` keeps only what the translator chose.
 - The schemas are strict: an unknown key, a language outside the closed list, a
   translation into the original language or a person credited twice fails the
   build. A build-time check, run once from the base layout, walks every
