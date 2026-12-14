@@ -5,7 +5,6 @@ import { Breadcrumb } from '../../../shared/ui/breadcrumb';
 import { Icon } from '../../../shared/ui/icon';
 import { PageHeader } from '../../../shared/ui/page-header';
 import { Section } from '../../../shared/ui/section';
-import { SourceLanguage } from '../../../shared/ui/source-language';
 
 interface Props {
   project: Project;
@@ -21,7 +20,6 @@ const projectsHref = localizePath('/projects/', lang);
 
 <article class="project-detail">
   <PageHeader eyebrow={t(lang, 'project.eyebrow')} title={project.name} description={description.text} descriptionLang={description.lang}>
-    {description.sourceLang && <SourceLanguage slot="meta" localized={description} />}
     <Breadcrumb slot="breadcrumb" label={t(lang, 'layout.breadcrumb')} trail={[{ href: projectsHref, label: t(lang, 'nav.projects') }, { label: project.name }]} />
     {
       (project.repo || project.links?.length) && (

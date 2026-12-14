@@ -1,7 +1,6 @@
 ---
 import { dateParts, getLangFromUrl, localize, longDate } from '../../../shared/lib/i18n';
 import { Icon } from '../../../shared/ui/icon';
-import { SourceLanguage } from '../../../shared/ui/source-language';
 import { localizedPostHref } from '../lib/lang';
 import { readingMinutes, readingTimeLabel } from '../lib/reading-time';
 import type { Post } from '../model/post';
@@ -34,7 +33,6 @@ const minutes = readingMinutes(localize(post.content, lang).text.body ?? '');
     <p class="post-card__lede" lang={description.lang}>{description.text}</p>
     <p class="post-card__meta">
       <span>{readingTimeLabel(minutes, lang)}</span>
-      <SourceLanguage localized={title} />
       {tags.text.map((tag) => <span class="lu-tag" lang={tags.lang}>{tag}</span>)}
     </p>
   </div>

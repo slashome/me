@@ -5,7 +5,6 @@ import { Card } from '../../../shared/ui/card';
 import { Grid } from '../../../shared/ui/grid';
 import { LevelScale } from '../../../shared/ui/level-scale';
 import { Section } from '../../../shared/ui/section';
-import { SourceLanguage } from '../../../shared/ui/source-language';
 
 interface Props {
   skills: Skill[];
@@ -37,7 +36,6 @@ const shown = (entry: Learning) => ({ name: localize(entry.name, lang), note: en
                       {note.text}
                     </p>
                   )}
-                  {note && <SourceLanguage localized={note} />}
                 </dd>
               </div>
             );
@@ -64,7 +62,6 @@ const shown = (entry: Learning) => ({ name: localize(entry.name, lang), note: en
                       {note.text}
                     </p>
                   )}
-                  {note && <SourceLanguage localized={note} />}
                 </Card>
               </li>
             );
@@ -91,7 +88,6 @@ const shown = (entry: Learning) => ({ name: localize(entry.name, lang), note: en
                       {note.text}
                     </p>
                   )}
-                  {note && <SourceLanguage localized={note} />}
                 </Card>
               </li>
             );

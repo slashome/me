@@ -1,4 +1,4 @@
-import { localize, sourceLanguageLabel, type Lang, type Localized } from '../../../shared/lib/i18n';
+import { localizeWithSource, sourceLanguageLabel, type Lang, type Sourced } from '../../../shared/lib/i18n';
 import type { Quote } from '../model/quote';
 
 export interface QuoteLine {
@@ -12,12 +12,12 @@ export interface QuoteDisplay {
   source?: string;
 }
 
-export const localizedQuote = (quote: Quote, lang: Lang): Localized => localize(quote.text, lang);
+export const localizedQuote = (quote: Quote, lang: Lang): Sourced => localizeWithSource(quote.text, lang);
 
 export function displayedQuote(quote: Quote, lang: Lang): QuoteDisplay {
   const shown = localizedQuote(quote, lang);
   return {
-    original: { text: quote.text.text, lang: quote.text.lang },
+    original: shown.original,
     translation: shown.translated ? { text: shown.text, lang: shown.lang } : undefined,
     source: sourceLanguageLabel(shown, lang),
   };
