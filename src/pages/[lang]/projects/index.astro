@@ -1,0 +1,29 @@
+---
+import Base from '../../../app/layouts/Base.astro';
+import { ProjectGrid, projects } from '../../../entities/project';
+import { GITHUB_URL } from '../../../shared/config';
+import { getLangFromUrl, langParams, t } from '../../../shared/lib/i18n';
+import { Icon } from '../../../shared/ui/icon';
+import { MetaList } from '../../../shared/ui/meta-list';
+import { PageHeader } from '../../../shared/ui/page-header';
+
+export const getStaticPaths = langParams;
+
+const lang = getLangFromUrl(Astro.url);
+const all = await projects();
+const active = all.filter((project) => project.status === 'actif').length;
+---
+
+<Base title={t(lang, 'nav.projects')}>
+  <PageHeader title={t(lang, 'nav.projects')}>
+    <MetaList slot="meta">
+      <li>{t(lang, 'projects.count')(all.length)}</li>
+      <li>{t(lang, 'projects.activeCount')(active)}</li>
+    </MetaList>
+    <a slot="actions" class="lu-button lu-button--outline" href={GITHUB_URL}>
+      <Icon name="github" />
+      {t(lang, 'projects.allRepos')}
+    </a>
+  </PageHeader>
+  <ProjectGrid projects={all} />
+</Base>

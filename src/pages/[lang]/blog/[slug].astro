@@ -1,0 +1,25 @@
+---
+import Base from '../../../app/layouts/Base.astro';
+import { adjacentPosts, posts, type AdjacentPosts, type Post } from '../../../entities/post';
+import { getLangFromUrl, localize, LOCALES } from '../../../shared/lib/i18n';
+import { PostArticle } from '../../../widgets/post-article';
+
+export async function getStaticPaths() {
+  const all = await posts();
+  return LOCALES.flatMap((lang) =>
+    all.map((post) => ({ params: { lang, slug: post.id }, props: { post, adjacent: adjacentPosts(all, post) } })),
+  );
+}
+
+interface Props {
+  post: Post;
+  adjacent: AdjacentPosts;
+}
+
+const { post, adjacent } = Astro.props;
+const lang = getLangFromUrl(Astro.url);
+---
+
+<Base title={localize(post.title, lang).text} description={localize(post.description, lang).text}>
+  <PostArticle post={post} adjacent={adjacent} />
+</Base>

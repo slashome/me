@@ -1,0 +1,105 @@
+---
+import Base from '../../app/layouts/Base.astro';
+import { BookCover, books } from '../../entities/book';
+import { people } from '../../entities/person';
+import { PostCard, posts } from '../../entities/post';
+import { ProjectGrid, projects } from '../../entities/project';
+import { RandomQuote } from '../../features/random-quote';
+import { OWNER_NAME } from '../../shared/config';
+import { getLangFromUrl, langParams, localizePath, t } from '../../shared/lib/i18n';
+import { EmptyState } from '../../shared/ui/empty-state';
+import { Icon } from '../../shared/ui/icon';
+import { PageHeader } from '../../shared/ui/page-header';
+import { Section } from '../../shared/ui/section';
+
+export const getStaticPaths = langParams;
+
+const lang = getLangFromUrl(Astro.url);
+
+const names = await people();
+const featured = (await projects()).filter((project) => project.featured);
+const [latest] = await posts();
+const reading = (await books()).filter((book) => book.shelf === 'reading');
+const authorNames = (slugs: string[]): string[] => slugs.map((slug) => names.get(slug)?.name ?? slug);
+---
+
+<Base title={OWNER_NAME}>
+  <div class="home">
+    <PageHeader size="display" title={OWNER_NAME} description={t(lang, 'site.tagline')}>
+      <Fragment slot="meta">
+        <a class="lu-button" href={localizePath('/projects/', lang)}>
+          {t(lang, 'home.seeProjects')}
+          <Icon name="arrow-right" />
+        </a>
+        <a class="lu-button lu-button--outline" href={localizePath('/profile/', lang)}>{t(lang, 'nav.profile')}</a>
+      </Fragment>
+    </PageHeader>
+
+    <RandomQuote />
+
+    <Section title={t(lang, 'home.featuredProjects')} id="projets" href={localizePath('/projects/', lang)} linkLabel={t(lang, 'home.allProjects')}>
+      <ProjectGrid projects={featured} headingLevel="h3" />
+    </Section>
+
+    <div class="home__pair">
+      <Section title={t(lang, 'home.latestPost')} id="dernier-billet" href={localizePath('/blog/', lang)} linkLabel={t(lang, 'home.allPosts')}>
+        {latest ? <PostCard post={latest} headingLevel="h3" variant="feature" /> : <EmptyState title={t(lang, 'home.noPost')} />}
+      </Section>
+
+      <Section title={t(lang, 'home.reading')} id="lecture" href={localizePath('/culture/books/', lang)} linkLabel={t(lang, 'home.allBooks')}>
+        {
+          reading.length > 0 ? (
+            <ul class="home__reading">
+              {reading.map((book) => (
+                <li>
+                  <BookCover book={book} authorNames={authorNames(book.authors)} showShelf={false} />
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <EmptyState title={t(lang, 'home.noReading')} />
+          )
+        }
+      </Section>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .home {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--lu-space-10) * 1.6);
+    margin-block-start: calc(-1 * var(--lu-space-10));
+
+    & > :global(.page-header) {
+      margin-block-end: calc(-1 * var(--lu-space-6));
+    }
+
+    & :global(.page-header__meta) {
+      gap: var(--lu-space-3);
+      margin-block-start: var(--lu-space-4);
+    }
+  }
+
+  .home__pair {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    gap: var(--lu-space-10);
+  }
+
+  .home__reading {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(10rem, 13rem));
+    gap: var(--lu-space-5);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  @media (max-width: 55.99rem) {
+    .home__pair {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>

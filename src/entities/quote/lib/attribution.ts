@@ -1,9 +1,4 @@
+import { t, type Lang } from '../../../shared/lib/i18n';
 import type { Attribution } from '../model/quote';
 
-const ATTRIBUTION_LABELS: Record<Attribution, string> = {
-  misattributed: 'attribution fausse',
-  disputed: 'attribution contestée',
-  altered: 'texte altéré en circulant',
-};
-
-export const attributionLabel = (attribution: Attribution): string => ATTRIBUTION_LABELS[attribution];
+export const attributionLabel = (attribution: Attribution, lang: Lang): string => t(lang, `attribution.${attribution}`);

@@ -1,40 +1,43 @@
 ---
-import { postHref, type AdjacentPosts } from '../../../entities/post';
+import { localizedPostHref, type AdjacentPosts, type Post } from '../../../entities/post';
+import { getLangFromUrl, localize, localizePath, t } from '../../../shared/lib/i18n';
 import { Icon } from '../../../shared/ui/icon';
 
 type Props = AdjacentPosts;
 
 const { previous, next } = Astro.props;
+const lang = getLangFromUrl(Astro.url);
+const titleOf = (post: Post) => localize(post.title, lang);
 ---
 
-<nav class="post-pager" aria-label="Billets voisins">
+<nav class="post-pager" aria-label={t(lang, 'post.neighbours')}>
   {
     previous ? (
-      <a class="post-pager__link post-pager__link--previous" href={postHref(previous)} rel="prev">
+      <a class="post-pager__link post-pager__link--previous" href={localizedPostHref(previous, lang)} rel="prev">
         <span class="post-pager__label">
           <Icon name="arrow-left" />
-          Billet précédent
+          {t(lang, 'post.previous')}
         </span>
-        <span class="post-pager__title">{previous.data.title}</span>
+        <span class="post-pager__title" lang={titleOf(previous).lang}>{titleOf(previous).text}</span>
       </a>
     ) : (
-      <a class="post-pager__link post-pager__link--previous" href="/blog/">
+      <a class="post-pager__link post-pager__link--previous" href={localizePath('/blog/', lang)}>
         <span class="post-pager__label">
           <Icon name="arrow-left" />
-          Blog
+          {t(lang, 'nav.blog')}
         </span>
-        <span class="post-pager__title">Tous les billets</span>
+        <span class="post-pager__title">{t(lang, 'home.allPosts')}</span>
       </a>
     )
   }
   {
     next && (
-      <a class="post-pager__link post-pager__link--next" href={postHref(next)} rel="next">
+      <a class="post-pager__link post-pager__link--next" href={localizedPostHref(next, lang)} rel="next">
         <span class="post-pager__label">
-          Billet suivant
+          {t(lang, 'post.next')}
           <Icon name="arrow-right" />
         </span>
-        <span class="post-pager__title">{next.data.title}</span>
+        <span class="post-pager__title" lang={titleOf(next).lang}>{titleOf(next).text}</span>
       </a>
     )
   }

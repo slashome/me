@@ -1,6 +1,9 @@
 ---
-import { CULTURE_NAVIGATION } from '../../../shared/config';
+import { cultureNavigation } from '../../../shared/config';
+import { getLangFromUrl, t } from '../../../shared/lib/i18n';
 import { SubNav } from '../../../shared/ui/sub-nav';
+
+const lang = getLangFromUrl(Astro.url);
 ---
 
-<SubNav links={CULTURE_NAVIGATION} label="Culture" />
+<SubNav links={cultureNavigation(lang)} label={t(lang, 'nav.culture')} />

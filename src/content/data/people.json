@@ -25,6 +25,16 @@
     "sortName": "Bacon, Francis",
     "lang": "fr",
     "bio": "Philosophe et homme d'État anglais, chancelier sous Jacques Ier. Dans le Novum Organum (1620), il oppose à la logique d'Aristote une méthode fondée sur l'observation et l'induction, et fait de la connaissance de la nature la condition du pouvoir sur elle.",
+    "translations": {
+      "en": {
+        "bio": "English philosopher and statesman, Lord Chancellor under James I. In the Novum Organum (1620), he sets against Aristotle's logic a method founded on observation and induction, and makes knowledge of nature the condition of power over it.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "bio": "Filósofo y estadista inglés, canciller bajo Jacobo I. En el Novum Organum (1620) opone a la lógica de Aristóteles un método basado en la observación y la inducción, y hace del conocimiento de la naturaleza la condición del poder sobre ella.",
+        "translatedBy": "claude"
+      }
+    },
     "born": "1561-01-22",
     "died": "1626-04-09",
     "gender": "m",
@@ -52,6 +62,16 @@
     "sortName": "Bill, Dany",
     "lang": "fr",
     "bio": "Boxeur camerounais, sept fois champion du monde de muay-thaï. En 1993, il devient le premier combattant venu de France à décrocher un titre mondial en Thaïlande.",
+    "translations": {
+      "en": {
+        "bio": "Cameroonian boxer, seven-time muay thai world champion. In 1993, he became the first fighter from France to win a world title in Thailand.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "bio": "Boxeador camerunés, siete veces campeón del mundo de muay thai. En 1993 se convirtió en el primer luchador llegado de Francia en conquistar un título mundial en Tailandia.",
+        "translatedBy": "claude"
+      }
+    },
     "born": "1973-04-28",
     "gender": "m",
     "nicknames": [
@@ -62,6 +82,10 @@
         "translations": {
           "en": {
             "text": "the Alien of Muay Thai"
+          },
+          "es": {
+            "text": "el Extraterrestre del Muay Thai",
+            "translatedBy": "claude"
           }
         }
       },
@@ -75,6 +99,10 @@
           },
           "en": {
             "text": "the Black One of the Death God"
+          },
+          "es": {
+            "text": "el Negro de la Muerte",
+            "translatedBy": "claude"
           }
         }
       },
@@ -88,6 +116,10 @@
           },
           "en": {
             "text": "Dangerous Black Lion"
+          },
+          "es": {
+            "text": "el León negro peligroso",
+            "translatedBy": "claude"
           }
         }
       }
@@ -113,6 +145,16 @@
     "sortName": "Boulestreau, Florian",
     "lang": "fr",
     "bio": "Développeur. Garde des phrases depuis longtemps. Le reste ne tient pas dans une ligne.",
+    "translations": {
+      "en": {
+        "bio": "Developer. Has been keeping sentences for a long time. The rest doesn't fit in one line.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "bio": "Desarrollador. Guarda frases desde hace mucho. Lo demás no cabe en una línea.",
+        "translatedBy": "claude"
+      }
+    },
     "born": "1981-06-16",
     "gender": "m",
     "nicknames": [
@@ -194,7 +236,17 @@
     "kind": "character",
     "name": "César",
     "lang": "fr",
-    "bio": "Personnage de Kaamelott, écrit par Alexandre Astier."
+    "bio": "Personnage de Kaamelott, écrit par Alexandre Astier.",
+    "translations": {
+      "en": {
+        "bio": "Character from Kaamelott, written by Alexandre Astier.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "bio": "Personaje de Kaamelott, escrito por Alexandre Astier.",
+        "translatedBy": "claude"
+      }
+    }
   },
   "cus-d-amato": {
     "kind": "person",
@@ -317,6 +369,16 @@
     "sortName": "Kushner, Harold S.",
     "lang": "fr",
     "bio": "Rabbin américain, longtemps à Temple Israel de Natick (Massachusetts), auteur de When Bad Things Happen to Good People (1981). Il signe l'avant-propos de la réédition de Man's Search for Meaning de Viktor Frankl en 2006.",
+    "translations": {
+      "en": {
+        "bio": "American rabbi, for many years at Temple Israel in Natick (Massachusetts), author of When Bad Things Happen to Good People (1981). He wrote the foreword to the 2006 reissue of Viktor Frankl's Man's Search for Meaning.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "bio": "Rabino estadounidense, durante muchos años en el Temple Israel de Natick (Massachusetts), autor de When Bad Things Happen to Good People (1981). Firma el prólogo de la reedición de 2006 de El hombre en busca de sentido, de Viktor Frankl.",
+        "translatedBy": "claude"
+      }
+    },
     "born": "1935-04-03",
     "died": "2023-04-28",
     "gender": "m",
@@ -368,6 +430,16 @@
     "sortName": "Næss, Arne",
     "lang": "fr",
     "bio": "Philosophe et alpiniste norvégien. Il forge en 1973 la distinction entre écologie « superficielle » et « profonde » (deep ecology), et a passé une partie de sa vie dans une cabane du Hallingskarvet.",
+    "translations": {
+      "en": {
+        "bio": "Norwegian philosopher and mountaineer. In 1973 he coined the distinction between “shallow” and “deep” ecology, and spent part of his life in a hut on the Hallingskarvet.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "bio": "Filósofo y alpinista noruego. En 1973 acuñó la distinción entre ecología «superficial» y «profunda» (deep ecology), y pasó parte de su vida en una cabaña del Hallingskarvet.",
+        "translatedBy": "claude"
+      }
+    },
     "born": "1912-01-27",
     "died": "2009-01-12",
     "gender": "m",
@@ -407,7 +479,17 @@
     "kind": "character",
     "name": "Ra's al Ghul",
     "lang": "fr",
-    "bio": "Personnage de Batman Begins."
+    "bio": "Personnage de Batman Begins.",
+    "translations": {
+      "en": {
+        "bio": "Character from Batman Begins.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "bio": "Personaje de Batman Begins.",
+        "translatedBy": "claude"
+      }
+    }
   },
   "hubert-reeves": {
     "kind": "person",
@@ -475,7 +557,17 @@
     "kind": "character",
     "name": "Tyrell Wellick",
     "lang": "fr",
-    "bio": "Personnage de la série Mr. Robot."
+    "bio": "Personnage de la série Mr. Robot.",
+    "translations": {
+      "en": {
+        "bio": "Character from the series Mr. Robot.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "bio": "Personaje de la serie Mr. Robot.",
+        "translatedBy": "claude"
+      }
+    }
   },
   "mike-tyson": {
     "kind": "person",
@@ -507,17 +599,47 @@
     "kind": "person",
     "name": "Anonyme",
     "lang": "fr",
-    "bio": "Agent conventionnel. Il porte ce qui est explicitement anonyme — un auteur qui a choisi de ne pas être nommé, un contributeur qui préfère ne pas l'être. À ne pas confondre avec un auteur INCONNU : dans ce cas l'item n'a simplement aucun crédit."
+    "bio": "Agent conventionnel. Il porte ce qui est explicitement anonyme — un auteur qui a choisi de ne pas être nommé, un contributeur qui préfère ne pas l'être. À ne pas confondre avec un auteur INCONNU : dans ce cas l'item n'a simplement aucun crédit.",
+    "translations": {
+      "en": {
+        "bio": "A conventional agent. It carries what is explicitly anonymous — an author who chose not to be named, a contributor who prefers not to be. Not to be confused with an UNKNOWN author: in that case the item simply has no credit.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "bio": "Agente convencional. Lleva lo que es explícitamente anónimo: un autor que eligió no ser nombrado, un colaborador que prefiere no serlo. No confundir con un autor DESCONOCIDO: en ese caso el elemento simplemente no tiene crédito.",
+        "translatedBy": "claude"
+      }
+    }
   },
   "platon": {
     "kind": "person",
     "name": "Platon",
     "lang": "fr",
     "bio": "Philosophe grec. Mononyme d'usage : pas de sortName.",
+    "translations": {
+      "en": {
+        "bio": "Greek philosopher. Known by a single name: no sortName.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "bio": "Filósofo griego. Conocido por un solo nombre: sin sortName.",
+        "translatedBy": "claude"
+      }
+    },
     "links": [
       {
         "label": "Wikipédia",
         "url": "https://fr.wikipedia.org/wiki/Platon"
+      }
+    ]
+  },
+  "claude": {
+    "kind": "software",
+    "name": "Claude",
+    "links": [
+      {
+        "label": "Anthropic",
+        "url": "https://www.anthropic.com/claude"
       }
     ]
   }

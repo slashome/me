@@ -2,6 +2,10 @@ import { getCollection } from 'astro:content';
 
 const DATA_COLLECTIONS = ['people', 'concepts', 'quotes', 'aphorisms', 'books', 'projects'] as const;
 
+const REFERENCING_COLLECTIONS = [...DATA_COLLECTIONS, 'blog', 'postTranslations'] as const;
+
+const SLUGGED = new Set<string>(DATA_COLLECTIONS);
+
 const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 
 interface Reference {
@@ -27,12 +31,12 @@ function* referencesIn(value: unknown, path: string): Generator<[string, Referen
 
 async function findProblems(): Promise<string[]> {
   const tables = await Promise.all(
-    DATA_COLLECTIONS.map(async (name) => ({ name, entries: (await getCollection(name)) as { id: string; data: unknown }[] })),
+    REFERENCING_COLLECTIONS.map(async (name) => ({ name, entries: (await getCollection(name)) as { id: string; data: unknown }[] })),
   );
   const ids = new Map(tables.map(({ name, entries }) => [name as string, new Set(entries.map((entry) => entry.id))]));
   return tables.flatMap(({ name, entries }) =>
     entries.flatMap(({ id, data }) => [
-      ...(SLUG.test(id) ? [] : [`${name}/${id}: the id is not a slug (lowercase, digits, dashes)`]),
+      ...(!SLUGGED.has(name) || SLUG.test(id) ? [] : [`${name}/${id}: the id is not a slug (lowercase, digits, dashes)`]),
       ...[...referencesIn(data, '')]
         .filter(([, ref]) => !ids.get(ref.collection)?.has(ref.id))
         .map(([path, ref]) => `${name}/${id}${path}: no ${ref.collection} entry "${ref.id}"`),

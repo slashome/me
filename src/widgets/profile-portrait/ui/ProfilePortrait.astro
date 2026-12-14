@@ -1,5 +1,6 @@
 ---
 import { goals, learning, skills } from '../../../entities/profile';
+import { getLangFromUrl, t } from '../../../shared/lib/i18n';
 import { Icon } from '../../../shared/ui/icon';
 import { initials } from '../lib/initials';
 import type { Contact } from '../model/contact';
@@ -24,7 +25,7 @@ const hasSections = Object.values(lists).some((list) => list.length > 0);
       <p class="profile-portrait__tagline">{tagline}</p>
     </div>
     <section class="profile-portrait__contact" aria-labelledby="me-joindre">
-      <h2 class="profile-portrait__contact-title" id="me-joindre">Me joindre</h2>
+      <h2 class="profile-portrait__contact-title" id="me-joindre">{t(getLangFromUrl(Astro.url), 'profile.contact')}</h2>
       <ul class="profile-portrait__contacts">
         {
           contacts.map((contact) => (

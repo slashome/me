@@ -3,6 +3,16 @@
   "weil-oeuvres": {
     "title": "Œuvres",
     "lang": "fr",
+    "translations": {
+      "en": {
+        "title": "Works",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Obras",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "simone-weil",
@@ -25,6 +35,18 @@
   "platon-la-republique": {
     "title": "La République",
     "lang": "fr",
+    "translations": {
+      "en": {
+        "title": "The Republic",
+        "translatorNote": "Titre usuel des traductions anglaises.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "La República",
+        "translatorNote": "Titre usuel des traductions espagnoles.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "platon",
@@ -45,6 +67,18 @@
   "marx-le-capital": {
     "title": "Le Capital",
     "lang": "fr",
+    "translations": {
+      "en": {
+        "title": "Capital",
+        "translatorNote": "Titre usuel des traductions anglaises (Capital: A Critique of Political Economy).",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "El capital",
+        "translatorNote": "Titre usuel des traductions espagnoles.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "karl-marx",
@@ -65,6 +99,18 @@
   "weil-l-enracinement": {
     "title": "L'Enracinement",
     "lang": "fr",
+    "translations": {
+      "en": {
+        "title": "The Need for Roots",
+        "translatorNote": "Titre de la traduction anglaise publiée (Arthur Wills, 1952).",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Echar raíces",
+        "translatorNote": "Titre de la traduction espagnole publiée (Trotta).",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "simone-weil",
@@ -86,6 +132,18 @@
   "spinoza-l-ethique": {
     "title": "L'Éthique",
     "lang": "fr",
+    "translations": {
+      "en": {
+        "title": "Ethics",
+        "translatorNote": "Titre usuel des traductions anglaises.",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Ética",
+        "translatorNote": "Titre usuel des traductions espagnoles.",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "baruch-spinoza",
@@ -107,6 +165,18 @@
   "kant-vers-la-paix-perpetuelle": {
     "title": "Vers la paix perpétuelle",
     "lang": "fr",
+    "translations": {
+      "en": {
+        "title": "Toward Perpetual Peace",
+        "translatorNote": "Titre usuel des traductions anglaises récentes (aussi Perpetual Peace).",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "Sobre la paz perpetua",
+        "translatorNote": "Titre usuel des traductions espagnoles (Tecnos).",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "emmanuel-kant",
@@ -128,6 +198,18 @@
   "stiegler-la-technique-et-le-temps": {
     "title": "La Technique et le Temps",
     "lang": "fr",
+    "translations": {
+      "en": {
+        "title": "Technics and Time",
+        "translatorNote": "Titre de la traduction anglaise publiée (Stanford University Press).",
+        "translatedBy": "claude"
+      },
+      "es": {
+        "title": "La técnica y el tiempo",
+        "translatorNote": "Titre de la traduction espagnole publiée (Hiru).",
+        "translatedBy": "claude"
+      }
+    },
     "credits": [
       {
         "agent": "bernard-stiegler",

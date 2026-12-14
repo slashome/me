@@ -1,30 +1,32 @@
 import type { Concept } from '../../../entities/concept';
 import type { Person } from '../../../entities/person';
-import type { Quote } from '../../../entities/quote';
+import { localizedQuote, type Quote } from '../../../entities/quote';
+import { localize, sourceLanguageLabel, type Lang } from '../../../shared/lib/i18n';
 
 export interface QuotePayload {
   slug: string;
   text: string;
-  lang?: string;
-  translation?: { lang: string; text: string };
+  lang: string;
+  source?: string;
   author?: { slug: string; name: string };
-  subjects: { slug: string; name: string }[];
+  subjects: { slug: string; name: string; lang: string }[];
 }
 
-export function buildQuotePayloads(quotes: Quote[], people: Map<string, Person>, concepts: Map<string, Concept>): QuotePayload[] {
-  return quotes.map((quote) => {
-    const author = quote.author ? people.get(quote.author) : undefined;
-    const subjects = quote.concepts.flatMap((slug) => {
-      const concept = concepts.get(slug);
-      return concept ? [{ slug: concept.slug, name: concept.name }] : [];
-    });
-    return {
-      slug: quote.slug,
-      text: quote.text,
-      lang: quote.lang,
-      translation: quote.translation ? { lang: quote.translation.lang, text: quote.translation.text } : undefined,
-      author: author ? { slug: author.slug, name: author.name } : undefined,
-      subjects,
-    };
+export function buildQuotePayload(quote: Quote, people: Map<string, Person>, concepts: Map<string, Concept>, siteLang: Lang): QuotePayload {
+  const author = quote.author ? people.get(quote.author) : undefined;
+  const shown = localizedQuote(quote, siteLang);
+  const subjects = quote.concepts.flatMap((slug) => {
+    const concept = concepts.get(slug);
+    if (!concept) return [];
+    const name = localize(concept.name, siteLang);
+    return [{ slug: concept.slug, name: name.text, lang: name.lang }];
   });
+  return {
+    slug: quote.slug,
+    text: shown.text,
+    lang: shown.lang,
+    source: sourceLanguageLabel(shown, siteLang),
+    author: author ? { slug: author.slug, name: author.name } : undefined,
+    subjects,
+  };
 }

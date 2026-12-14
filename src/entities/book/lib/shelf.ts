@@ -1,21 +1,8 @@
+import { t, type Lang } from '../../../shared/lib/i18n';
 import { SHELF_ORDER, type Shelf } from '../model/book';
 
-const SHELF_LABELS: Record<Shelf, string> = {
-  reading: 'en cours',
-  read: 'lu',
-  unread: 'à lire',
-  wanted: 'souhaité',
-};
+export const shelfLabel = (shelf: Shelf, lang: Lang): string => t(lang, `shelf.label.${shelf}`);
 
-const SHELF_HEADINGS: Record<Shelf, string> = {
-  reading: 'En cours',
-  read: 'Lus',
-  unread: 'À lire',
-  wanted: 'Souhaités',
-};
-
-export const shelfLabel = (shelf: Shelf): string => SHELF_LABELS[shelf];
-
-export const shelfHeading = (shelf: Shelf): string => SHELF_HEADINGS[shelf];
+export const shelfHeading = (shelf: Shelf, lang: Lang): string => t(lang, `shelf.heading.${shelf}`);
 
 export const shelves = (): Shelf[] => [...SHELF_ORDER];

@@ -2,6 +2,7 @@
 import type { Concept } from '../../../entities/concept';
 import type { Person } from '../../../entities/person';
 import { QuoteCard, type Quote } from '../../../entities/quote';
+import { getLangFromUrl, localize, t } from '../../../shared/lib/i18n';
 import { quoteCountLabel } from '../lib/count';
 import PersonSheet from './PersonSheet.astro';
 
@@ -12,13 +13,16 @@ interface Props {
 }
 
 const { quotes, people, concepts } = Astro.props;
+const lang = getLangFromUrl(Astro.url);
+
+const subjectName = (slug: string) => {
+  const concept = concepts.get(slug);
+  return concept ? [{ slug, name: localize(concept.name, lang) }] : [];
+};
 
 const subjects = [...new Set(quotes.flatMap((q) => q.concepts))]
-  .flatMap((slug) => {
-    const concept = concepts.get(slug);
-    return concept ? [concept] : [];
-  })
-  .sort((a, b) => a.name.localeCompare(b.name, 'fr'));
+  .flatMap(subjectName)
+  .sort((a, b) => a.name.text.localeCompare(b.name.text, lang));
 
 const authors = [...new Set(quotes.flatMap((q) => (q.author ? [q.author] : [])))].flatMap((slug) => {
   const person = people.get(slug);
@@ -28,24 +32,28 @@ const authors = [...new Set(quotes.flatMap((q) => (q.author ? [q.author] : [])))
 
 <div class="quote-browser" data-quote-browser>
   <div class="quote-browser__toolbar">
-    <div class="quote-browser__filter" role="group" aria-label="Filtrer par sujet" data-quote-filter hidden>
-      <button type="button" class="lu-tag quote-browser__toggle" aria-pressed="true" data-subject="">Tous</button>
+    <div class="quote-browser__filter" role="group" aria-label={t(lang, 'quotes.filter')} data-quote-filter hidden>
+      <button type="button" class="lu-tag quote-browser__toggle" aria-pressed="true" data-subject="">
+        {t(lang, 'quotes.allSubjects')}
+      </button>
       {
         subjects.map((subject) => (
-          <button type="button" class="lu-tag quote-browser__toggle" aria-pressed="false" data-subject={subject.slug}>
-            {subject.name}
+          <button type="button" class="lu-tag quote-browser__toggle" aria-pressed="false" data-subject={subject.slug} lang={subject.name.lang}>
+            {subject.name.text}
           </button>
         ))
       }
     </div>
-    <p class="quote-browser__count" aria-live="polite" data-quote-count>{quoteCountLabel(quotes.length)}</p>
+    <p class="quote-browser__count" aria-live="polite" data-quote-count>
+      {quoteCountLabel(quotes.length, lang)}
+    </p>
   </div>
 
   <ul class="quote-browser__list">
     {
       quotes.map((quote) => {
         const author = quote.author ? people.get(quote.author) : undefined;
-        const names = quote.concepts.flatMap((slug) => concepts.get(slug)?.name ?? []);
+        const names = quote.concepts.flatMap(subjectName).map((subject) => subject.name);
         return (
           <li class="quote-browser__item" data-quote data-subjects={quote.concepts.join(' ')}>
             <QuoteCard quote={quote}>
@@ -60,7 +68,9 @@ const authors = [...new Set(quotes.flatMap((q) => (q.author ? [q.author] : [])))
               {names.length > 0 && (
                 <Fragment slot="meta">
                   {names.map((name) => (
-                    <span class="quote-browser__subject">{name}</span>
+                    <span class="quote-browser__subject" lang={name.lang}>
+                      {name.text}
+                    </span>
                   ))}
                 </Fragment>
               )}
@@ -73,7 +83,7 @@ const authors = [...new Set(quotes.flatMap((q) => (q.author ? [q.author] : [])))
 
   {authors.map(({ person, quotes: theirs }) => <PersonSheet person={person} quotes={theirs} />)}
 
-  <lu-sheet heading="Auteur" close-label="Fermer"></lu-sheet>
+  <lu-sheet heading={t(lang, 'quotes.author')} close-label={t(lang, 'quotes.close')}></lu-sheet>
 </div>
 
 <script>

@@ -1,0 +1,22 @@
+---
+import Base from '../../../../app/layouts/Base.astro';
+import { books } from '../../../../entities/book';
+import { people } from '../../../../entities/person';
+import { getLangFromUrl, langParams, t } from '../../../../shared/lib/i18n';
+import { PageHeader } from '../../../../shared/ui/page-header';
+import { BookShelf } from '../../../../widgets/book-shelf';
+import { CultureNav } from '../../../../widgets/culture-nav';
+
+export const getStaticPaths = langParams;
+
+const lang = getLangFromUrl(Astro.url);
+const all = await books();
+---
+
+<Base title={t(lang, 'nav.books')}>
+  <PageHeader eyebrow={t(lang, 'nav.culture')} title={t(lang, 'nav.books')}>
+    <p slot="meta">{t(lang, 'books.count')(all.length)}</p>
+    <CultureNav slot="actions" />
+  </PageHeader>
+  <BookShelf books={all} people={await people()} />
+</Base>

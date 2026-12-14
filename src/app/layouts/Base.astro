@@ -6,11 +6,13 @@ import '@fontsource/inter/400.css';
 import '@fontsource/inter/500.css';
 import '@fontsource/inter/600.css';
 import '../styles/lumen.css';
-import { GITHUB_URL, NAVIGATION, OWNER_NAME, SITE_NAME, TAGLINE } from '../../shared/config';
+import { GITHUB_URL, navigation, OWNER_NAME, SITE_NAME } from '../../shared/config';
 import { assertContentIntegrity } from '../../shared/lib/content';
+import { DEFAULT_LANG, getLangFromUrl, localizePath, LOCALES, stripLang, t } from '../../shared/lib/i18n';
 import { AppearanceInit, AppearanceToggle } from '../../shared/ui/appearance-toggle';
 import { Container } from '../../shared/ui/container';
 import { IconButton } from '../../shared/ui/icon-button';
+import { LanguageSwitcher } from '../../shared/ui/language-switcher';
 import { SiteFooter } from '../../shared/ui/site-footer';
 import { SiteHeader } from '../../shared/ui/site-header';
 
@@ -21,15 +23,21 @@ interface Props {
 
 await assertContentIntegrity();
 
-const { title, description = `${OWNER_NAME} — ${TAGLINE}` } = Astro.props;
+const lang = getLangFromUrl(Astro.url);
+const { title, description = `${OWNER_NAME} — ${t(lang, 'site.tagline')}` } = Astro.props;
 
 const path = Astro.url.pathname;
+const page = stripLang(path);
+const isRoot = path === '/';
 const canonical = new URL(path, Astro.site);
-const fullTitle = path === '/' ? SITE_NAME : `${title} — ${SITE_NAME}`;
+const fullTitle = isRoot || page === '/' ? SITE_NAME : `${title} — ${SITE_NAME}`;
+const alternates = LOCALES.map((alternate) => ({ lang: alternate, href: localizePath(page, alternate) }));
+const homeHref = localizePath('/', lang);
+const rssTitle = `${t(lang, 'nav.blog')} — ${SITE_NAME}`;
 const [brandRoot, ...brandRest] = SITE_NAME.split('/');
 ---
 
-<html lang="fr">
+<html lang={lang}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -37,23 +45,27 @@ const [brandRoot, ...brandRest] = SITE_NAME.split('/');
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    <link rel="alternate" type="application/rss+xml" title={`Blog — ${SITE_NAME}`} href="/rss.xml" />
+    {alternates.map((alternate) => <link rel="alternate" hreflang={alternate.lang} href={new URL(alternate.href, Astro.site)} />)}
+    <link rel="alternate" hreflang="x-default" href={new URL(isRoot ? '/' : localizePath(page, DEFAULT_LANG), Astro.site)} />
+    <link rel="alternate" type="application/rss+xml" title={rssTitle} href="/rss.xml" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta name="generator" content={Astro.generator} />
     <AppearanceInit />
+    <slot name="head" />
   </head>
 
   <body>
-    <a class="skip-link lu-button" href="#contenu">Aller au contenu</a>
-    <SiteHeader name={SITE_NAME} links={NAVIGATION} navLabel="Navigation principale">
+    <a class="skip-link lu-button" href="#contenu">{t(lang, 'layout.skipLink')}</a>
+    <SiteHeader name={SITE_NAME} homeHref={homeHref} links={navigation(lang)} navLabel={t(lang, 'layout.mainNav')}>
       <Fragment slot="brand">{brandRoot}{brandRest.length > 0 && <span class="brand-suffix">/{brandRest.join('/')}</span>}</Fragment>
       <Fragment slot="actions">
-        <IconButton href={GITHUB_URL} icon="github" label="GitHub" />
-        <IconButton href="/rss.xml" icon="rss" label="Flux RSS" />
-        <AppearanceToggle label="Mode sombre" />
+        <LanguageSwitcher current={isRoot ? undefined : lang} links={alternates} label={t(lang, 'layout.language')} />
+        <IconButton href={GITHUB_URL} icon="github" label={t(lang, 'layout.github')} />
+        <IconButton href="/rss.xml" icon="rss" label={t(lang, 'layout.rssFeed')} />
+        <AppearanceToggle label={t(lang, 'layout.darkMode')} />
       </Fragment>
     </SiteHeader>
     <Container as="main" id="contenu">
@@ -62,7 +74,7 @@ const [brandRoot, ...brandRest] = SITE_NAME.split('/');
     <SiteFooter>
       <span>{SITE_NAME}</span>
       <Fragment slot="links">
-        <a href={GITHUB_URL}>GitHub</a>
+        <a href={GITHUB_URL}>{t(lang, 'layout.github')}</a>
         <a href="/rss.xml">RSS</a>
       </Fragment>
     </SiteFooter>

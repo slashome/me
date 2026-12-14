@@ -15,7 +15,7 @@ const pathname = Astro.url.pathname;
     {
       links.map((link) => (
         <li>
-          <a class="sub-nav__link" href={link.href} aria-current={currentState(link.href, pathname, link.match)}>
+          <a class="sub-nav__link" href={link.href} aria-current={currentState(link.href, pathname, link.match, link.exact)}>
             {link.label}
           </a>
         </li>

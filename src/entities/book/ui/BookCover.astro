@@ -1,4 +1,5 @@
 ---
+import { getLangFromUrl, localize } from '../../../shared/lib/i18n';
 import { shelfLabel } from '../lib/shelf';
 import { bookTint } from '../lib/tint';
 import type { Book } from '../model/book';
@@ -11,18 +12,20 @@ interface Props {
 }
 
 const { book, authorNames, headingLevel: Heading = 'h3', showShelf = true } = Astro.props;
+const lang = getLangFromUrl(Astro.url);
+const title = localize(book.title, lang);
 ---
 
 <article class:list={['book', { 'book--reading': book.shelf === 'reading' }]} style={`--book-tint: ${bookTint(book.slug)}%`}>
   <div class="book__cover">
     {authorNames.length > 0 && <p class="book__authors">{authorNames.join(', ')}</p>}
-    <Heading class="book__title">{book.title}</Heading>
+    <Heading class="book__title" lang={title.lang}>{title.text}</Heading>
     {book.published && <p class="book__year">{book.published}</p>}
   </div>
   {
     showShelf && book.shelf && (
       <p class="book__shelf">
-        <span class:list={['lu-badge', book.shelf === 'reading' ? 'lu-badge--primary' : 'lu-badge--outline']}>{shelfLabel(book.shelf)}</span>
+        <span class:list={['lu-badge', book.shelf === 'reading' ? 'lu-badge--primary' : 'lu-badge--outline']}>{shelfLabel(book.shelf, lang)}</span>
       </p>
     )
   }

@@ -1,0 +1,21 @@
+---
+import { getLangFromUrl, sourceLanguageLabel, type Localized } from '../../../lib/i18n';
+
+interface Props {
+  localized: Localized<unknown>;
+  class?: string;
+}
+
+const { localized, class: className } = Astro.props;
+const label = sourceLanguageLabel(localized, getLangFromUrl(Astro.url));
+---
+
+{label && <span class:list={['source-language', className]}>{label}</span>}
+
+<style>
+  .source-language {
+    color: var(--lu-color-muted-foreground);
+    font-size: var(--lu-font-size-xs);
+    font-style: italic;
+  }
+</style>

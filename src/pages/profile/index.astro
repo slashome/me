@@ -1,9 +1,0 @@
----
-import Base from '../../app/layouts/Base.astro';
-import { GITHUB_URL, OWNER_NAME, TAGLINE } from '../../shared/config';
-import { ProfilePortrait } from '../../widgets/profile-portrait';
----
-
-<Base title="Profil">
-  <ProfilePortrait name={OWNER_NAME} tagline={TAGLINE} contacts={[{ href: GITHUB_URL, label: 'github.com/slashome', icon: 'github' }]} />
-</Base>

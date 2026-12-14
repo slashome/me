@@ -2,42 +2,41 @@
 import { concepts } from '../../../entities/concept';
 import { people } from '../../../entities/person';
 import { pickQuote, quotes as allQuotes } from '../../../entities/quote';
+import { getLangFromUrl, localizePath, t } from '../../../shared/lib/i18n';
 import { Section } from '../../../shared/ui/section';
-import { buildQuotePayloads } from '../model/payload';
+import { buildQuotePayload } from '../model/payload';
 
+const lang = getLangFromUrl(Astro.url);
 const names = await people();
 const subjects = await concepts();
 const quotes = await allQuotes();
-const quote = pickQuote(quotes);
-const author = quote?.author ? names.get(quote.author) : undefined;
-const quoteSubjects = quote
-  ? quote.concepts.flatMap((slug) => {
-      const concept = subjects.get(slug);
-      return concept ? [concept.name] : [];
-    })
-  : [];
-const payload = JSON.stringify(buildQuotePayloads(quotes, names, subjects)).replace(/</g, '\\u003c');
+const quote = pickQuote(quotes, lang);
+const payloads = quotes.map((entry) => buildQuotePayload(entry, names, subjects, lang));
+const shown = quote ? buildQuotePayload(quote, names, subjects, lang) : undefined;
+const payload = JSON.stringify(payloads).replace(/</g, '\\u003c');
 ---
 
 {
-  quote && (
-    <Section title="Une citation" id="citation" href="/culture/quotes/" linkLabel="Toutes les citations" visuallyHiddenTitle>
-      <figure class="random-quote" id="random-quote" data-slug={quote.slug}>
+  shown && (
+    <Section title={t(lang, 'home.quote')} id="citation" href={localizePath('/culture/quotes/', lang)} linkLabel={t(lang, 'home.allQuotes')} visuallyHiddenTitle>
+      <figure class="random-quote" id="random-quote" data-slug={shown.slug}>
         <span class="random-quote__mark" aria-hidden="true">
           “
         </span>
-        <blockquote class="random-quote__text" lang={quote.lang}>
-          {quote.text}
+        <blockquote class="random-quote__text" lang={shown.lang}>
+          {shown.text}
         </blockquote>
-        <p class="random-quote__translation" lang={quote.translation?.lang} hidden={!quote.translation}>
-          {quote.translation?.text}
+        <p class="random-quote__source" hidden={!shown.source}>
+          {shown.source}
         </p>
-        <figcaption class="random-quote__caption" hidden={!author}>
-          <cite class="random-quote__author">{author?.name}</cite>
+        <figcaption class="random-quote__caption" hidden={!shown.author}>
+          <cite class="random-quote__author">{shown.author?.name}</cite>
         </figcaption>
-        <div class="random-quote__meta" hidden={quoteSubjects.length === 0}>
-          {quoteSubjects.map((name) => (
-            <span class="random-quote__subject">{name}</span>
+        <div class="random-quote__meta" hidden={shown.subjects.length === 0}>
+          {shown.subjects.map((subject) => (
+            <span class="random-quote__subject" lang={subject.lang}>
+              {subject.name}
+            </span>
           ))}
         </div>
       </figure>
@@ -56,16 +55,13 @@ const payload = JSON.stringify(buildQuotePayloads(quotes, names, subjects)).repl
               const text = root.querySelector('.random-quote__text');
               if (text) {
                 text.textContent = pick.text;
-                if (pick.lang) text.setAttribute('lang', pick.lang);
-                else text.removeAttribute('lang');
+                text.setAttribute('lang', pick.lang);
               }
 
-              const translation = root.querySelector('.random-quote__translation');
-              if (translation) {
-                translation.hidden = !pick.translation;
-                translation.textContent = pick.translation ? pick.translation.text : '';
-                if (pick.translation) translation.setAttribute('lang', pick.translation.lang);
-                else translation.removeAttribute('lang');
+              const source = root.querySelector('.random-quote__source');
+              if (source) {
+                source.hidden = !pick.source;
+                source.textContent = pick.source || '';
               }
 
               const caption = root.querySelector('.random-quote__caption');
@@ -82,6 +78,7 @@ const payload = JSON.stringify(buildQuotePayloads(quotes, names, subjects)).repl
                   const span = document.createElement('span');
                   span.className = 'random-quote__subject';
                   span.textContent = subject.name;
+                  span.setAttribute('lang', subject.lang);
                   if (cidAttribute) span.setAttribute(cidAttribute, '');
                   meta.appendChild(span);
                 });
@@ -127,15 +124,14 @@ const payload = JSON.stringify(buildQuotePayloads(quotes, names, subjects)).repl
     text-wrap: balance;
   }
 
-  .random-quote__translation {
+  .random-quote__source {
     margin: 0;
-    padding-inline-start: var(--lu-space-3);
-    border-inline-start: 2px solid var(--lu-color-border);
     color: var(--lu-color-muted-foreground);
-    font-size: var(--lu-font-size-base);
+    font-size: var(--lu-font-size-sm);
+    font-style: italic;
   }
 
-  .random-quote__translation[hidden] {
+  .random-quote__source[hidden] {
     display: none;
   }
 

@@ -1,0 +1,90 @@
+---
+import { endonym, type Lang } from '../../../lib/i18n';
+
+interface Props {
+  current?: Lang;
+  links: { lang: Lang; href: string }[];
+  label: string;
+}
+
+const { current, links, label } = Astro.props;
+---
+
+<nav class="language-switcher" aria-label={label}>
+  <ul class="language-switcher__list">
+    {
+      links.map(({ lang, href }) => (
+        <li>
+          <a
+            class="language-switcher__link"
+            href={href}
+            hreflang={lang}
+            lang={lang}
+            aria-current={lang === current ? 'true' : undefined}
+            data-lang-link={lang}
+          >
+            <span aria-hidden="true">{lang.toUpperCase()}</span>
+            <span class="lu-visually-hidden">{endonym(lang)}</span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</nav>
+
+<script>
+  import { bindLanguageLinks } from '../lib/remember';
+
+  bindLanguageLinks();
+</script>
+
+<style>
+  .language-switcher__list {
+    display: flex;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .language-switcher__link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-inline-size: var(--lu-control-height-sm);
+    block-size: var(--lu-control-height-sm);
+    padding-inline: var(--lu-space-1-5);
+    border-radius: var(--lu-radius-md);
+    color: var(--lu-color-muted-foreground);
+    font-size: var(--lu-font-size-xs);
+    font-weight: var(--lu-font-weight-semibold);
+    letter-spacing: 0.04em;
+    text-decoration: none;
+    transition:
+      color var(--lu-motion-hover-duration) var(--lu-motion-hover-easing),
+      background-color var(--lu-motion-hover-duration) var(--lu-motion-hover-easing);
+
+    &:hover {
+      background: var(--lu-color-muted);
+      color: var(--lu-color-foreground);
+    }
+
+    &[aria-current] {
+      background: var(--lu-color-muted);
+      color: var(--lu-color-foreground);
+    }
+  }
+
+  @media (max-width: 47.99rem) {
+    .language-switcher__link {
+      min-inline-size: 0;
+      padding-inline: var(--lu-space-1);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .language-switcher__link {
+      transition: none;
+    }
+  }
+</style>

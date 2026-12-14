@@ -1,6 +1,6 @@
 import type { Project } from '../model/project';
 
-const sharedTags = (a: Project, b: Project): number => (a.tags ?? []).filter((tag) => b.tags?.includes(tag)).length;
+const sharedTags = (a: Project, b: Project): number => a.tags.text.filter((tag) => b.tags.text.includes(tag)).length;
 
 export function relatedProjects(project: Project, all: Project[], limit = 3): Project[] {
   return all

@@ -48,8 +48,3 @@ Chaque fichier déclare son `$schema`, que `pnpm check` (ou `pnpm dev`) génère
 
 Le déploiement part tout seul à chaque push sur `main`
 (`.github/workflows/deploy.yml`).
-
-## Licences
-
-- **Code** : [MIT](LICENSE)
-- **Contenu éditorial** : [CC BY 4.0](LICENSE-CONTENT)

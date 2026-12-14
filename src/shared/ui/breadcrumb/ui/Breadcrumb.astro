@@ -12,14 +12,14 @@ const { trail, label } = Astro.props;
 <nav class="lu-breadcrumb" aria-label={label}>
   <ol class="lu-breadcrumb__list">
     {
-      trail.map(({ href, label: crumb }, index) => (
+      trail.map(({ href, label: crumb, lang }, index) => (
         <li class="lu-breadcrumb__item">
           {index < trail.length - 1 && href ? (
-            <a class="lu-breadcrumb__link" href={href}>
+            <a class="lu-breadcrumb__link" href={href} lang={lang}>
               {crumb}
             </a>
           ) : (
-            <span class="lu-breadcrumb__link" aria-current="page">
+            <span class="lu-breadcrumb__link" aria-current="page" lang={lang}>
               {crumb}
             </span>
           )}

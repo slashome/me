@@ -1,5 +1,6 @@
 import { getCollection } from 'astro:content';
 import { SKILL_LEVELS } from '../../../shared/lib/content';
+import { translatable, type Translatable } from '../../../shared/lib/i18n';
 
 export { SKILL_LEVELS };
 
@@ -10,28 +11,39 @@ interface Visibility {
   private?: boolean;
 }
 
-export interface Skill {
-  slug: string;
+interface ProfileText {
   name: string;
-  level: SkillLevel;
   note?: string;
+}
+
+interface ProfileData extends ProfileText, Visibility {
+  lang: string;
+  translations?: Partial<Record<string, Partial<ProfileText>>>;
 }
 
 export interface Learning {
   slug: string;
-  name: string;
-  note?: string;
+  name: Translatable;
+  note?: Translatable;
+}
+
+export interface Skill extends Learning {
+  level: SkillLevel;
 }
 
 export type Goal = Learning;
 
 const isPublic = ({ data }: { data: Visibility }): boolean => !data.draft && !data.private;
 
+const entry = (slug: string, { name, note, lang, translations }: ProfileData): Learning => ({
+  slug,
+  name: translatable(name, lang, translations, (translation) => translation.name),
+  note: note ? translatable(note, lang, translations, (translation) => translation.note) : undefined,
+});
+
 export const skills = async (): Promise<Skill[]> =>
-  (await getCollection('skills', isPublic)).map(({ id, data: { name, level, note } }) => ({ slug: id, name, level, note }));
+  (await getCollection('skills', isPublic)).map(({ id, data }) => ({ ...entry(id, data), level: data.level }));
 
-export const learning = async (): Promise<Learning[]> =>
-  (await getCollection('learning', isPublic)).map(({ id, data: { name, note } }) => ({ slug: id, name, note }));
+export const learning = async (): Promise<Learning[]> => (await getCollection('learning', isPublic)).map(({ id, data }) => entry(id, data));
 
-export const goals = async (): Promise<Goal[]> =>
-  (await getCollection('goals', isPublic)).map(({ id, data: { name, note } }) => ({ slug: id, name, note }));
+export const goals = async (): Promise<Goal[]> => (await getCollection('goals', isPublic)).map(({ id, data }) => entry(id, data));

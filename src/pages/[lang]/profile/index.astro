@@ -1,0 +1,14 @@
+---
+import Base from '../../../app/layouts/Base.astro';
+import { GITHUB_URL, OWNER_NAME } from '../../../shared/config';
+import { getLangFromUrl, langParams, t } from '../../../shared/lib/i18n';
+import { ProfilePortrait } from '../../../widgets/profile-portrait';
+
+export const getStaticPaths = langParams;
+
+const lang = getLangFromUrl(Astro.url);
+---
+
+<Base title={t(lang, 'nav.profile')}>
+  <ProfilePortrait name={OWNER_NAME} tagline={t(lang, 'site.tagline')} contacts={[{ href: GITHUB_URL, label: 'github.com/slashome', icon: 'github' }]} />
+</Base>

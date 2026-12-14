@@ -1,0 +1,25 @@
+---
+import Base from '../../../app/layouts/Base.astro';
+import { projects, relatedProjects, type Project } from '../../../entities/project';
+import { getLangFromUrl, localize, LOCALES } from '../../../shared/lib/i18n';
+import { ProjectDetail } from '../../../widgets/project-detail';
+
+export async function getStaticPaths() {
+  const all = await projects();
+  return LOCALES.flatMap((lang) =>
+    all.map((project) => ({ params: { lang, slug: project.slug }, props: { project, related: relatedProjects(project, all) } })),
+  );
+}
+
+interface Props {
+  project: Project;
+  related: Project[];
+}
+
+const { project, related } = Astro.props;
+const lang = getLangFromUrl(Astro.url);
+---
+
+<Base title={project.name} description={localize(project.description, lang).text}>
+  <ProjectDetail project={project} related={related} />
+</Base>

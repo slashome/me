@@ -1,0 +1,24 @@
+---
+import Base from '../../../app/layouts/Base.astro';
+import { posts } from '../../../entities/post';
+import { getLangFromUrl, langParams, t } from '../../../shared/lib/i18n';
+import { Icon } from '../../../shared/ui/icon';
+import { PageHeader } from '../../../shared/ui/page-header';
+import { PostList } from '../../../widgets/post-list';
+
+export const getStaticPaths = langParams;
+
+const lang = getLangFromUrl(Astro.url);
+const all = await posts();
+---
+
+<Base title={t(lang, 'nav.blog')}>
+  <PageHeader title={t(lang, 'nav.blog')}>
+    <p slot="meta">{t(lang, 'blog.count')(all.length)}</p>
+    <a slot="actions" class="lu-button lu-button--outline" href="/rss.xml">
+      <Icon name="rss" />
+      {t(lang, 'layout.rssFeed')}
+    </a>
+  </PageHeader>
+  <PostList posts={all} />
+</Base>
