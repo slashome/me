@@ -5,17 +5,17 @@ import { spaceVar, type Space } from '../../../lib/space';
 type Props<Tag extends HTMLTag> = Polymorphic<{ as: Tag; min: string; gap?: Space }>;
 
 const { as: Tag = 'div', min, gap = '6', class: className, ...attributes } = Astro.props;
-const gapValue = spaceVar(gap);
+const style = `--grid-min: ${min}; --grid-gap: ${spaceVar(gap)}`;
 ---
 
-<Tag class:list={['grid', className]} {...attributes}>
+<Tag class:list={['grid', className]} style={style} {...attributes}>
   <slot />
 </Tag>
 
-<style define:vars={{ min, gapValue }}>
+<style>
   .grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--min)), 1fr));
-    gap: var(--gapValue);
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--grid-min)), 1fr));
+    gap: var(--grid-gap);
   }
 </style>

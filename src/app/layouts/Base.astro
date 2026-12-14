@@ -1,0 +1,67 @@
+---
+import '../styles/site.css';
+import '../styles/texture.css';
+import '@slashome/lumen/lumen.css';
+import '@fontsource/inter/400.css';
+import '@fontsource/inter/500.css';
+import '@fontsource/inter/600.css';
+import '../styles/lumen.css';
+import { GITHUB_URL, NAVIGATION, OWNER_NAME, SITE_NAME, TAGLINE } from '../../shared/config';
+import { AppearanceInit, AppearanceToggle } from '../../shared/ui/appearance-toggle';
+import { Container } from '../../shared/ui/container';
+import { IconButton } from '../../shared/ui/icon-button';
+import { SiteFooter } from '../../shared/ui/site-footer';
+import { SiteHeader } from '../../shared/ui/site-header';
+
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const { title, description = `${OWNER_NAME} — ${TAGLINE}` } = Astro.props;
+
+const path = Astro.url.pathname;
+const canonical = new URL(path, Astro.site);
+const fullTitle = path === '/' ? SITE_NAME : `${title} — ${SITE_NAME}`;
+const [brandRoot, ...brandRest] = SITE_NAME.split('/');
+---
+
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" type="application/rss+xml" title={`Blog — ${SITE_NAME}`} href="/rss.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta name="generator" content={Astro.generator} />
+    <AppearanceInit />
+  </head>
+
+  <body>
+    <a class="skip-link lu-button" href="#contenu">Aller au contenu</a>
+    <SiteHeader name={SITE_NAME} links={NAVIGATION} navLabel="Navigation principale">
+      <Fragment slot="brand">{brandRoot}{brandRest.length > 0 && <span class="brand-suffix">/{brandRest.join('/')}</span>}</Fragment>
+      <Fragment slot="actions">
+        <IconButton href={GITHUB_URL} icon="github" label="GitHub" />
+        <IconButton href="/rss.xml" icon="rss" label="Flux RSS" />
+        <AppearanceToggle label="Mode sombre" />
+      </Fragment>
+    </SiteHeader>
+    <Container as="main" id="contenu">
+      <slot />
+    </Container>
+    <SiteFooter>
+      <span>{SITE_NAME}</span>
+      <Fragment slot="links">
+        <a href={GITHUB_URL}>GitHub</a>
+        <a href="/rss.xml">RSS</a>
+      </Fragment>
+    </SiteFooter>
+  </body>
+</html>

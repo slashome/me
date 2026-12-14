@@ -1,0 +1,30 @@
+---
+import type { Crumb } from '../model/crumb';
+
+interface Props {
+  trail: Crumb[];
+  label: string;
+}
+
+const { trail, label } = Astro.props;
+---
+
+<nav class="lu-breadcrumb" aria-label={label}>
+  <ol class="lu-breadcrumb__list">
+    {
+      trail.map(({ href, label: crumb }, index) => (
+        <li class="lu-breadcrumb__item">
+          {index < trail.length - 1 && href ? (
+            <a class="lu-breadcrumb__link" href={href}>
+              {crumb}
+            </a>
+          ) : (
+            <span class="lu-breadcrumb__link" aria-current="page">
+              {crumb}
+            </span>
+          )}
+        </li>
+      ))
+    }
+  </ol>
+</nav>

@@ -1,0 +1,125 @@
+---
+import { shelfLabel } from '../lib/shelf';
+import { bookTint } from '../lib/tint';
+import type { Book } from '../model/book';
+
+interface Props {
+  book: Book;
+  authorNames: string[];
+  headingLevel?: 'h2' | 'h3';
+  showShelf?: boolean;
+}
+
+const { book, authorNames, headingLevel: Heading = 'h3', showShelf = true } = Astro.props;
+---
+
+<article class:list={['book', { 'book--reading': book.shelf === 'reading' }]} style={`--book-tint: ${bookTint(book.slug)}%`}>
+  <div class="book__cover">
+    {authorNames.length > 0 && <p class="book__authors">{authorNames.join(', ')}</p>}
+    <Heading class="book__title">{book.title}</Heading>
+    {book.published && <p class="book__year">{book.published}</p>}
+  </div>
+  {
+    showShelf && book.shelf && (
+      <p class="book__shelf">
+        <span class:list={['lu-badge', book.shelf === 'reading' ? 'lu-badge--primary' : 'lu-badge--outline']}>{shelfLabel(book.shelf)}</span>
+      </p>
+    )
+  }
+</article>
+
+<style>
+  .book {
+    display: flex;
+    flex-direction: column;
+    gap: var(--lu-space-3);
+  }
+
+  .book__cover {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: var(--lu-space-3);
+    container-type: inline-size;
+    aspect-ratio: 2 / 3;
+    padding: var(--lu-space-6) var(--lu-space-5) var(--lu-space-5) calc(var(--lu-space-5) + var(--lu-space-3));
+    overflow: hidden;
+    border: 1px solid color-mix(in oklab, var(--lu-color-primary) calc(var(--book-tint) + 10%), var(--lu-color-border));
+    border-radius: var(--lu-radius-xs) var(--lu-radius-md) var(--lu-radius-md) var(--lu-radius-xs);
+    background: color-mix(in oklab, var(--lu-color-primary) var(--book-tint), var(--lu-color-muted));
+    box-shadow: var(--lu-shadow-sm);
+    transition:
+      box-shadow var(--lu-motion-hover-duration) var(--lu-motion-hover-easing),
+      translate var(--lu-motion-hover-duration) var(--lu-motion-hover-easing);
+
+    &::before {
+      content: '';
+      position: absolute;
+      inset-block: 0;
+      inset-inline-start: 0;
+      inline-size: var(--lu-space-2);
+      background: color-mix(in oklab, var(--lu-color-primary) calc(var(--book-tint) + 22%), var(--lu-color-muted));
+      box-shadow: 1px 0 0 color-mix(in oklab, var(--lu-color-foreground) 12%, transparent);
+    }
+
+    &::after {
+      content: '';
+      position: absolute;
+      inset: var(--lu-space-3) var(--lu-space-3) var(--lu-space-3) calc(var(--lu-space-2) + var(--lu-space-3));
+      border-block: 1px solid color-mix(in oklab, var(--lu-color-foreground) 18%, transparent);
+      pointer-events: none;
+    }
+
+    &:hover {
+      box-shadow: var(--lu-shadow-lg);
+      translate: 0 -3px;
+    }
+  }
+
+  .book__authors {
+    margin: 0;
+    color: var(--lu-color-foreground);
+    font-size: var(--lu-font-size-2xs);
+    font-weight: var(--lu-font-weight-semibold);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    opacity: 0.8;
+  }
+
+  .book__title {
+    margin: 0;
+    color: var(--lu-color-foreground);
+    font-size: clamp(var(--lu-font-size-base), 13cqi, var(--lu-font-size-xl));
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    hyphens: auto;
+    overflow-wrap: break-word;
+  }
+
+  .book__year {
+    margin: auto 0 0;
+    color: var(--lu-color-foreground);
+    font-size: var(--lu-font-size-xs);
+    font-variant-numeric: tabular-nums;
+    opacity: 0.75;
+  }
+
+  .book__shelf {
+    margin: 0;
+  }
+
+  .book--reading .book__cover {
+    outline: 2px solid var(--lu-color-primary);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .book__cover {
+      transition: none;
+
+      &:hover {
+        translate: none;
+      }
+    }
+  }
+</style>

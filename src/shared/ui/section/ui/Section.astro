@@ -1,0 +1,76 @@
+---
+import { Icon } from '../../icon';
+
+interface Props {
+  title: string;
+  id: string;
+  href?: string;
+  linkLabel?: string;
+  visuallyHiddenTitle?: boolean;
+}
+
+const { title, id, href, linkLabel, visuallyHiddenTitle = false } = Astro.props;
+---
+
+<section class="section" aria-labelledby={id}>
+  <div class:list={['section__header', { 'lu-visually-hidden': visuallyHiddenTitle && !href }]}>
+    <h2 class:list={['section__title', { 'lu-visually-hidden': visuallyHiddenTitle }]} id={id}>{title}</h2>
+    {
+      href && linkLabel && (
+        <a class="section__link" href={href}>
+          {linkLabel}
+          <Icon name="arrow-right" />
+        </a>
+      )
+    }
+  </div>
+  <slot />
+</section>
+
+<style>
+  .section__header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: var(--lu-space-2) var(--lu-space-4);
+    margin-block-end: var(--lu-space-5);
+  }
+
+  .section__title {
+    margin: 0;
+    font-size: var(--lu-font-size-xl);
+  }
+
+  .section__link {
+    --icon-size: 1em;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--lu-space-1-5);
+    border-radius: var(--lu-radius-sm);
+    color: var(--lu-color-muted-foreground);
+    font-size: var(--lu-font-size-sm);
+    font-weight: var(--lu-font-weight-medium);
+    text-decoration: none;
+    transition: color var(--lu-motion-hover-duration) var(--lu-motion-hover-easing);
+
+    & :global(.icon) {
+      transition: translate var(--lu-motion-hover-duration) var(--lu-motion-hover-easing);
+    }
+
+    &:hover {
+      color: var(--lu-color-primary);
+
+      & :global(.icon) {
+        translate: 2px 0;
+      }
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .section__link,
+    .section__link :global(.icon) {
+      transition: none;
+    }
+  }
+</style>

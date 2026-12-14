@@ -1,0 +1,50 @@
+---
+import { Container } from '../../container';
+---
+
+<footer class="site-footer">
+  <Container class="site-footer__inner">
+    <slot />
+    {
+      Astro.slots.has('links') && (
+        <div class="site-footer__links">
+          <slot name="links" />
+        </div>
+      )
+    }
+  </Container>
+</footer>
+
+<style>
+  .site-footer {
+    margin-block-start: var(--lu-space-10);
+    border-block-start: 1px solid var(--lu-color-border);
+    color: var(--lu-color-muted-foreground);
+    font-size: var(--lu-font-size-sm);
+  }
+
+  .site-footer :global(.site-footer__inner) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--lu-space-3) var(--lu-space-6);
+    padding-block: var(--lu-space-8);
+  }
+
+  .site-footer__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--lu-space-5);
+
+    & :global(a) {
+      color: var(--lu-color-muted-foreground);
+      text-decoration: none;
+      transition: color var(--lu-motion-hover-duration) var(--lu-motion-hover-easing);
+
+      &:hover {
+        color: var(--lu-color-foreground);
+      }
+    }
+  }
+</style>

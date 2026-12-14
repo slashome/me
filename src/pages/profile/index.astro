@@ -1,26 +1,9 @@
 ---
-import Screen from '../../app/layouts/Screen.astro';
+import Base from '../../app/layouts/Base.astro';
+import { GITHUB_URL, OWNER_NAME, TAGLINE } from '../../shared/config';
+import { ProfilePortrait } from '../../widgets/profile-portrait';
 ---
 
-<Screen
-  trail={[{ label: 'Profil' }]}
-  title="Profil"
-  description="Florian Boulestreau — hors du clavier, compétences, et où me joindre."
->
-  <h1>Profil</h1>
-
-  <p>
-    <em>
-      Cette page deviendra une fiche de personnage : des statistiques plutôt qu'un CV,
-      ce qui occupe le plus de place et qu'aucun CV ne mentionne, et les compétences
-      volontairement en bas.
-    </em>
-  </p>
-
-  <section class="id-block">
-    <h2>me joindre</h2>
-    <ul>
-      <li><a href="https://github.com/slashome">github.com/slashome</a></li>
-    </ul>
-  </section>
-</Screen>
+<Base title="Profil">
+  <ProfilePortrait name={OWNER_NAME} tagline={TAGLINE} contacts={[{ href: GITHUB_URL, label: 'github.com/slashome', icon: 'github' }]} />
+</Base>

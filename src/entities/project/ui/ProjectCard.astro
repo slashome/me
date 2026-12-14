@@ -1,27 +1,109 @@
 ---
-import type { Project } from '../model/projects';
+import { Card } from '../../../shared/ui/card';
+import { Icon } from '../../../shared/ui/icon';
+import { projectHref } from '../lib/href';
+import type { Project } from '../model/project';
+import ProjectStatus from './ProjectStatus.astro';
 
 interface Props {
   project: Project;
+  headingLevel?: 'h2' | 'h3';
 }
 
-const { project } = Astro.props;
+const { project, headingLevel: Heading = 'h2' } = Astro.props;
+const tags = project.tags ?? [];
 ---
 
-<li class="project">
-  <div class="project__head">
-    <h3 class="project__name"><a href={project.repo}>{project.name}</a></h3>
-    <span class={`badge badge--${project.status}`}>{project.status}</span>
-    {project.language && <span class="badge">{project.language}</span>}
+<Card href={projectHref(project)} class="project-card">
+  <div slot="header" class="project-card__top">
+    <Heading class="project-card__name">{project.name}</Heading>
+    <ProjectStatus status={project.status} />
   </div>
-  <p class="project__desc">{project.description}</p>
-  {
-    project.tags.length > 0 && (
-      <ul class="tags">
-        {project.tags.map((tag) => (
-          <li>{tag}</li>
-        ))}
-      </ul>
-    )
+  <p class="project-card__summary">{project.description}</p>
+  <div slot="footer" class="project-card__foot">
+    <span class="project-card__stack">
+      {project.language && <span class="project-card__language">{project.language}</span>}
+      {tags.map((tag) => <span class="project-card__tag">{tag}</span>)}
+    </span>
+    <span class="project-card__arrow"><Icon name="arrow-right" /></span>
+  </div>
+</Card>
+
+<style>
+  .project-card__top {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: var(--lu-space-3);
   }
-</li>
+
+  .project-card__name {
+    margin: 0;
+    font-size: var(--lu-font-size-lg);
+    letter-spacing: -0.01em;
+  }
+
+  .project-card__summary {
+    margin: 0;
+  }
+
+  .project-card__foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--lu-space-3);
+  }
+
+  .project-card__stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--lu-space-1-5);
+  }
+
+  .project-card__language,
+  .project-card__tag {
+    font-size: var(--lu-font-size-xs);
+    line-height: 1.5;
+  }
+
+  .project-card__language {
+    padding-inline: var(--lu-space-2);
+    border-radius: var(--lu-radius-sm);
+    background: var(--lu-color-muted);
+    color: var(--lu-color-foreground);
+    font-weight: var(--lu-font-weight-medium);
+  }
+
+  .project-card__tag {
+    color: var(--lu-color-muted-foreground);
+
+    &::before {
+      content: '#';
+      opacity: 0.6;
+    }
+  }
+
+  .project-card__arrow {
+    --icon-size: 1rem;
+    display: inline-flex;
+    color: var(--lu-color-muted-foreground);
+    opacity: 0;
+    translate: -4px 0;
+    transition:
+      opacity var(--lu-motion-hover-duration) var(--lu-motion-hover-easing),
+      translate var(--lu-motion-hover-duration) var(--lu-motion-hover-easing);
+  }
+
+  :global(.project-card:hover) .project-card__arrow,
+  :global(.project-card:focus-visible) .project-card__arrow {
+    color: var(--lu-color-primary);
+    opacity: 1;
+    translate: 0 0;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .project-card__arrow {
+      transition: none;
+    }
+  }
+</style>

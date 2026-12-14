@@ -1,0 +1,25 @@
+---
+import Base from '../../app/layouts/Base.astro';
+import { ProjectGrid, projects } from '../../entities/project';
+import { GITHUB_URL } from '../../shared/config';
+import { Icon } from '../../shared/ui/icon';
+import { MetaList } from '../../shared/ui/meta-list';
+import { PageHeader } from '../../shared/ui/page-header';
+
+const all = projects();
+const active = all.filter((project) => project.status === 'actif').length;
+---
+
+<Base title="Projets">
+  <PageHeader title="Projets">
+    <MetaList slot="meta">
+      <li>{all.length} projets</li>
+      <li>{active} actifs</li>
+    </MetaList>
+    <a slot="actions" class="lu-button lu-button--outline" href={GITHUB_URL}>
+      <Icon name="github" />
+      Tous les dépôts sur GitHub
+    </a>
+  </PageHeader>
+  <ProjectGrid projects={all} />
+</Base>

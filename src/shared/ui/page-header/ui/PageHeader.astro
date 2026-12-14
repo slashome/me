@@ -1,0 +1,113 @@
+---
+interface Props {
+  title: string;
+  eyebrow?: string;
+  description?: string;
+  size?: 'default' | 'display';
+}
+
+const { title, eyebrow, description, size = 'default' } = Astro.props;
+---
+
+<header class:list={['page-header', `page-header--${size}`]}>
+  {
+    Astro.slots.has('breadcrumb') && (
+      <div class="page-header__breadcrumb">
+        <slot name="breadcrumb" />
+      </div>
+    )
+  }
+  <div class="lu-page-header">
+    <div class="lu-page-header__main page-header__main">
+      {eyebrow && <p class="page-header__eyebrow">{eyebrow}</p>}
+      <h1 class="lu-page-header__title page-header__title">{title}</h1>
+      {description && <p class="lu-page-header__description page-header__description">{description}</p>}
+      {
+        Astro.slots.has('meta') && (
+          <div class="page-header__meta">
+            <slot name="meta" />
+          </div>
+        )
+      }
+    </div>
+    {
+      Astro.slots.has('actions') && (
+        <div class="lu-page-header__actions">
+          <slot name="actions" />
+        </div>
+      )
+    }
+  </div>
+</header>
+
+<style>
+  .page-header {
+    display: flex;
+    flex-direction: column;
+    gap: var(--lu-space-6);
+    margin-block-end: var(--lu-space-10);
+    padding-block-end: var(--lu-space-8);
+    border-block-end: 1px solid var(--lu-color-border);
+  }
+
+  .page-header__main {
+    display: flex;
+    flex-direction: column;
+    gap: var(--lu-space-3);
+    max-inline-size: 52rem;
+  }
+
+  .page-header__eyebrow {
+    margin: 0;
+    color: var(--lu-color-primary);
+    font-size: var(--lu-font-size-xs);
+    font-weight: var(--lu-font-weight-semibold);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .page-header__title {
+    font-size: clamp(calc(var(--lu-font-size-xl) * 1.5), 4.5vw, calc(var(--lu-font-size-xl) * 2));
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    text-wrap: balance;
+  }
+
+  .page-header__description {
+    color: var(--lu-color-muted-foreground);
+    font-size: var(--lu-font-size-lg);
+    line-height: 1.55;
+    text-wrap: pretty;
+  }
+
+  .page-header__meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--lu-space-2) var(--lu-space-3);
+    margin-block-start: var(--lu-space-1);
+    color: var(--lu-color-muted-foreground);
+    font-size: var(--lu-font-size-sm);
+  }
+
+  .page-header--display {
+    gap: var(--lu-space-8);
+    margin-block-end: var(--lu-space-10);
+    padding-block: var(--lu-space-10) var(--lu-space-10);
+
+    & .page-header__main {
+      gap: var(--lu-space-5);
+    }
+
+    & .page-header__title {
+      font-size: clamp(calc(var(--lu-font-size-xl) * 2), 7vw, calc(var(--lu-font-size-xl) * 3.6));
+      line-height: 1;
+      letter-spacing: -0.04em;
+    }
+
+    & .page-header__description {
+      font-size: clamp(var(--lu-font-size-lg), 2.2vw, calc(var(--lu-font-size-xl) * 1.2));
+      max-inline-size: 40rem;
+    }
+  }
+</style>

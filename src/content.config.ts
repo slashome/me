@@ -1,5 +1,5 @@
 import { defineCollection } from 'astro:content';
-import { glob, file } from 'astro/loaders';
+import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
 const blog = defineCollection({
@@ -13,13 +13,4 @@ const blog = defineCollection({
   }),
 });
 
-const quotes = defineCollection({
-  loader: file('./src/entities/quote/model/quotes.json'),
-  schema: z.object({
-    text: z.string(),
-    author: z.string(),
-    source: z.string().optional(),
-  }),
-});
-
-export const collections = { blog, quotes };
+export const collections = { blog };

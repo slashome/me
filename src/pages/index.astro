@@ -1,14 +1,100 @@
 ---
-import Screen from '../app/layouts/Screen.astro';
-import { buildId } from '../shared/lib/build-id';
-import { GROUPS } from '../shared/config';
-import TitleScreen from '../widgets/title-screen/TitleScreen.astro';
+import Base from '../app/layouts/Base.astro';
+import { BookCover, books } from '../entities/book';
+import { people } from '../entities/person';
+import { PostCard, posts } from '../entities/post';
+import { ProjectGrid, projects } from '../entities/project';
+import { RandomQuote } from '../features/random-quote';
+import { OWNER_NAME, TAGLINE } from '../shared/config';
+import { EmptyState } from '../shared/ui/empty-state';
+import { Icon } from '../shared/ui/icon';
+import { PageHeader } from '../shared/ui/page-header';
+import { Section } from '../shared/ui/section';
+
+const names = people();
+const featured = projects().filter((project) => project.featured);
+const [latest] = await posts();
+const reading = books().filter((book) => book.shelf === 'reading');
+const authorNames = (slugs: string[]): string[] => slugs.map((slug) => names.get(slug)?.name ?? slug);
 ---
 
-<Screen
-  preloadTitleFont
-  title="slashome.me"
-  description="Florian Boulestreau — ce que je construis, ce que j'écris, ce que je garde."
->
-  <TitleScreen build={buildId()} menu={GROUPS} />
-</Screen>
+<Base title={OWNER_NAME}>
+  <div class="home">
+    <PageHeader size="display" title={OWNER_NAME} description={TAGLINE}>
+      <Fragment slot="meta">
+        <a class="lu-button" href="/projects/">
+          Voir les projets
+          <Icon name="arrow-right" />
+        </a>
+        <a class="lu-button lu-button--outline" href="/profile/">Profil</a>
+      </Fragment>
+    </PageHeader>
+
+    <RandomQuote />
+
+    <Section title="Projets à la une" id="projets" href="/projects/" linkLabel="Voir tous les projets">
+      <ProjectGrid projects={featured} headingLevel="h3" />
+    </Section>
+
+    <div class="home__pair">
+      <Section title="Dernier billet" id="dernier-billet" href="/blog/" linkLabel="Tous les billets">
+        {latest ? <PostCard post={latest} headingLevel="h3" variant="feature" /> : <EmptyState title="Aucun billet" />}
+      </Section>
+
+      <Section title="En cours de lecture" id="lecture" href="/culture/books/" linkLabel="Tous les livres">
+        {
+          reading.length > 0 ? (
+            <ul class="home__reading">
+              {reading.map((book) => (
+                <li>
+                  <BookCover book={book} authorNames={authorNames(book.authors)} showShelf={false} />
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <EmptyState title="Aucune lecture en cours" />
+          )
+        }
+      </Section>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .home {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--lu-space-10) * 1.6);
+    margin-block-start: calc(-1 * var(--lu-space-10));
+
+    & > :global(.page-header) {
+      margin-block-end: calc(-1 * var(--lu-space-6));
+    }
+
+    & :global(.page-header__meta) {
+      gap: var(--lu-space-3);
+      margin-block-start: var(--lu-space-4);
+    }
+  }
+
+  .home__pair {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    gap: var(--lu-space-10);
+  }
+
+  .home__reading {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(10rem, 13rem));
+    gap: var(--lu-space-5);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  @media (max-width: 55.99rem) {
+    .home__pair {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>

@@ -1,0 +1,21 @@
+---
+import Base from '../../app/layouts/Base.astro';
+import { adjacentPosts, posts, type AdjacentPosts, type Post } from '../../entities/post';
+import { PostArticle } from '../../widgets/post-article';
+
+export async function getStaticPaths() {
+  const all = await posts();
+  return all.map((post) => ({ params: { slug: post.id }, props: { post, adjacent: adjacentPosts(all, post) } }));
+}
+
+interface Props {
+  post: Post;
+  adjacent: AdjacentPosts;
+}
+
+const { post, adjacent } = Astro.props;
+---
+
+<Base title={post.data.title} description={post.data.description}>
+  <PostArticle post={post} adjacent={adjacent} />
+</Base>

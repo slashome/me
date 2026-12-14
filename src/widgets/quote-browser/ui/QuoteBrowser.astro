@@ -1,0 +1,176 @@
+---
+import type { Concept } from '../../../entities/concept';
+import type { Person } from '../../../entities/person';
+import { QuoteCard, type Quote } from '../../../entities/quote';
+import { quoteCountLabel } from '../lib/count';
+import PersonSheet from './PersonSheet.astro';
+
+interface Props {
+  quotes: Quote[];
+  people: Map<string, Person>;
+  concepts: Map<string, Concept>;
+}
+
+const { quotes, people, concepts } = Astro.props;
+
+const subjects = [...new Set(quotes.flatMap((q) => q.concepts))]
+  .flatMap((slug) => {
+    const concept = concepts.get(slug);
+    return concept ? [concept] : [];
+  })
+  .sort((a, b) => a.name.localeCompare(b.name, 'fr'));
+
+const authors = [...new Set(quotes.flatMap((q) => (q.author ? [q.author] : [])))].flatMap((slug) => {
+  const person = people.get(slug);
+  return person ? [{ person, quotes: quotes.filter((q) => q.people.includes(slug)) }] : [];
+});
+---
+
+<div class="quote-browser" data-quote-browser>
+  <div class="quote-browser__toolbar">
+    <div class="quote-browser__filter" role="group" aria-label="Filtrer par sujet" data-quote-filter hidden>
+      <button type="button" class="lu-tag quote-browser__toggle" aria-pressed="true" data-subject="">Tous</button>
+      {
+        subjects.map((subject) => (
+          <button type="button" class="lu-tag quote-browser__toggle" aria-pressed="false" data-subject={subject.slug}>
+            {subject.name}
+          </button>
+        ))
+      }
+    </div>
+    <p class="quote-browser__count" aria-live="polite" data-quote-count>{quoteCountLabel(quotes.length)}</p>
+  </div>
+
+  <ul class="quote-browser__list">
+    {
+      quotes.map((quote) => {
+        const author = quote.author ? people.get(quote.author) : undefined;
+        const names = quote.concepts.flatMap((slug) => concepts.get(slug)?.name ?? []);
+        return (
+          <li class="quote-browser__item" data-quote data-subjects={quote.concepts.join(' ')}>
+            <QuoteCard quote={quote}>
+              {author && (
+                <cite slot="author" class="quote-browser__author">
+                  <button type="button" class="quote-browser__person" data-person={author.slug} hidden>
+                    {author.name}
+                  </button>
+                  <span>{author.name}</span>
+                </cite>
+              )}
+              {names.length > 0 && (
+                <Fragment slot="meta">
+                  {names.map((name) => (
+                    <span class="quote-browser__subject">{name}</span>
+                  ))}
+                </Fragment>
+              )}
+            </QuoteCard>
+          </li>
+        );
+      })
+    }
+  </ul>
+
+  {authors.map(({ person, quotes: theirs }) => <PersonSheet person={person} quotes={theirs} />)}
+
+  <lu-sheet heading="Auteur" close-label="Fermer"></lu-sheet>
+</div>
+
+<script>
+  import { bindQuoteBrowser } from '../lib/browser';
+
+  bindQuoteBrowser();
+</script>
+
+<style>
+  .quote-browser__toolbar {
+    display: flex;
+    flex-direction: column;
+    gap: var(--lu-space-3);
+    margin-block-end: var(--lu-space-8);
+  }
+
+  .quote-browser__filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--lu-space-2);
+  }
+
+  .quote-browser__toggle {
+    font-family: inherit;
+    cursor: pointer;
+    transition:
+      background-color var(--lu-motion-hover-duration) var(--lu-motion-hover-easing),
+      border-color var(--lu-motion-hover-duration) var(--lu-motion-hover-easing),
+      color var(--lu-motion-hover-duration) var(--lu-motion-hover-easing);
+
+    &:hover {
+      border-color: color-mix(in oklab, var(--lu-color-primary) 45%, var(--lu-color-border));
+    }
+
+    &[aria-pressed='true'] {
+      border-color: var(--lu-color-primary);
+      background: var(--lu-color-primary);
+      color: var(--lu-color-primary-foreground);
+    }
+  }
+
+  .quote-browser__count {
+    margin: 0;
+    color: var(--lu-color-muted-foreground);
+    font-size: var(--lu-font-size-sm);
+  }
+
+  .quote-browser__list {
+    columns: 3 20rem;
+    column-gap: var(--lu-space-5);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .quote-browser__item {
+    margin-block-end: var(--lu-space-5);
+    break-inside: avoid;
+  }
+
+  .quote-browser__author {
+    font-style: normal;
+  }
+
+  .quote-browser__person {
+    padding: 0;
+    border: 0;
+    border-radius: var(--lu-radius-xs);
+    background: none;
+    color: inherit;
+    font: inherit;
+    text-decoration: underline;
+    text-decoration-color: color-mix(in oklab, var(--lu-color-primary) 45%, transparent);
+    text-underline-offset: 0.25em;
+    cursor: pointer;
+    transition: color var(--lu-motion-hover-duration) var(--lu-motion-hover-easing);
+
+    &:hover {
+      color: var(--lu-color-primary);
+      text-decoration-color: currentColor;
+    }
+  }
+
+  .quote-browser__subject {
+    color: var(--lu-color-muted-foreground);
+    font-size: var(--lu-font-size-xs);
+
+    &::before {
+      content: '#';
+      opacity: 0.6;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .quote-browser__toggle,
+    .quote-browser__person {
+      transition: none;
+    }
+  }
+</style>

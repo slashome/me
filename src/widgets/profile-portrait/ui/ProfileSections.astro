@@ -1,0 +1,127 @@
+---
+import { describeLevel, levelIndex, levelLabels, type Goal, type Learning, type Skill } from '../../../entities/profile';
+import { Card } from '../../../shared/ui/card';
+import { Grid } from '../../../shared/ui/grid';
+import { LevelScale } from '../../../shared/ui/level-scale';
+import { Section } from '../../../shared/ui/section';
+
+interface Props {
+  skills: Skill[];
+  learning: Learning[];
+  goals: Goal[];
+}
+
+const { skills, learning, goals } = Astro.props;
+const levels = levelLabels();
+---
+
+<div class="profile-sections">
+  {
+    skills.length > 0 && (
+      <Section title="Compétences" id="competences">
+        <dl class="profile-sections__skills">
+          {skills.map((skill) => (
+            <div class="profile-sections__skill">
+              <dt>{skill.name}</dt>
+              <dd>
+                <LevelScale levels={levels} current={levelIndex(skill.level)} describe={describeLevel} />
+                {skill.note && <p class="profile-sections__note">{skill.note}</p>}
+              </dd>
+            </div>
+          ))}
+        </dl>
+      </Section>
+    )
+  }
+
+  {
+    learning.length > 0 && (
+      <Section title="J'apprends" id="j-apprends">
+        <Grid as="ul" min="14rem" gap="4" class="profile-sections__cards">
+          {learning.map((entry) => (
+            <li>
+              <Card>
+                <h3 slot="header" class="profile-sections__name">{entry.name}</h3>
+                {entry.note && <p class="profile-sections__note">{entry.note}</p>}
+              </Card>
+            </li>
+          ))}
+        </Grid>
+      </Section>
+    )
+  }
+
+  {
+    goals.length > 0 && (
+      <Section title="Objectifs" id="objectifs">
+        <Grid as="ul" min="14rem" gap="4" class="profile-sections__cards">
+          {goals.map((goal) => (
+            <li>
+              <Card>
+                <h3 slot="header" class="profile-sections__name">{goal.name}</h3>
+                {goal.note && <p class="profile-sections__note">{goal.note}</p>}
+              </Card>
+            </li>
+          ))}
+        </Grid>
+      </Section>
+    )
+  }
+</div>
+
+<style>
+  .profile-sections {
+    display: flex;
+    flex-direction: column;
+    gap: var(--lu-space-10);
+  }
+
+  .profile-sections__skills {
+    margin: 0;
+    border: 1px solid var(--lu-color-border);
+    border-radius: var(--lu-radius-lg);
+    background: var(--lu-color-background);
+  }
+
+  .profile-sections__skill {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--lu-space-2) var(--lu-space-4);
+    padding: var(--lu-space-4) var(--lu-space-5);
+
+    & + & {
+      border-block-start: 1px solid var(--lu-color-border);
+    }
+
+    & dt {
+      font-weight: var(--lu-font-weight-medium);
+    }
+
+    & dd {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: var(--lu-space-1);
+      margin: 0;
+    }
+  }
+
+  .profile-sections :global(.profile-sections__cards) {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .profile-sections__name {
+    margin: 0;
+    font-size: var(--lu-font-size-base);
+  }
+
+  .profile-sections__note {
+    margin: 0;
+    color: var(--lu-color-muted-foreground);
+    font-size: var(--lu-font-size-sm);
+  }
+</style>

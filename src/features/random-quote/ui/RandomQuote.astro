@@ -1,0 +1,184 @@
+---
+import { concepts } from '../../../entities/concept';
+import { people } from '../../../entities/person';
+import { pickQuote, quotes as allQuotes } from '../../../entities/quote';
+import { Section } from '../../../shared/ui/section';
+import { buildQuotePayloads } from '../model/payload';
+
+const names = people();
+const subjects = concepts();
+const quotes = allQuotes();
+const quote = pickQuote(quotes);
+const author = quote?.author ? names.get(quote.author) : undefined;
+const quoteSubjects = quote
+  ? quote.concepts.flatMap((slug) => {
+      const concept = subjects.get(slug);
+      return concept ? [concept.name] : [];
+    })
+  : [];
+const payload = JSON.stringify(buildQuotePayloads(quotes, names, subjects)).replace(/</g, '\\u003c');
+---
+
+{
+  quote && (
+    <Section title="Une citation" id="citation" href="/culture/quotes/" linkLabel="Toutes les citations" visuallyHiddenTitle>
+      <figure class="random-quote" id="random-quote" data-slug={quote.slug}>
+        <span class="random-quote__mark" aria-hidden="true">
+          “
+        </span>
+        <blockquote class="random-quote__text" lang={quote.lang}>
+          {quote.text}
+        </blockquote>
+        <p class="random-quote__translation" lang={quote.translation?.lang} hidden={!quote.translation}>
+          {quote.translation?.text}
+        </p>
+        <figcaption class="random-quote__caption" hidden={!author}>
+          <cite class="random-quote__author">{author?.name}</cite>
+        </figcaption>
+        <div class="random-quote__meta" hidden={quoteSubjects.length === 0}>
+          {quoteSubjects.map((name) => (
+            <span class="random-quote__subject">{name}</span>
+          ))}
+        </div>
+      </figure>
+      <script is:inline type="application/json" id="random-quote-data" set:html={payload} />
+      <script is:inline>
+        try {
+          const root = document.getElementById('random-quote');
+          const data = document.getElementById('random-quote-data');
+          if (root && data) {
+            const pool = JSON.parse(data.textContent || '[]');
+            const others = pool.filter((entry) => entry.slug !== root.dataset.slug);
+            const pick = (others.length > 0 ? others : pool)[Math.floor(Math.random() * (others.length > 0 ? others.length : pool.length))];
+            if (pick) {
+              const cidAttribute = [...root.attributes].map((attribute) => attribute.name).find((name) => name.startsWith('data-astro-cid-'));
+
+              const text = root.querySelector('.random-quote__text');
+              if (text) {
+                text.textContent = pick.text;
+                if (pick.lang) text.setAttribute('lang', pick.lang);
+                else text.removeAttribute('lang');
+              }
+
+              const translation = root.querySelector('.random-quote__translation');
+              if (translation) {
+                translation.hidden = !pick.translation;
+                translation.textContent = pick.translation ? pick.translation.text : '';
+                if (pick.translation) translation.setAttribute('lang', pick.translation.lang);
+                else translation.removeAttribute('lang');
+              }
+
+              const caption = root.querySelector('.random-quote__caption');
+              const author = root.querySelector('.random-quote__author');
+              if (caption && author) {
+                caption.hidden = !pick.author;
+                author.textContent = pick.author ? pick.author.name : '';
+              }
+
+              const meta = root.querySelector('.random-quote__meta');
+              if (meta) {
+                meta.innerHTML = '';
+                pick.subjects.forEach((subject) => {
+                  const span = document.createElement('span');
+                  span.className = 'random-quote__subject';
+                  span.textContent = subject.name;
+                  if (cidAttribute) span.setAttribute(cidAttribute, '');
+                  meta.appendChild(span);
+                });
+                meta.hidden = pick.subjects.length === 0;
+              }
+
+              root.dataset.slug = pick.slug;
+            }
+          }
+        } catch {}
+      </script>
+    </Section>
+  )
+}
+
+<style>
+  .random-quote {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: var(--lu-space-5);
+    margin: 0;
+    padding-inline-start: clamp(var(--lu-space-6), 6vw, var(--lu-space-10));
+  }
+
+  .random-quote__mark {
+    position: absolute;
+    inset-block-start: calc(-1 * var(--lu-space-4));
+    inset-inline-start: 0;
+    color: var(--lu-color-primary);
+    font-size: calc(var(--lu-font-size-xl) * 4.5);
+    font-weight: var(--lu-font-weight-semibold);
+    line-height: 1;
+    opacity: 0.3;
+    user-select: none;
+  }
+
+  .random-quote__text {
+    margin: 0;
+    font-size: clamp(calc(var(--lu-font-size-xl) * 1.4), 4vw, calc(var(--lu-font-size-xl) * 2.2));
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  .random-quote__translation {
+    margin: 0;
+    padding-inline-start: var(--lu-space-3);
+    border-inline-start: 2px solid var(--lu-color-border);
+    color: var(--lu-color-muted-foreground);
+    font-size: var(--lu-font-size-base);
+  }
+
+  .random-quote__translation[hidden] {
+    display: none;
+  }
+
+  .random-quote__caption {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--lu-space-2) var(--lu-space-3);
+    color: var(--lu-color-foreground);
+    font-size: var(--lu-font-size-base);
+    font-weight: var(--lu-font-weight-medium);
+  }
+
+  .random-quote__caption[hidden] {
+    display: none;
+  }
+
+  .random-quote__author {
+    font-style: normal;
+  }
+
+  .random-quote__author::before {
+    content: '— ';
+    opacity: 0.6;
+  }
+
+  .random-quote__meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--lu-space-1-5) var(--lu-space-3);
+  }
+
+  .random-quote__meta[hidden] {
+    display: none;
+  }
+
+  .random-quote__subject {
+    color: var(--lu-color-muted-foreground);
+    font-size: var(--lu-font-size-xs);
+  }
+
+  .random-quote__subject::before {
+    content: '#';
+    opacity: 0.6;
+  }
+</style>
