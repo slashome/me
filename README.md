@@ -10,11 +10,11 @@ Voir [PLAN.md](PLAN.md) pour la feuille de route.
 
 ```bash
 nvm use          # 22.12 minimum, voir .nvmrc
-npm install
-npm run dev      # http://localhost:4321
-npm run check    # astro check (TypeScript strict)
-npm run build    # build statique dans dist/
-npm run preview  # sert dist/, tel qu'il sera déployé
+pnpm install
+pnpm dev         # http://localhost:4321
+pnpm check       # astro check (TypeScript strict)
+pnpm build       # build statique dans dist/
+pnpm preview     # sert dist/, tel qu'il sera déployé
 ```
 
 **Pas de Docker, et c'est délibéré** : il n'y a ni base, ni service, ni backend —
@@ -24,7 +24,7 @@ question se reposera.
 
 ⚠️ Deux choses ne se voient qu'au **build**, pas dans `dev` : les redirections
 depuis les anciens chemins français, et l'inlining de la CSS de l'écran-titre.
-Pour juger ce qui sera réellement servi, c'est `npm run build && npm run preview`.
+Pour juger ce qui sera réellement servi, c'est `pnpm build && pnpm preview`.
 
 ## Où vit le contenu
 
