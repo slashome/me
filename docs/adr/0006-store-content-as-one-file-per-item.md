@@ -45,8 +45,11 @@ its id.**
   in the editor.
 - Order is no longer a property of a file. Each loader sorts explicitly and
   stably, ending on the id:
-  - quotes: by `added`, oldest first;
-  - aphorisms: by `published`, oldest first, after the quotes;
+  - quotes and aphorisms, in one list: by author, using the person's
+    `sortName`, else `name` (the pen name of the aphorisms sorts as
+    "Bonifas-Tourel"), compared with `Intl.Collator` in the site language;
+    quotes without an author last;
+  - posts: by date, newest first;
   - books: pinned first, then by shelf (reading, read, unread, wanted), then
     by `added`;
   - projects: featured first, then by status (active, dormant, archived),
@@ -77,4 +80,4 @@ its id.**
 - Adding a post is adding a folder with at least one language file; adding a
   language version is adding a file next to the others.
 - The order of the quotes page changed once, from the import order of the old
-  table to the date the quote was added.
+  table to the alphabetical order of the authors, aphorisms included.

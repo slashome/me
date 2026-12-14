@@ -27,7 +27,7 @@ export async function people(): Promise<Map<string, Person>> {
     }),
   );
   return new Map(
-    [...agents, { slug: PEN_NAME.slug, name: PEN_NAME.name, nicknames: [] }]
+    [...agents, { slug: PEN_NAME.slug, name: PEN_NAME.name, sortName: PEN_NAME.sortName, nicknames: [] }]
       .sort((a, b) => sortKey(a).localeCompare(sortKey(b), 'fr') || a.slug.localeCompare(b.slug))
       .map((person) => [person.slug, person]),
   );
