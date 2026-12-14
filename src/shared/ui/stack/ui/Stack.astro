@@ -1,0 +1,21 @@
+---
+import type { HTMLTag, Polymorphic } from 'astro/types';
+import { spaceVar, type Space } from '../../../lib/space';
+
+type Props<Tag extends HTMLTag> = Polymorphic<{ as: Tag; gap?: Space }>;
+
+const { as: Tag = 'div', gap = '4', class: className, ...attributes } = Astro.props;
+const gapValue = spaceVar(gap);
+---
+
+<Tag class:list={['stack', className]} {...attributes}>
+  <slot />
+</Tag>
+
+<style define:vars={{ gapValue }}>
+  .stack {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gapValue);
+  }
+</style>

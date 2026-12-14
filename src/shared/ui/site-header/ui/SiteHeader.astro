@@ -1,0 +1,101 @@
+---
+import { currentState } from '../lib/current';
+import type { NavLink } from '../model/nav-link';
+
+interface Props {
+  name: string;
+  homeHref?: string;
+  links: NavLink[];
+  navLabel: string;
+}
+
+const { name, homeHref = '/', links, navLabel } = Astro.props;
+const pathname = Astro.url.pathname;
+---
+
+<header class="site-header">
+  <a class="site-header__name" href={homeHref} aria-current={currentState(homeHref, pathname) === 'page' ? 'page' : undefined}>
+    {name}
+  </a>
+  <nav class="site-header__nav" aria-label={navLabel}>
+    <ul class="site-header__links">
+      {
+        links.map((link) => (
+          <li>
+            <a class="site-header__link" href={link.href} aria-current={currentState(link.href, pathname)}>
+              {link.label}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </nav>
+  {
+    Astro.slots.has('actions') && (
+      <div class="site-header__actions">
+        <slot name="actions" />
+      </div>
+    )
+  }
+</header>
+
+<style>
+  .site-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--lu-space-3) var(--lu-space-6);
+    padding-block: var(--lu-space-5);
+  }
+
+  .site-header__name {
+    color: var(--lu-color-foreground);
+    font-size: var(--lu-font-size-lg);
+    font-weight: var(--lu-font-weight-semibold);
+    text-decoration: none;
+  }
+
+  .site-header__nav {
+    flex: 1 1 auto;
+  }
+
+  .site-header__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--lu-space-1) var(--lu-space-5);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .site-header__link {
+    color: var(--lu-color-muted-foreground);
+    font-size: var(--lu-font-size-sm);
+    text-decoration: none;
+    transition: color var(--lu-motion-hover-duration) var(--lu-motion-hover-easing);
+
+    &:hover,
+    &[aria-current] {
+      color: var(--lu-color-foreground);
+    }
+
+    &[aria-current='page'] {
+      font-weight: var(--lu-font-weight-medium);
+      text-decoration: underline;
+      text-decoration-color: var(--lu-color-primary);
+      text-underline-offset: var(--lu-space-1-5);
+    }
+  }
+
+  .site-header__actions {
+    display: flex;
+    align-items: center;
+    gap: var(--lu-space-2);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .site-header__link {
+      transition: none;
+    }
+  }
+</style>

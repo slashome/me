@@ -1,0 +1,21 @@
+---
+import type { HTMLTag, Polymorphic } from 'astro/types';
+import { spaceVar, type Space } from '../../../lib/space';
+
+type Props<Tag extends HTMLTag> = Polymorphic<{ as: Tag; min: string; gap?: Space }>;
+
+const { as: Tag = 'div', min, gap = '6', class: className, ...attributes } = Astro.props;
+const gapValue = spaceVar(gap);
+---
+
+<Tag class:list={['grid', className]} {...attributes}>
+  <slot />
+</Tag>
+
+<style define:vars={{ min, gapValue }}>
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--min)), 1fr));
+    gap: var(--gapValue);
+  }
+</style>

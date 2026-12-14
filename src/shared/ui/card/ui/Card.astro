@@ -1,0 +1,101 @@
+---
+interface Props {
+  href?: string;
+}
+
+const { href } = Astro.props;
+const Tag = href ? 'a' : 'article';
+---
+
+<Tag class:list={['card', { 'card--link': href }]} href={href}>
+  {
+    Astro.slots.has('media') && (
+      <div class="card__media">
+        <slot name="media" />
+      </div>
+    )
+  }
+  {
+    Astro.slots.has('header') && (
+      <div class="card__header">
+        <slot name="header" />
+      </div>
+    )
+  }
+  {
+    Astro.slots.has('default') && (
+      <div class="card__body">
+        <slot />
+      </div>
+    )
+  }
+  {
+    Astro.slots.has('footer') && (
+      <div class="card__footer">
+        <slot name="footer" />
+      </div>
+    )
+  }
+</Tag>
+
+<style>
+  .card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid var(--lu-color-border);
+    border-radius: var(--lu-radius-lg);
+    background: var(--lu-color-background);
+    color: var(--lu-color-foreground);
+    box-shadow: var(--lu-shadow-sm);
+  }
+
+  .card--link {
+    text-decoration: none;
+    transition: box-shadow var(--lu-motion-hover-duration) var(--lu-motion-hover-easing);
+
+    &:hover {
+      box-shadow: var(--lu-shadow-md);
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--lu-color-ring);
+      outline-offset: 2px;
+    }
+  }
+
+  .card__header,
+  .card__body,
+  .card__footer {
+    padding-inline: var(--lu-space-5);
+  }
+
+  .card__header {
+    padding-block-start: var(--lu-space-5);
+    font-weight: var(--lu-font-weight-semibold);
+  }
+
+  .card__body {
+    padding-block: var(--lu-space-3);
+    color: var(--lu-color-muted-foreground);
+    font-size: var(--lu-font-size-sm);
+  }
+
+  .card__footer {
+    margin-block-start: auto;
+    padding-block-end: var(--lu-space-5);
+    font-size: var(--lu-font-size-sm);
+  }
+
+  .card__media :global(img) {
+    display: block;
+    inline-size: 100%;
+    block-size: auto;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .card--link {
+      transition: none;
+    }
+  }
+</style>
