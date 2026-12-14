@@ -40,9 +40,19 @@ the bare paths. Slugs stay in English (`/en/culture/quotes/`,
   same page in that language, with `lang`, `hreflang` and `aria-current`. A
   click stores the choice in `localStorage` (guarded by `try/catch`) for the
   root redirect.
-- **RSS**: a single feed, `/rss.xml`, in French, linking to `/fr/blog/…`. Posts
-  are written in French and have no translation; three feeds would carry the
-  same French items under three channel titles.
+- **RSS**: a single feed, `/rss.xml`, in French, linking to `/fr/blog/…`. The
+  site's own feed language is French; three feeds would mostly repeat the same
+  items under three channel titles.
+- **Posts**: a post keeps its original in `src/content/blog/<slug>.md`, with its
+  language in `lang` (French when left out). Each translation is a file of the
+  `postTranslations` collection, `src/content/blog-translations/<lang>/<slug>.md`,
+  whose frontmatter names the original (`translationOf`), its `lang`, the
+  translated `title`, `description` and `tags`, and the editorial fields of
+  ADR 0004 (`translatedBy`, `translatorNote`, `source`). A whole Markdown body
+  cannot sit in a JSON table, and a second file per language keeps each version
+  readable and diffable on its own. The post loader joins them into one
+  translatable post and fails the build on a translation into the original
+  language or a second translation into the same language.
 
 ### Display rule for translated content
 
@@ -58,7 +68,9 @@ show, its language and the source language:
    French") and its own `lang` attribute on the element.
 
 `shared/ui/source-language` renders the mention. Short labels taken from the
-data (tags, concept names) get the right `lang` attribute but no mention.
+data (tags, concept names, book titles) get the right `lang` attribute but no
+mention: a translated book title is the title of an edition, not a sentence
+rewritten for the page.
 
 ## Consequences
 
@@ -66,9 +78,10 @@ data (tags, concept names) get the right `lang` attribute but no mention.
   prefix; the bare paths no longer exist.
 - Adding a language means one dictionary, one entry in `LOCALES` and in the
   Astro config; the type check lists every label to translate.
-- UI translations are written by the agent and published without review, by
-  the owner's choice.
-- Quotes and aphorisms are wired through the rule from the translation the
-  quote entity already exposes. Projects, books, people and concepts keep
-  showing their original text until their entities expose `lang` and
-  `translations` from the content tables.
+- UI and content translations are written by the agent and published without
+  review, by the owner's choice. Every content translation it writes is
+  credited with `translatedBy: claude` (ADR 0004), never rendered.
+- Every entity exposes its translatable fields with their language and their
+  translations, and every page renders them through the rule: quotes,
+  aphorisms, posts, projects, books, people's bios, concepts and profile
+  entries.
