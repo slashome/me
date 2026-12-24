@@ -36,7 +36,6 @@ that id (see
 | Projects | `src/content/projects/<id>.json` |
 | Quotes | `src/content/quotes/<id>.json` → `people`, `concepts` |
 | People, subjects | `src/content/people/<id>.json`, `src/content/concepts/<id>.json` |
-| Aphorisms | `src/content/aphorisms/<id>.json` → `concepts` |
 | Books | `src/content/books/<id>.json` → `people`, `concepts` |
 | Skills, learning, goals (optional) | `src/content/skills/`, `learning/`, `goals/`: one `<id>.json` per entry |
 | Schemas | `src/content.config.ts` |

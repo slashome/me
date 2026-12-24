@@ -2,6 +2,9 @@
 
 - **Status**: Accepted; post storage superseded by [0006](./0006-store-content-as-one-file-per-item.md), display rule superseded by [0007](./0007-show-the-source-language-only-on-quotes-and-book-titles.md)
 - **Date**: 2026-12-14
+- **Note (2026-12-24)**: aphorisms, mentioned below among the translatable
+  entities, were removed from the site; the owner's aphorisms moved to his
+  private manifesto material.
 
 ## Context
 

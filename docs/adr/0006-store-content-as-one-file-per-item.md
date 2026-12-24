@@ -3,6 +3,10 @@
 - **Status**: Accepted
 - **Date**: 2026-12-14
 - **Supersedes**: the storage layout of [0004](./0004-keep-content-as-json-tables-with-references.md) (one JSON table per type) and the post storage of [0005](./0005-serve-the-site-in-french-english-and-spanish.md) (`blog/` originals and `blog-translations/`)
+- **Note (2026-12-24)**: the `aphorisms` collection and the pen name described
+  below were removed from the site; the owner's aphorisms moved to his
+  private manifesto material. This ADR's description of them is kept for
+  history.
 
 ## Context
 

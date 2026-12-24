@@ -2,6 +2,9 @@
 
 - **Status**: Accepted; storage layout superseded by [0006](./0006-store-content-as-one-file-per-item.md)
 - **Date**: 2026-12-14
+- **Note (2026-12-24)**: the `aphorisms` collection described below was removed
+  from the site; the owner's aphorisms moved to his private manifesto
+  material. This ADR's description of them is kept for history.
 
 ## Context
 
