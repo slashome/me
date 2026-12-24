@@ -1,8 +1,5 @@
 import { getCollection } from 'astro:content';
-import { PEN_NAME } from '../../../shared/config';
 import { DEFAULT_LANG, translatable, type Lang, type Translatable } from '../../../shared/lib/i18n';
-
-export type QuoteKind = 'citation' | 'aphorisme';
 
 export type Attribution = 'misattributed' | 'disputed' | 'altered';
 
@@ -13,7 +10,6 @@ export interface Credit {
 
 export interface Quote {
   slug: string;
-  kind: QuoteKind;
   title: Translatable;
   text: Translatable;
   author?: string;
@@ -51,7 +47,6 @@ async function citations(): Promise<Quote[]> {
   return (await getCollection('quotes', ({ data }) => isPublic(data))).map(
     ({ id, data }): Quote => ({
       slug: id,
-      kind: 'citation',
       ...texts(data),
       author: mainAuthor(data.credits),
       people: [...new Set(data.credits.map((c) => c.agent.id))],
@@ -61,22 +56,9 @@ async function citations(): Promise<Quote[]> {
   );
 }
 
-async function aphorisms(): Promise<Quote[]> {
-  return (await getCollection('aphorisms', ({ data }) => isPublic(data))).map(
-    ({ id, data }): Quote => ({
-      slug: id,
-      kind: 'aphorisme',
-      ...texts(data),
-      author: PEN_NAME.slug,
-      people: [PEN_NAME.slug],
-      concepts: ids(data.concepts),
-    }),
-  );
-}
-
 async function authorSortNames(): Promise<Map<string, string>> {
   const people = (await getCollection('people')).map(({ id, data }): [string, string] => [id, data.sortName ?? data.name]);
-  return new Map([...people, [PEN_NAME.slug, PEN_NAME.sortName]]);
+  return new Map(people);
 }
 
 export async function quotes(lang: Lang = DEFAULT_LANG): Promise<Quote[]> {
@@ -88,5 +70,5 @@ export async function quotes(lang: Lang = DEFAULT_LANG): Promise<Quote[]> {
     if (left === undefined || right === undefined) return Number(left === undefined) - Number(right === undefined) || a.slug.localeCompare(b.slug);
     return collator.compare(left, right) || a.slug.localeCompare(b.slug);
   };
-  return [...(await citations()), ...(await aphorisms())].sort(byAuthor);
+  return (await citations()).sort(byAuthor);
 }

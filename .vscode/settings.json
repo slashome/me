@@ -8,12 +8,6 @@
     },
     {
       "fileMatch": [
-        "/src/content/aphorisms/*.json"
-      ],
-      "url": "./.astro/collections/aphorisms.schema.json"
-    },
-    {
-      "fileMatch": [
         "/src/content/people/*.json"
       ],
       "url": "./.astro/collections/people.schema.json"

@@ -104,23 +104,6 @@ const quotes = defineCollection({
     .superRefine(noTranslationInOriginal),
 });
 
-const aphorisms = defineCollection({
-  loader: items('aphorisms'),
-  schema: z
-    .strictObject({
-      title: z.string().min(1),
-      lang: language,
-      text: z.string().min(1),
-      translations: translations({ title: z.string().min(1).optional(), text: z.string().min(1), ...editorialTranslation }),
-      concepts: conceptRefs,
-      context: z.string().optional().describe('Private note on the aphorism. Never rendered.'),
-      published: isoDate,
-      written: partialDate.optional(),
-      ...visibility,
-    })
-    .superRefine(noTranslationInOriginal),
-});
-
 const books = defineCollection({
   loader: items('books'),
   schema: z
@@ -176,4 +159,4 @@ const learning = defineCollection({ loader: items('learning'), schema: profileEn
 
 const goals = defineCollection({ loader: items('goals'), schema: profileEntry.superRefine(noTranslationInOriginal) });
 
-export const collections = { blog, people, concepts, quotes, aphorisms, books, projects, skills, learning, goals };
+export const collections = { blog, people, concepts, quotes, books, projects, skills, learning, goals };

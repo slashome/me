@@ -9,6 +9,6 @@ export function pickQuote(all: Quote[], lang: Lang, maxLength = 160): Quote | un
     const { original, translation } = displayedQuote(q, lang);
     return original.text.length <= maxLength && (translation?.text.length ?? 0) <= maxLength;
   };
-  const readable = all.filter((q) => q.kind === 'citation' && fits(q));
+  const readable = all.filter(fits);
   return readable.reduce<Quote | undefined>((best, q) => (!best || hash(q.slug) < hash(best.slug) ? q : best), undefined);
 }

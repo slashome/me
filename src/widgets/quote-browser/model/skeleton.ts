@@ -10,7 +10,6 @@ const translatedBlank = (lang: Lang): Translatable => ({
 
 export const skeletonQuote = (lang: Lang): Quote => ({
   slug: '',
-  kind: 'citation',
   title: translatedBlank(lang),
   text: translatedBlank(lang),
   author: '',
