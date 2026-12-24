@@ -1,5 +1,4 @@
 import { getCollection } from 'astro:content';
-import { PEN_NAME } from '../../../shared/config';
 import { translatable, type Translatable } from '../../../shared/lib/i18n';
 
 export interface Person {
@@ -27,7 +26,7 @@ export async function people(): Promise<Map<string, Person>> {
     }),
   );
   return new Map(
-    [...agents, { slug: PEN_NAME.slug, name: PEN_NAME.name, sortName: PEN_NAME.sortName, nicknames: [] }]
+    agents
       .sort((a, b) => sortKey(a).localeCompare(sortKey(b), 'fr') || a.slug.localeCompare(b.slug))
       .map((person) => [person.slug, person]),
   );

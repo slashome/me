@@ -1,6 +1,6 @@
 import { getCollection } from 'astro:content';
 
-const DATA_COLLECTIONS = ['people', 'concepts', 'quotes', 'aphorisms', 'books', 'projects', 'skills', 'learning', 'goals'] as const;
+const DATA_COLLECTIONS = ['people', 'concepts', 'quotes', 'books', 'projects', 'skills', 'learning', 'goals'] as const;
 
 const REFERENCING_COLLECTIONS = [...DATA_COLLECTIONS, 'blog'] as const;
 

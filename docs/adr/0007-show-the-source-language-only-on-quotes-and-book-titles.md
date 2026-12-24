@@ -3,6 +3,9 @@
 - **Status**: Accepted
 - **Date**: 2026-12-14
 - **Supersedes**: the display rule of [0005](./0005-serve-the-site-in-french-english-and-spanish.md)
+- **Note (2026-12-24)**: aphorisms, mentioned below alongside quotes, were
+  removed from the site; the owner's aphorisms moved to his private
+  manifesto material.
 
 ## Context
 
