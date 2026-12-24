@@ -62,6 +62,7 @@ const pathname = Astro.url.pathname;
 
   .site-header__brand {
     grid-area: brand;
+    min-inline-size: 0;
     color: var(--lu-color-foreground);
     font-size: var(--lu-font-size-base);
     font-weight: var(--lu-font-weight-semibold);
@@ -133,6 +134,7 @@ const pathname = Astro.url.pathname;
         'nav nav';
       padding-block-start: var(--lu-space-2);
       row-gap: 0;
+      column-gap: var(--lu-space-2);
     }
 
     .site-header__nav {
